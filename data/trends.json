@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:07:18.467452+00:00",
+  "generated_at": "2026-12-19T11:14:06.642058+00:00",
   "regions": [
     "US",
     "GB",
@@ -40,180 +40,24 @@
     }
   ],
   "stats": {
-    "total_videos": 433,
+    "total_videos": 426,
     "total_topics": 18,
     "total_themes": 6,
     "total_searches": 12,
     "by_category": {
-      "Gaming": 73,
-      "Entertainment": 100,
-      "People & Blogs": 142,
-      "Comedy": 19,
+      "Gaming": 67,
+      "Entertainment": 104,
+      "People & Blogs": 139,
+      "Other": 63,
       "Science & Tech": 20,
-      "Other": 64,
+      "Comedy": 19,
       "Education": 4,
-      "Howto & Style": 11
+      "Howto & Style": 10
     }
   },
   "emerging_themes": [
     {
-      "phrase": "truck gta5 gtav",
-      "video_count": 30,
-      "channel_count": 30,
-      "total_channels_seen": 30,
-      "uploads_per_hour": 2.5,
-      "window_hours": 12,
-      "example_videos": [
-        {
-          "id": "sMSje26N7Pk",
-          "title": "Ride a Truck Roof Into a Traffic Light - GTA VI VS GTA V #shorts",
-          "channel": "Your Rank",
-          "channel_id": "UC8v0eBWZGxSlY4dWp4_CH9g",
-          "subscribers": 52,
-          "thumbnail": "https://i.ytimg.com/vi/sMSje26N7Pk/mqdefault.jpg",
-          "published_at": "2026-12-19T03:00:31Z",
-          "url": "https://www.youtube.com/watch?v=sMSje26N7Pk"
-        },
-        {
-          "id": "sQQ7vRc0c5M",
-          "title": "Cement truck drift edit 🔥 #gta5 #shorts #gaming #ytshorts",
-          "channel": "Wanted_Live_GT",
-          "channel_id": "UCP5f0OneXUqf1meoiqcWYHg",
-          "subscribers": 211,
-          "thumbnail": "https://i.ytimg.com/vi/sQQ7vRc0c5M/mqdefault.jpg",
-          "published_at": "2026-12-19T02:52:12Z",
-          "url": "https://www.youtube.com/watch?v=sQQ7vRc0c5M"
-        },
-        {
-          "id": "VkKW9IHFM6g",
-          "title": "GTA 5 : Can Gangster Shinchan Stop A Speeding Ram Truck? 😱🚛 #shorts #gta5",
-          "channel": "Haxor Gta",
-          "channel_id": "UC_swt7m62C38utm8-cC5NPg",
-          "subscribers": 2570,
-          "thumbnail": "https://i.ytimg.com/vi/VkKW9IHFM6g/mqdefault.jpg",
-          "published_at": "2026-12-19T02:47:58Z",
-          "url": "https://www.youtube.com/watch?v=VkKW9IHFM6g"
-        },
-        {
-          "id": "Kzh9tBuZ4r4",
-          "title": "The TRUCK Landed Upside Down 💀 #gta5 #shorts",
-          "channel": "Los Santos Clips",
-          "channel_id": "UCFPf-6p9yzmmqqCQgUGfTeg",
-          "subscribers": 1,
-          "thumbnail": "https://i.ytimg.com/vi/Kzh9tBuZ4r4/mqdefault.jpg",
-          "published_at": "2026-12-19T02:35:20Z",
-          "url": "https://www.youtube.com/watch?v=Kzh9tBuZ4r4"
-        }
-      ],
-      "first_detected_at": "2026-12-19T03:07:18.467452+00:00",
-      "last_seen_at": "2026-12-19T03:07:18.467452+00:00"
-    },
-    {
-      "phrase": "live gameplay truck",
-      "video_count": 30,
-      "channel_count": 29,
-      "total_channels_seen": 29,
-      "uploads_per_hour": 2.42,
-      "window_hours": 12,
-      "example_videos": [
-        {
-          "id": "0iqzgTgB8S8",
-          "title": "ETS2 VIAGGIO NATALIZIO HAULMP-LIVE#ets2 #eurotrucksimulator2 #live #gaming #game #truck  #haulmp",
-          "channel": "Andrea93YT",
-          "channel_id": "UCgSZc1awIJDZAh0bC93Y3Cw",
-          "subscribers": 3760,
-          "thumbnail": "https://i.ytimg.com/vi/0iqzgTgB8S8/mqdefault.jpg",
-          "published_at": "2026-12-19T03:04:50Z",
-          "url": "https://www.youtube.com/watch?v=0iqzgTgB8S8"
-        },
-        {
-          "id": "rFWkdtWBLMg",
-          "title": "HualMP ETS2 | Euro Truck Simulator | ETS2 Realistic Gameplay | Day 56 #shorts",
-          "channel": "RizNPlay",
-          "channel_id": "UCRJ707xrujvUqtQoqD1dl8Q",
-          "subscribers": 177,
-          "thumbnail": "https://i.ytimg.com/vi/rFWkdtWBLMg/mqdefault.jpg",
-          "published_at": "2026-12-19T02:57:05Z",
-          "url": "https://www.youtube.com/watch?v=rFWkdtWBLMg"
-        },
-        {
-          "id": "Ew9s3aC0uo8",
-          "title": "🔴DACIA, VOLKSWAGEN, FORD,BMW COLORFUL POLICE CARS🚘 TRANSPORTING With #Trucks–#motorbikeriding #BMW😱",
-          "channel": "CarvexOG",
-          "channel_id": "UCRkmpzlr7bcfRMT5_RdRa8w",
-          "subscribers": 159,
-          "thumbnail": "https://i.ytimg.com/vi/Ew9s3aC0uo8/mqdefault.jpg",
-          "published_at": "2026-12-19T02:53:14Z",
-          "url": "https://www.youtube.com/watch?v=Ew9s3aC0uo8"
-        },
-        {
-          "id": "8P2DAV_3l6E",
-          "title": "🔴 LIVE: Santa Loads ALL Cars on a Mega Trailer! Lava Pit &amp; Train Crossing 🎄",
-          "channel": "JJKSPEED",
-          "channel_id": "UC1h_G5dNd3KOeUXsbvlcE8g",
-          "subscribers": 5630,
-          "thumbnail": "https://i.ytimg.com/vi/8P2DAV_3l6E/mqdefault.jpg",
-          "published_at": "2026-12-19T02:49:27Z",
-          "url": "https://www.youtube.com/watch?v=8P2DAV_3l6E"
-        }
-      ],
-      "first_detected_at": "2026-12-19T03:07:18.467452+00:00",
-      "last_seen_at": "2026-12-19T03:07:18.467452+00:00"
-    },
-    {
-      "phrase": "gta5 gtav gaming",
-      "video_count": 30,
-      "channel_count": 28,
-      "total_channels_seen": 28,
-      "uploads_per_hour": 2.33,
-      "window_hours": 12,
-      "example_videos": [
-        {
-          "id": "2Y9pgAxAZcQ",
-          "title": "Gta V : Ramu Kaka Miss #Shorts #Modsgta5",
-          "channel": "CLONE SPIDEY ",
-          "channel_id": "UCn5lmJJqUr4xO_SH2_fR-Pg",
-          "subscribers": 335000,
-          "thumbnail": "https://i.ytimg.com/vi/2Y9pgAxAZcQ/mqdefault.jpg",
-          "published_at": "2026-12-19T02:50:40Z",
-          "url": "https://www.youtube.com/watch?v=2Y9pgAxAZcQ"
-        },
-        {
-          "id": "WUNS4fgGISg",
-          "title": "GTA 5 LIVE #gta5 #gtav #gaming",
-          "channel": "RANA GAMING",
-          "channel_id": "UCpP3u1_sZlHnXEsTjEvDDOA",
-          "subscribers": 18400,
-          "thumbnail": "https://i.ytimg.com/vi/WUNS4fgGISg/mqdefault.jpg",
-          "published_at": "2026-12-19T02:45:48Z",
-          "url": "https://www.youtube.com/watch?v=WUNS4fgGISg"
-        },
-        {
-          "id": "byEs8SFzKcQ",
-          "title": "😂 GTA 5 में हुआ बड़ा धमाका! आखिर ये क्या हो गया 🤣 | Funny GTA 5 Gameplay #gta5",
-          "channel": "RANA GAMING CATEGORY",
-          "channel_id": "UCe95jaR7V0GK2Jq4bJbxZKg",
-          "subscribers": 3830,
-          "thumbnail": "https://i.ytimg.com/vi/byEs8SFzKcQ/mqdefault.jpg",
-          "published_at": "2026-12-19T02:39:07Z",
-          "url": "https://www.youtube.com/watch?v=byEs8SFzKcQ"
-        },
-        {
-          "id": "jOPw7p1sSdw",
-          "title": "GTA 5 LIVE #gta5 #gtav #gaming",
-          "channel": "DebaVex",
-          "channel_id": "UCorxJieHvXgMD00oIOQTNtA",
-          "subscribers": 58900,
-          "thumbnail": "https://i.ytimg.com/vi/jOPw7p1sSdw/mqdefault.jpg",
-          "published_at": "2026-12-19T02:32:38Z",
-          "url": "https://www.youtube.com/watch?v=jOPw7p1sSdw"
-        }
-      ],
-      "first_detected_at": "2026-12-19T03:07:18.467452+00:00",
-      "last_seen_at": "2026-12-19T03:07:18.467452+00:00"
-    },
-    {
-      "phrase": "gameplay truck gta5",
+      "phrase": "gta5 shortslive gaming",
       "video_count": 30,
       "channel_count": 27,
       "total_channels_seen": 27,
@@ -221,273 +65,315 @@
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "sQQ7vRc0c5M",
-          "title": "Cement truck drift edit 🔥 #gta5 #shorts #gaming #ytshorts",
-          "channel": "Wanted_Live_GT",
-          "channel_id": "UCP5f0OneXUqf1meoiqcWYHg",
-          "subscribers": 211,
-          "thumbnail": "https://i.ytimg.com/vi/sQQ7vRc0c5M/mqdefault.jpg",
-          "published_at": "2026-12-19T02:52:12Z",
-          "url": "https://www.youtube.com/watch?v=sQQ7vRc0c5M"
+          "id": "BAFcrxtGhIs",
+          "title": "GTA 5 LIVE 🔥 with @jisuisliveYT #gta5 #gtav #live   #gaming #shortslive",
+          "channel": "JISU IS LIVE",
+          "channel_id": "UCyYfiiOs4BI_QevBiAavYRA",
+          "subscribers": 205000,
+          "thumbnail": "https://i.ytimg.com/vi/BAFcrxtGhIs/mqdefault.jpg",
+          "published_at": "2026-12-19T10:58:23Z",
+          "url": "https://www.youtube.com/watch?v=BAFcrxtGhIs"
         },
         {
-          "id": "Q9eVNdqrO8o",
-          "title": "GTA 6 NPC Hijacks A Truck Mid-Air #GTA6 #shorts",
-          "channel": "Viktor Ranks",
-          "channel_id": "UCxLSYkVjt2slvMA5WBmqmGg",
-          "subscribers": 18,
-          "thumbnail": "https://i.ytimg.com/vi/Q9eVNdqrO8o/mqdefault.jpg",
-          "published_at": "2026-12-19T02:44:06Z",
-          "url": "https://www.youtube.com/watch?v=Q9eVNdqrO8o"
+          "id": "X7i9h87IzNk",
+          "title": "🔴 Live Gta 5 This Game Is STILL WILD in 2026... 😈🔥 #gtav  #verticallive #shortslive",
+          "channel": "Jass YT FF",
+          "channel_id": "UC2olLohlPr7t7Y2jVtPvVWA",
+          "subscribers": 363,
+          "thumbnail": "https://i.ytimg.com/vi/X7i9h87IzNk/mqdefault.jpg",
+          "published_at": "2026-12-19T09:58:31Z",
+          "url": "https://www.youtube.com/watch?v=X7i9h87IzNk"
         },
         {
-          "id": "Kzh9tBuZ4r4",
-          "title": "The TRUCK Landed Upside Down 💀 #gta5 #shorts",
-          "channel": "Los Santos Clips",
-          "channel_id": "UCFPf-6p9yzmmqqCQgUGfTeg",
-          "subscribers": 1,
-          "thumbnail": "https://i.ytimg.com/vi/Kzh9tBuZ4r4/mqdefault.jpg",
-          "published_at": "2026-12-19T02:35:20Z",
-          "url": "https://www.youtube.com/watch?v=Kzh9tBuZ4r4"
+          "id": "1GdSSuOfk5c",
+          "title": "Indian Bike Game Live 🔥#shortsfeed#shortslive #shorts #live#gaming",
+          "channel": "Dexar playz",
+          "channel_id": "UC6-6J0JGvkJ1-uZgN1s4hJw",
+          "subscribers": 50900,
+          "thumbnail": "https://i.ytimg.com/vi/1GdSSuOfk5c/mqdefault.jpg",
+          "published_at": "2026-12-19T08:25:36Z",
+          "url": "https://www.youtube.com/watch?v=1GdSSuOfk5c"
         },
         {
-          "id": "GO9GpVQUsf8",
-          "title": "GTA 5 Monster Truck Crushing Luxury Cars On Highway! 🚚💥 @jabed_ass_gaming",
-          "channel": "Jabed Ass",
-          "channel_id": "UCfpz3yD1UrLHZftquFydMnQ",
-          "subscribers": 242,
-          "thumbnail": "https://i.ytimg.com/vi/GO9GpVQUsf8/mqdefault.jpg",
-          "published_at": "2026-12-19T02:33:10Z",
-          "url": "https://www.youtube.com/watch?v=GO9GpVQUsf8"
+          "id": "kloQM705ADo",
+          "title": "GTA 5 LIVE 🔥 with ‪@SumitAllPoint  #gta5 #gtav #live #gaming #shortslive",
+          "channel": "SUMIT ALL POINT",
+          "channel_id": "UCO1_ZUNcIK2vpOfsKVWXtmg",
+          "subscribers": 2670,
+          "thumbnail": "https://i.ytimg.com/vi/kloQM705ADo/mqdefault.jpg",
+          "published_at": "2026-12-19T08:05:38Z",
+          "url": "https://www.youtube.com/watch?v=kloQM705ADo"
         }
       ],
-      "first_detected_at": "2026-12-19T03:07:18.467452+00:00",
-      "last_seen_at": "2026-12-19T03:07:18.467452+00:00"
+      "first_detected_at": "2026-12-19T11:14:06.642058+00:00",
+      "last_seen_at": "2026-12-19T11:14:06.642058+00:00"
     },
     {
-      "phrase": "final life",
-      "video_count": 29,
+      "phrase": "bachpan ki purani",
+      "video_count": 27,
       "channel_count": 27,
       "total_channels_seen": 28,
       "uploads_per_hour": 2.25,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "MA99jB1y2qs",
-          "title": "🌧️ A Final Reflection on Life and Wisdom#truestory",
-          "channel": "RAJEERAM1315",
-          "channel_id": "UC-kMoA031rJ2NMoMstq485Q",
-          "subscribers": 2550,
-          "thumbnail": "https://i.ytimg.com/vi/MA99jB1y2qs/mqdefault.jpg",
-          "published_at": "2026-12-19T03:00:38Z",
-          "url": "https://www.youtube.com/watch?v=MA99jB1y2qs"
+          "id": "CkNyDJL2YrE",
+          "title": "Bachpan ki yaadein, purani gang aur is baar Akshay Kumar ka tadka! 😂🔥",
+          "channel": "Hitesh Reviews",
+          "channel_id": "UCH0aE1Cq6Qzs0txo8GithvQ",
+          "subscribers": 3910,
+          "thumbnail": "https://i.ytimg.com/vi/CkNyDJL2YrE/mqdefault.jpg",
+          "published_at": "2026-12-19T11:12:54Z",
+          "url": "https://www.youtube.com/watch?v=CkNyDJL2YrE"
         },
         {
-          "id": "sRfhrGDxWC8",
-          "title": "Every Grian Death in Final Life",
-          "channel": "EVERYTHINGMC",
-          "channel_id": "UC7w4-mXnSl0p2GqDwEKaQVw",
-          "subscribers": 1970,
-          "thumbnail": "https://i.ytimg.com/vi/sRfhrGDxWC8/mqdefault.jpg",
-          "published_at": "2026-12-19T02:52:13Z",
-          "url": "https://www.youtube.com/watch?v=sRfhrGDxWC8"
+          "id": "CVpzosLQycU",
+          "title": "Bachapan Ki Purani Yaadein 🥰😪 #cooking #food #recipe #vlogging #vlog #shorts",
+          "channel": "Harikevlog33",
+          "channel_id": "UC5M5tgoWtrx2ZurHor6zQmA",
+          "subscribers": 405,
+          "thumbnail": "https://i.ytimg.com/vi/CVpzosLQycU/mqdefault.jpg",
+          "published_at": "2026-12-19T11:05:54Z",
+          "url": "https://www.youtube.com/watch?v=CVpzosLQycU"
         },
         {
-          "id": "KE36rfAUEec",
-          "title": "FINAL LIFE - Twins at the Carousel",
-          "channel": "Fantasy Studios",
-          "channel_id": "UCVfVZ6bQ2IkSTmlfr7SdZIg",
-          "subscribers": 119,
-          "thumbnail": "https://i.ytimg.com/vi/KE36rfAUEec/mqdefault.jpg",
-          "published_at": "2026-12-19T02:43:25Z",
-          "url": "https://www.youtube.com/watch?v=KE36rfAUEec"
+          "id": "rF8-yt3joZU",
+          "title": "Mummy Ne Range Hathon Pakad Liya! 👀 #bachpan",
+          "channel": "Bachpan Frames",
+          "channel_id": "UC7ICsaAFPiwln5mbKfE9DAw",
+          "subscribers": 3,
+          "thumbnail": "https://i.ytimg.com/vi/rF8-yt3joZU/mqdefault.jpg",
+          "published_at": "2026-12-19T11:00:31Z",
+          "url": "https://www.youtube.com/watch?v=rF8-yt3joZU"
         },
         {
-          "id": "vz4p74g_ldM",
-          "title": "FINAL LIFE FANART (AGAIN)",
-          "channel": "ItsRazpberry",
-          "channel_id": "UCuXBdh0gZ1qSkRQvPd_9f8A",
-          "subscribers": 24,
-          "thumbnail": "https://i.ytimg.com/vi/vz4p74g_ldM/mqdefault.jpg",
-          "published_at": "2026-12-19T02:23:35Z",
-          "url": "https://www.youtube.com/watch?v=vz4p74g_ldM"
+          "id": "mGux0UxPCGk",
+          "title": "1998 की वो पुरानी कैसेट और माँ की छिपी हुई लोरी 🥺❤️ | 90s Nostalgia | Hindi Moral Story #shorts",
+          "channel": "KahaniToonsHF",
+          "channel_id": "UCx2S09FFCa_ncnueovGWNBg",
+          "subscribers": 1210,
+          "thumbnail": "https://i.ytimg.com/vi/mGux0UxPCGk/mqdefault.jpg",
+          "published_at": "2026-12-19T10:06:39Z",
+          "url": "https://www.youtube.com/watch?v=mGux0UxPCGk"
         }
       ],
-      "first_detected_at": "2026-12-18T21:26:04.656792+00:00",
-      "last_seen_at": "2026-12-19T03:07:18.467452+00:00"
+      "first_detected_at": "2026-12-19T11:14:06.642058+00:00",
+      "last_seen_at": "2026-12-19T11:14:06.642058+00:00"
     },
     {
-      "phrase": "gta live gameplay",
-      "video_count": 28,
+      "phrase": "gta5 gtav gaming",
+      "video_count": 29,
       "channel_count": 26,
-      "total_channels_seen": 28,
+      "total_channels_seen": 27,
       "uploads_per_hour": 2.17,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "_xajqoHyF94",
-          "title": "GTA 6 live gameplay || gta gameplay in live #gta6 #gta5 ",
-          "channel": "Gta 6 Vashu",
-          "channel_id": "UCMW4mXEsjpe8qo5hYulQ6Zg",
-          "subscribers": 1770,
-          "thumbnail": "https://i.ytimg.com/vi/_xajqoHyF94/mqdefault.jpg",
-          "published_at": "2026-12-19T03:00:09Z",
-          "url": "https://www.youtube.com/watch?v=_xajqoHyF94"
+          "id": "CHIwVY287AQ",
+          "title": "Famous last words to Trevor 😂 #gta5 #gtav #shorts #gaming #gameplay",
+          "channel": "Castpl",
+          "channel_id": "UCQfwBc1CWVAeKRR2po76q1Q",
+          "subscribers": 20,
+          "thumbnail": "https://i.ytimg.com/vi/CHIwVY287AQ/mqdefault.jpg",
+          "published_at": "2026-12-19T11:12:12Z",
+          "url": "https://www.youtube.com/watch?v=CHIwVY287AQ"
         },
         {
-          "id": "MVE54Z2_a4A",
-          "title": "Eu fracassei na missão 😂 gameplay da minha live em 3 minutos!",
-          "channel": "Mundo Diverso 84",
-          "channel_id": "UC9IsXrzznQHeVngZ6LI6ilA",
-          "subscribers": 22,
-          "thumbnail": "https://i.ytimg.com/vi/MVE54Z2_a4A/mqdefault.jpg",
-          "published_at": "2026-12-19T02:35:08Z",
-          "url": "https://www.youtube.com/watch?v=MVE54Z2_a4A"
+          "id": "SV1ojbjXf1E",
+          "title": "GTA 5 😱 СУПЕР МОТОЦИКЛ! ПОЕЗДКА НА КРОССОВОМ МОТОЦИКЛЕ В ЛОС-САНТОСЕ | GTA V",
+          "channel": "Pushpendra",
+          "channel_id": "UC2qgq1LyhzBK76Q9kk3-Wwg",
+          "subscribers": 185,
+          "thumbnail": "https://i.ytimg.com/vi/SV1ojbjXf1E/mqdefault.jpg",
+          "published_at": "2026-12-19T11:04:33Z",
+          "url": "https://www.youtube.com/watch?v=SV1ojbjXf1E"
         },
         {
-          "id": "jOPw7p1sSdw",
+          "id": "BxLguZfvKqM",
           "title": "GTA 5 LIVE #gta5 #gtav #gaming",
-          "channel": "DebaVex",
-          "channel_id": "UCorxJieHvXgMD00oIOQTNtA",
-          "subscribers": 58900,
-          "thumbnail": "https://i.ytimg.com/vi/jOPw7p1sSdw/mqdefault.jpg",
-          "published_at": "2026-12-19T02:32:38Z",
-          "url": "https://www.youtube.com/watch?v=jOPw7p1sSdw"
+          "channel": "Ryno plays",
+          "channel_id": "UCzG5gEHY5VN2JReXTmw6Oxg",
+          "subscribers": 50000,
+          "thumbnail": "https://i.ytimg.com/vi/BxLguZfvKqM/mqdefault.jpg",
+          "published_at": "2026-12-19T11:03:37Z",
+          "url": "https://www.youtube.com/watch?v=BxLguZfvKqM"
         },
         {
-          "id": "SgLkFkw7vhw",
-          "title": "&quot;OLHA ESSE ECLIPSE VERMELHÃO!&quot; | @PaulinhoLOKOoficial GTA 6",
-          "channel": "Arena GG",
-          "channel_id": "UC0CTB1x1TNl_3khu5_skw9w",
-          "subscribers": 1,
-          "thumbnail": "https://i.ytimg.com/vi/SgLkFkw7vhw/mqdefault.jpg",
-          "published_at": "2026-12-19T02:27:30Z",
-          "url": "https://www.youtube.com/watch?v=SgLkFkw7vhw"
+          "id": "5xPqCp9mXp0",
+          "title": "LE MEILLEUR SNIPER DE GTA 6 ⁉️😭 #gta6 #gta6clips #gta6shorts #gamingshorts #shortvideo #pourtoi",
+          "channel": "PierrAlex",
+          "channel_id": "UCEogwHedqUkLypu84H6HK8g",
+          "subscribers": 128000,
+          "thumbnail": "https://i.ytimg.com/vi/5xPqCp9mXp0/mqdefault.jpg",
+          "published_at": "2026-12-19T11:00:39Z",
+          "url": "https://www.youtube.com/watch?v=5xPqCp9mXp0"
         }
       ],
       "first_detected_at": "2026-12-19T03:07:18.467452+00:00",
-      "last_seen_at": "2026-12-19T03:07:18.467452+00:00"
+      "last_seen_at": "2026-12-19T11:14:06.642058+00:00"
+    },
+    {
+      "phrase": "live gta5 shortslive",
+      "video_count": 30,
+      "channel_count": 25,
+      "total_channels_seen": 25,
+      "uploads_per_hour": 2.08,
+      "window_hours": 12,
+      "example_videos": [
+        {
+          "id": "BAFcrxtGhIs",
+          "title": "GTA 5 LIVE 🔥 with @jisuisliveYT #gta5 #gtav #live   #gaming #shortslive",
+          "channel": "JISU IS LIVE",
+          "channel_id": "UCyYfiiOs4BI_QevBiAavYRA",
+          "subscribers": 205000,
+          "thumbnail": "https://i.ytimg.com/vi/BAFcrxtGhIs/mqdefault.jpg",
+          "published_at": "2026-12-19T10:58:23Z",
+          "url": "https://www.youtube.com/watch?v=BAFcrxtGhIs"
+        },
+        {
+          "id": "Uj8eDr9W86s",
+          "title": "48🔴 LIVE Stream BARRED Game AND Baby In Yellow Challenges 😍 #barred #viral #shortslive #live #gta5",
+          "channel": "The Commentary Area",
+          "channel_id": "UC_ohG6808iLmP8lDIDJibGA",
+          "subscribers": 106000,
+          "thumbnail": "https://i.ytimg.com/vi/Uj8eDr9W86s/mqdefault.jpg",
+          "published_at": "2026-12-19T09:58:58Z",
+          "url": "https://www.youtube.com/watch?v=Uj8eDr9W86s"
+        },
+        {
+          "id": "nKpQM0O6UkY",
+          "title": "let&#39;s go play gta 5 and complite all mission #shorts #live",
+          "channel": "Miss Prajapati",
+          "channel_id": "UCpK4lGJ0Rghjon7FxLgegyQ",
+          "subscribers": 1180,
+          "thumbnail": "https://i.ytimg.com/vi/nKpQM0O6UkY/mqdefault.jpg",
+          "published_at": "2026-12-19T09:32:35Z",
+          "url": "https://www.youtube.com/watch?v=nKpQM0O6UkY"
+        },
+        {
+          "id": "u1gyfkWGILY",
+          "title": "roblox live stream#shortslive #shortsfeed #shorts #horror #gtav",
+          "channel": "GATTU_GAMER",
+          "channel_id": "UCQ55sK0eLJa0nLYkKL-djxw",
+          "subscribers": 1400,
+          "thumbnail": "https://i.ytimg.com/vi/u1gyfkWGILY/mqdefault.jpg",
+          "published_at": "2026-12-19T09:09:47Z",
+          "url": "https://www.youtube.com/watch?v=u1gyfkWGILY"
+        }
+      ],
+      "first_detected_at": "2026-12-19T11:14:06.642058+00:00",
+      "last_seen_at": "2026-12-19T11:14:06.642058+00:00"
+    },
+    {
+      "phrase": "best iphone duo",
+      "video_count": 22,
+      "channel_count": 22,
+      "total_channels_seen": 23,
+      "uploads_per_hour": 1.83,
+      "window_hours": 12,
+      "example_videos": [
+        {
+          "id": "OU59pUIMXxA",
+          "title": "MKBHD এইটা কি বলল! is iPhone Duo The Best Phone of The Year?TechTalk",
+          "channel": "Tech Talk",
+          "channel_id": "UCo9Z2iywiRBLzLionpQ5-Tg",
+          "subscribers": 219000,
+          "thumbnail": "https://i.ytimg.com/vi/OU59pUIMXxA/mqdefault.jpg",
+          "published_at": "2026-12-19T11:00:44Z",
+          "url": "https://www.youtube.com/watch?v=OU59pUIMXxA"
+        },
+        {
+          "id": "qIgJh3xk5_Q",
+          "title": "Best iPhone Duo Charger? BIONIC Discount Code: JSETUPS",
+          "channel": "JSETUPS",
+          "channel_id": "UCoWZtaqnKpqY5hZukNm5n-Q",
+          "subscribers": 2870,
+          "thumbnail": "https://i.ytimg.com/vi/qIgJh3xk5_Q/mqdefault.jpg",
+          "published_at": "2026-12-19T10:58:49Z",
+          "url": "https://www.youtube.com/watch?v=qIgJh3xk5_Q"
+        },
+        {
+          "id": "lisRK3HJAuQ",
+          "title": "This is the BEST SMARTPHONE awards list #phones #iphone #samsung #smartphoneawards Marques Brownlee",
+          "channel": "Kayjayohpcs",
+          "channel_id": "UCdZknTFjRnKZT9Xtt7d3Vgg",
+          "subscribers": 349000,
+          "thumbnail": "https://i.ytimg.com/vi/lisRK3HJAuQ/mqdefault.jpg",
+          "published_at": "2026-12-19T10:36:46Z",
+          "url": "https://www.youtube.com/watch?v=lisRK3HJAuQ"
+        },
+        {
+          "id": "lPKF52tOZGQ",
+          "title": "The 6 Best Phone Case With Stand 2026 | Kickstand Phone Case",
+          "channel": "Top Picks",
+          "channel_id": "UC3x6VIV634ehOElSxkjk7fw",
+          "subscribers": 512,
+          "thumbnail": "https://i.ytimg.com/vi/lPKF52tOZGQ/mqdefault.jpg",
+          "published_at": "2026-12-19T10:36:17Z",
+          "url": "https://www.youtube.com/watch?v=lPKF52tOZGQ"
+        }
+      ],
+      "first_detected_at": "2026-12-19T11:14:06.642058+00:00",
+      "last_seen_at": "2026-12-19T11:14:06.642058+00:00"
+    },
+    {
+      "phrase": "ranking best iphone",
+      "video_count": 8,
+      "channel_count": 8,
+      "total_channels_seen": 8,
+      "uploads_per_hour": 0.67,
+      "window_hours": 12,
+      "example_videos": [
+        {
+          "id": "LONbV3ZWDhA",
+          "title": "Ranking Best iPhone duo screen break moments",
+          "channel": "Clipping World",
+          "channel_id": "UCXgtsgPk6kdnbifWluhCANA",
+          "subscribers": 62,
+          "thumbnail": "https://i.ytimg.com/vi/LONbV3ZWDhA/mqdefault.jpg",
+          "published_at": "2026-12-19T10:08:39Z",
+          "url": "https://www.youtube.com/watch?v=LONbV3ZWDhA"
+        },
+        {
+          "id": "KHrtZbx3zAs",
+          "title": "Ranking Best Iphone Duo Screen Break   SunsetCroc 720p, h264",
+          "channel": "VYRO",
+          "channel_id": "UC9SZjQIlzlPddVv7LV70hUQ",
+          "subscribers": 2,
+          "thumbnail": "https://i.ytimg.com/vi/KHrtZbx3zAs/mqdefault.jpg",
+          "published_at": "2026-12-19T08:03:12Z",
+          "url": "https://www.youtube.com/watch?v=KHrtZbx3zAs"
+        },
+        {
+          "id": "Vp4Gz56dkak",
+          "title": "아이폰자급제폰 추천 가치있는 구매, 10가지 최고의 상품 순위",
+          "channel": "유미박스",
+          "channel_id": "UCgUPtccmimnz1v_7o6oaYjg",
+          "subscribers": 14600,
+          "thumbnail": "https://i.ytimg.com/vi/Vp4Gz56dkak/mqdefault.jpg",
+          "published_at": "2026-12-19T07:54:50Z",
+          "url": "https://www.youtube.com/watch?v=Vp4Gz56dkak"
+        },
+        {
+          "id": "uul83JOcBhU",
+          "title": "Ranking Best IPhone  Duo Screen Break",
+          "channel": "BestMomentsTimes",
+          "channel_id": "UC3msLbcO6Fxe9f7UQV88_VA",
+          "subscribers": 0,
+          "thumbnail": "https://i.ytimg.com/vi/uul83JOcBhU/mqdefault.jpg",
+          "published_at": "2026-12-19T07:13:20Z",
+          "url": "https://www.youtube.com/watch?v=uul83JOcBhU"
+        }
+      ],
+      "first_detected_at": "2026-12-19T11:14:06.642058+00:00",
+      "last_seen_at": "2026-12-19T11:14:06.642058+00:00"
     }
   ],
   "topics": [
     {
-      "phrase": "christmas",
-      "video_count": 7,
-      "momentum": 32.82,
-      "regions": [
-        "US"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "LQisbDBb1Ac",
-          "title": "When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas",
-          "channel": "The Johnson Brothers",
-          "thumbnail": "https://i.ytimg.com/vi/LQisbDBb1Ac/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=LQisbDBb1Ac",
-          "views": 9662451,
-          "age_hours": 28.1
-        },
-        {
-          "id": "8fBcxoVcj2g",
-          "title": "REAL NEW YORK Christmas Cheer😅",
-          "channel": "PaintByMish Official ",
-          "thumbnail": "https://i.ytimg.com/vi/8fBcxoVcj2g/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=8fBcxoVcj2g",
-          "views": 4256449,
-          "age_hours": 79.7
-        },
-        {
-          "id": "dI_MVjoctJM",
-          "title": "This Might Be The Best Christmas Horror Game…",
-          "channel": "CaseOh",
-          "thumbnail": "https://i.ytimg.com/vi/dI_MVjoctJM/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=dI_MVjoctJM",
-          "views": 1349695,
-          "age_hours": 28.1
-        }
-      ]
-    },
-    {
-      "phrase": "gta live",
-      "video_count": 4,
-      "momentum": 28.48,
-      "regions": [
-        "IN"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "TPjrV4KMHG8",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-          "views": 3391461,
-          "age_hours": 1.0
-        },
-        {
-          "id": "fs4n9j0MeDA",
-          "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
-          "channel": "HWC Gamerz",
-          "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
-          "views": 4449579,
-          "age_hours": 9.6
-        },
-        {
-          "id": "Cec9hhh_SZc",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-          "views": 7523369,
-          "age_hours": 22.2
-        }
-      ]
-    },
-    {
-      "phrase": "life",
-      "video_count": 5,
-      "momentum": 26.33,
-      "regions": [
-        "US"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "Z3qC5jLnVIw",
-          "title": "Final Life: Episode 8 - THE FINALE!",
-          "channel": "Grian",
-          "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-          "views": 742073,
-          "age_hours": 10.1
-        },
-        {
-          "id": "n1gHm0pqn6E",
-          "title": "Fix Your Life Draft!🤣🏝️ #draft #games",
-          "channel": "Waterboyz",
-          "thumbnail": "https://i.ytimg.com/vi/n1gHm0pqn6E/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=n1gHm0pqn6E",
-          "views": 8778012,
-          "age_hours": 30.4
-        },
-        {
-          "id": "yvyK7NRCRAg",
-          "title": "Good Game - FINAL LIFE #8",
-          "channel": "GeminiTay",
-          "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-          "views": 241806,
-          "age_hours": 10.4
-        }
-      ]
-    },
-    {
       "phrase": "warum",
-      "video_count": 6,
-      "momentum": 24.96,
+      "video_count": 7,
+      "momentum": 29.22,
       "regions": [
         "DE"
       ],
@@ -499,8 +385,17 @@
           "channel": "wissensweb",
           "thumbnail": "https://i.ytimg.com/vi/pAPgYEQkcBs/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=pAPgYEQkcBs",
-          "views": 858861,
-          "age_hours": 38.1
+          "views": 913154,
+          "age_hours": 46.2
+        },
+        {
+          "id": "YI_ISL62tnI",
+          "title": "Warum die Polizei Supercars NICHT verfolgt! 😱🚓",
+          "channel": "Doch die Wahrheit",
+          "thumbnail": "https://i.ytimg.com/vi/YI_ISL62tnI/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=YI_ISL62tnI",
+          "views": 627735,
+          "age_hours": 25.6
         },
         {
           "id": "UB-vZAvarFQ",
@@ -508,62 +403,91 @@
           "channel": "Selbstgebaut",
           "thumbnail": "https://i.ytimg.com/vi/UB-vZAvarFQ/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=UB-vZAvarFQ",
-          "views": 3017562,
-          "age_hours": 134.1
-        },
-        {
-          "id": "pw6lnEZDoEM",
-          "title": "Warum ist die Polizei so aggressiv?!😳",
-          "channel": "Nooizy",
-          "thumbnail": "https://i.ytimg.com/vi/pw6lnEZDoEM/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=pw6lnEZDoEM",
-          "views": 3270547,
-          "age_hours": 179.9
+          "views": 3075149,
+          "age_hours": 142.2
         }
       ]
     },
     {
-      "phrase": "time",
-      "video_count": 5,
-      "momentum": 24.27,
+      "phrase": "gta live",
+      "video_count": 4,
+      "momentum": 28.28,
       "regions": [
-        "GB"
+        "IN"
       ],
       "lang": "en",
       "example_videos": [
         {
-          "id": "DQJpTFymsi0",
-          "title": "time for us to go on hiatus #katseye #hootiefrutti #katseyefan #eyekon #pillow #katseyechallenge",
-          "channel": "pierre-anton",
-          "thumbnail": "https://i.ytimg.com/vi/DQJpTFymsi0/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=DQJpTFymsi0",
-          "views": 10349389,
-          "age_hours": 23.2
+          "id": "5AP2QoRtxSQ",
+          "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+          "channel": "BOSS GAMING",
+          "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+          "views": 2916718,
+          "age_hours": 5.1
         },
         {
-          "id": "ozEBioseaC8",
-          "title": "First Time At A Fancy Restaurant 😭",
-          "channel": "Junivo",
-          "thumbnail": "https://i.ytimg.com/vi/ozEBioseaC8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ozEBioseaC8",
-          "views": 21728821,
-          "age_hours": 51.5
+          "id": "Bk2rPdilgoI",
+          "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+          "channel": "ADITYAISLIVE",
+          "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+          "views": 1411627,
+          "age_hours": 2.5
         },
         {
-          "id": "AzxrxiCID5Y",
-          "title": "One Last Time.. | Final Life | Finale",
-          "channel": "SmallishBeans",
-          "thumbnail": "https://i.ytimg.com/vi/AzxrxiCID5Y/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=AzxrxiCID5Y",
-          "views": 145656,
-          "age_hours": 8.9
+          "id": "TPjrV4KMHG8",
+          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
+          "channel": "PAJI IS LIVE",
+          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
+          "views": 3539474,
+          "age_hours": 8.1
+        }
+      ]
+    },
+    {
+      "phrase": "gta live gta5",
+      "video_count": 3,
+      "momentum": 25.45,
+      "regions": [
+        "IN"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "5AP2QoRtxSQ",
+          "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+          "channel": "BOSS GAMING",
+          "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+          "views": 2916718,
+          "age_hours": 5.1
+        },
+        {
+          "id": "Bk2rPdilgoI",
+          "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+          "channel": "ADITYAISLIVE",
+          "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+          "views": 1411627,
+          "age_hours": 2.5
+        },
+        {
+          "id": "fs4n9j0MeDA",
+          "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+          "channel": "HWC Gamerz",
+          "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
+          "views": 4450772,
+          "age_hours": 17.7
         }
       ]
     },
     {
       "phrase": "iphone",
       "video_count": 5,
-      "momentum": 23.47,
+      "momentum": 23.15,
       "regions": [
         "BR"
       ],
@@ -575,8 +499,8 @@
           "channel": "Daniel Augusto",
           "thumbnail": "https://i.ytimg.com/vi/qpR-VMpX418/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=qpR-VMpX418",
-          "views": 4455603,
-          "age_hours": 84.1
+          "views": 4629705,
+          "age_hours": 92.2
         },
         {
           "id": "0t-iYY5JG7g",
@@ -584,8 +508,8 @@
           "channel": "RC ASSISTEC ",
           "thumbnail": "https://i.ytimg.com/vi/0t-iYY5JG7g/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=0t-iYY5JG7g",
-          "views": 645275,
-          "age_hours": 9.6
+          "views": 738741,
+          "age_hours": 17.7
         },
         {
           "id": "iToOi3xxzvY",
@@ -593,53 +517,53 @@
           "channel": "PX Neves",
           "thumbnail": "https://i.ytimg.com/vi/iToOi3xxzvY/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=iToOi3xxzvY",
-          "views": 4949794,
-          "age_hours": 156.1
+          "views": 4958470,
+          "age_hours": 164.2
         }
       ]
     },
     {
-      "phrase": "final life",
-      "video_count": 3,
-      "momentum": 21.35,
-      "regions": [
-        "US"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "Z3qC5jLnVIw",
-          "title": "Final Life: Episode 8 - THE FINALE!",
-          "channel": "Grian",
-          "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-          "views": 742073,
-          "age_hours": 10.1
-        },
-        {
-          "id": "yvyK7NRCRAg",
-          "title": "Good Game - FINAL LIFE #8",
-          "channel": "GeminiTay",
-          "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-          "views": 241806,
-          "age_hours": 10.4
-        },
-        {
-          "id": "W_C7UJoYPGU",
-          "title": "FINAL LIFE: End of an era",
-          "channel": "Mumbo Jumbo",
-          "thumbnail": "https://i.ytimg.com/vi/W_C7UJoYPGU/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
-          "views": 325339,
-          "age_hours": 8.9
-        }
-      ]
-    },
-    {
-      "phrase": "final",
+      "phrase": "gta5",
       "video_count": 4,
-      "momentum": 21.34,
+      "momentum": 22.62,
+      "regions": [
+        "IN"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "5AP2QoRtxSQ",
+          "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+          "channel": "BOSS GAMING",
+          "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+          "views": 2916718,
+          "age_hours": 5.1
+        },
+        {
+          "id": "Bk2rPdilgoI",
+          "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+          "channel": "ADITYAISLIVE",
+          "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+          "views": 1411627,
+          "age_hours": 2.5
+        },
+        {
+          "id": "TPjrV4KMHG8",
+          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
+          "channel": "PAJI IS LIVE",
+          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
+          "views": 3539474,
+          "age_hours": 8.1
+        }
+      ]
+    },
+    {
+      "phrase": "life",
+      "video_count": 4,
+      "momentum": 20.06,
       "regions": [
         "US"
       ],
@@ -651,17 +575,17 @@
           "channel": "Grian",
           "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-          "views": 742073,
-          "age_hours": 10.1
+          "views": 1041699,
+          "age_hours": 18.2
         },
         {
-          "id": "yvyK7NRCRAg",
-          "title": "Good Game - FINAL LIFE #8",
-          "channel": "GeminiTay",
-          "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-          "views": 241806,
-          "age_hours": 10.4
+          "id": "n1gHm0pqn6E",
+          "title": "Fix Your Life Draft!🤣🏝️ #draft #games",
+          "channel": "Waterboyz",
+          "thumbnail": "https://i.ytimg.com/vi/n1gHm0pqn6E/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=n1gHm0pqn6E",
+          "views": 9306373,
+          "age_hours": 38.5
         },
         {
           "id": "W_C7UJoYPGU",
@@ -669,15 +593,91 @@
           "channel": "Mumbo Jumbo",
           "thumbnail": "https://i.ytimg.com/vi/W_C7UJoYPGU/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
-          "views": 325339,
-          "age_hours": 8.9
+          "views": 499981,
+          "age_hours": 17.0
+        }
+      ]
+    },
+    {
+      "phrase": "sheru",
+      "video_count": 4,
+      "momentum": 19.87,
+      "regions": [
+        "IN"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "GDc5O0AL21s",
+          "title": "Sheru bhai vs patang competition🪁🦁😂 #schoollife #funny #motivation #comedy",
+          "channel": "Gulshan Kalra",
+          "thumbnail": "https://i.ytimg.com/vi/GDc5O0AL21s/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=GDc5O0AL21s",
+          "views": 18578358,
+          "age_hours": 26.7
+        },
+        {
+          "id": "gtFyYoy1xz8",
+          "title": "💥🦁 Chhote Sheru Ko Kya Hogya?🤯👼🏻indian Theft Aura Simulator🔥💯",
+          "channel": "D A B B U 🐼",
+          "thumbnail": "https://i.ytimg.com/vi/gtFyYoy1xz8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=gtFyYoy1xz8",
+          "views": 477788,
+          "age_hours": 9.6
+        },
+        {
+          "id": "XtGu1P9haws",
+          "title": "Finally SHERU BHAI Got New Update😱",
+          "channel": "Target siblings Gamerz",
+          "thumbnail": "https://i.ytimg.com/vi/XtGu1P9haws/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=XtGu1P9haws",
+          "views": 667518,
+          "age_hours": 25.7
+        }
+      ]
+    },
+    {
+      "phrase": "christmas",
+      "video_count": 4,
+      "momentum": 19.3,
+      "regions": [
+        "US"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "LQisbDBb1Ac",
+          "title": "When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas",
+          "channel": "The Johnson Brothers",
+          "thumbnail": "https://i.ytimg.com/vi/LQisbDBb1Ac/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=LQisbDBb1Ac",
+          "views": 9939650,
+          "age_hours": 36.2
+        },
+        {
+          "id": "8fBcxoVcj2g",
+          "title": "REAL NEW YORK Christmas Cheer😅",
+          "channel": "PaintByMish Official ",
+          "thumbnail": "https://i.ytimg.com/vi/8fBcxoVcj2g/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=8fBcxoVcj2g",
+          "views": 4412554,
+          "age_hours": 87.9
+        },
+        {
+          "id": "yVwfhx8qBUM",
+          "title": "Here’s Why You’re NOT Getting a PS5 for Christmas… 🎄😭",
+          "channel": "Wire & Plug ",
+          "thumbnail": "https://i.ytimg.com/vi/yVwfhx8qBUM/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=yVwfhx8qBUM",
+          "views": 993973,
+          "age_hours": 73.0
         }
       ]
     },
     {
       "phrase": "tudo",
       "video_count": 4,
-      "momentum": 20.23,
+      "momentum": 19.16,
       "regions": [
         "BR"
       ],
@@ -689,8 +689,8 @@
           "channel": "Time sports pro",
           "thumbnail": "https://i.ytimg.com/vi/SD-inBHMJMg/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=SD-inBHMJMg",
-          "views": 2935494,
-          "age_hours": 17.1
+          "views": 3249569,
+          "age_hours": 25.3
         },
         {
           "id": "FMYI7Xfj4fY",
@@ -698,169 +698,91 @@
           "channel": "Jara BR!",
           "thumbnail": "https://i.ytimg.com/vi/FMYI7Xfj4fY/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=FMYI7Xfj4fY",
-          "views": 4844215,
-          "age_hours": 49.6
+          "views": 4861233,
+          "age_hours": 57.7
         },
         {
-          "id": "o4_rk5RtVhY",
-          "title": "2 DIAS ORGANIZANDO TUDO PARA MINHA VIAGEM| COMPRAS, MALA PRONTA E DIA DE BELEZA PARA O GRANDE DIA 🥹",
-          "channel": "Aline Silva ",
-          "thumbnail": "https://i.ytimg.com/vi/o4_rk5RtVhY/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=o4_rk5RtVhY",
-          "views": 45787,
-          "age_hours": 4.9
+          "id": "lvz9cPnwWRY",
+          "title": "tocar em blocos e mobs  = ENCANTAR TUDO",
+          "channel": "Mendrux",
+          "thumbnail": "https://i.ytimg.com/vi/lvz9cPnwWRY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=lvz9cPnwWRY",
+          "views": 186204,
+          "age_hours": 14.2
         }
       ]
     },
     {
-      "phrase": "gta live gameplay",
+      "phrase": "time",
+      "video_count": 4,
+      "momentum": 18.09,
+      "regions": [
+        "GB"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "ozEBioseaC8",
+          "title": "First Time At A Fancy Restaurant 😭",
+          "channel": "Junivo",
+          "thumbnail": "https://i.ytimg.com/vi/ozEBioseaC8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=ozEBioseaC8",
+          "views": 24601526,
+          "age_hours": 59.6
+        },
+        {
+          "id": "AzxrxiCID5Y",
+          "title": "One Last Time.. | Final Life | Finale",
+          "channel": "SmallishBeans",
+          "thumbnail": "https://i.ytimg.com/vi/AzxrxiCID5Y/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=AzxrxiCID5Y",
+          "views": 228065,
+          "age_hours": 17.0
+        },
+        {
+          "id": "fOZqppr_dnY",
+          "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+          "channel": "Christmas Winter Melodies",
+          "thumbnail": "https://i.ytimg.com/vi/fOZqppr_dnY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=fOZqppr_dnY",
+          "views": 602444,
+          "age_hours": 50.2
+        }
+      ]
+    },
+    {
+      "phrase": "bachpan ki purani",
       "video_count": 2,
-      "momentum": 18.15,
+      "momentum": 18.03,
       "regions": [
         "IN"
       ],
       "lang": "en",
       "example_videos": [
         {
-          "id": "TPjrV4KMHG8",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-          "views": 3391461,
-          "age_hours": 1.0
+          "id": "fJhBY0H5zH0",
+          "title": "Bachpan ki purani yaadein 🥰🥹|#cooking #food #vlogging #vlog ##dailyvlog #shorts",
+          "channel": "Mik 33 vlog ",
+          "thumbnail": "https://i.ytimg.com/vi/fJhBY0H5zH0/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=fJhBY0H5zH0",
+          "views": 25467667,
+          "age_hours": 23.9
         },
         {
-          "id": "Cec9hhh_SZc",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-          "views": 7523369,
-          "age_hours": 22.2
-        }
-      ]
-    },
-    {
-      "phrase": "live gameplay truck",
-      "video_count": 2,
-      "momentum": 18.15,
-      "regions": [
-        "IN"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "TPjrV4KMHG8",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-          "views": 3391461,
-          "age_hours": 1.0
-        },
-        {
-          "id": "Cec9hhh_SZc",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-          "views": 7523369,
-          "age_hours": 22.2
-        }
-      ]
-    },
-    {
-      "phrase": "gameplay truck gta5",
-      "video_count": 2,
-      "momentum": 18.15,
-      "regions": [
-        "IN"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "TPjrV4KMHG8",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-          "views": 3391461,
-          "age_hours": 1.0
-        },
-        {
-          "id": "Cec9hhh_SZc",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-          "views": 7523369,
-          "age_hours": 22.2
-        }
-      ]
-    },
-    {
-      "phrase": "truck gta5 gtav",
-      "video_count": 2,
-      "momentum": 18.15,
-      "regions": [
-        "IN"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "TPjrV4KMHG8",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-          "views": 3391461,
-          "age_hours": 1.0
-        },
-        {
-          "id": "Cec9hhh_SZc",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-          "views": 7523369,
-          "age_hours": 22.2
-        }
-      ]
-    },
-    {
-      "phrase": "gta5 gtav gaming",
-      "video_count": 2,
-      "momentum": 18.15,
-      "regions": [
-        "IN"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "TPjrV4KMHG8",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-          "views": 3391461,
-          "age_hours": 1.0
-        },
-        {
-          "id": "Cec9hhh_SZc",
-          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-          "channel": "PAJI IS LIVE",
-          "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-          "views": 7523369,
-          "age_hours": 22.2
+          "id": "Uq1IOM_wwtk",
+          "title": "Bachpan ki purani yaadien 🥰😭 #newminivlog #vlog #ashortaday #shorts #minivlog",
+          "channel": "Shuba Ki Duniya",
+          "thumbnail": "https://i.ytimg.com/vi/Uq1IOM_wwtk/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Uq1IOM_wwtk",
+          "views": 31532374,
+          "age_hours": 47.9
         }
       ]
     },
     {
       "phrase": "chipotle bowl ordering",
       "video_count": 2,
-      "momentum": 17.5,
+      "momentum": 17.42,
       "regions": [
         "US"
       ],
@@ -872,8 +794,8 @@
           "channel": "Kevlar",
           "thumbnail": "https://i.ytimg.com/vi/jbpvjzYxqO0/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=jbpvjzYxqO0",
-          "views": 34247369,
-          "age_hours": 79.4
+          "views": 35261685,
+          "age_hours": 87.5
         },
         {
           "id": "9AXOjHwur_w",
@@ -881,15 +803,15 @@
           "channel": "Zack D. Films",
           "thumbnail": "https://i.ytimg.com/vi/9AXOjHwur_w/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=9AXOjHwur_w",
-          "views": 33309861,
-          "age_hours": 148.6
+          "views": 33493443,
+          "age_hours": 156.7
         }
       ]
     },
     {
       "phrase": "bowl ordering hack",
       "video_count": 2,
-      "momentum": 17.5,
+      "momentum": 17.42,
       "regions": [
         "US"
       ],
@@ -901,8 +823,8 @@
           "channel": "Kevlar",
           "thumbnail": "https://i.ytimg.com/vi/jbpvjzYxqO0/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=jbpvjzYxqO0",
-          "views": 34247369,
-          "age_hours": 79.4
+          "views": 35261685,
+          "age_hours": 87.5
         },
         {
           "id": "9AXOjHwur_w",
@@ -910,84 +832,153 @@
           "channel": "Zack D. Films",
           "thumbnail": "https://i.ytimg.com/vi/9AXOjHwur_w/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=9AXOjHwur_w",
-          "views": 33309861,
-          "age_hours": 148.6
+          "views": 33493443,
+          "age_hours": 156.7
         }
       ]
     },
     {
-      "phrase": "diese",
-      "video_count": 4,
-      "momentum": 16.52,
+      "phrase": "gta5 gtav gaming",
+      "video_count": 2,
+      "momentum": 17.13,
       "regions": [
-        "DE"
+        "IN"
       ],
-      "lang": "de",
+      "lang": "en",
       "example_videos": [
         {
-          "id": "ieTYtQ3YgVY",
-          "title": "Versteht du diese Gerichte? #comedyshorts",
-          "channel": "Bayern-COMEDY Bayerischer Humor",
-          "thumbnail": "https://i.ytimg.com/vi/ieTYtQ3YgVY/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ieTYtQ3YgVY",
-          "views": 1405767,
-          "age_hours": 83.1
+          "id": "Bk2rPdilgoI",
+          "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+          "channel": "ADITYAISLIVE",
+          "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+          "views": 1411627,
+          "age_hours": 2.5
         },
         {
-          "id": "ouTB1wgc5e8",
-          "title": "Diese LEGO-Bauweisen sind tatsächlich verboten!😳",
-          "channel": "PeterWeißAlles",
-          "thumbnail": "https://i.ytimg.com/vi/ouTB1wgc5e8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ouTB1wgc5e8",
-          "views": 1467933,
-          "age_hours": 85.1
-        },
-        {
-          "id": "Jn_lg5PUIGw",
-          "title": "Diese Folierung überzeugt sogar Serkan⁉️😱",
-          "channel": "OMID MOUAZZEN",
-          "thumbnail": "https://i.ytimg.com/vi/Jn_lg5PUIGw/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Jn_lg5PUIGw",
-          "views": 830746,
-          "age_hours": 56.5
+          "id": "TPjrV4KMHG8",
+          "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
+          "channel": "PAJI IS LIVE",
+          "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
+          "views": 3539474,
+          "age_hours": 8.1
         }
       ]
     },
     {
-      "phrase": "party",
-      "video_count": 4,
-      "momentum": 16.13,
+      "phrase": "live gta5 shortslive",
+      "video_count": 2,
+      "momentum": 16.8,
+      "regions": [
+        "IN"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "5AP2QoRtxSQ",
+          "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+          "channel": "BOSS GAMING",
+          "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+          "views": 2916718,
+          "age_hours": 5.1
+        },
+        {
+          "id": "fs4n9j0MeDA",
+          "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+          "channel": "HWC Gamerz",
+          "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
+          "views": 4450772,
+          "age_hours": 17.7
+        }
+      ]
+    },
+    {
+      "phrase": "gta5 shortslive gaming",
+      "video_count": 2,
+      "momentum": 16.8,
+      "regions": [
+        "IN"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "5AP2QoRtxSQ",
+          "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+          "channel": "BOSS GAMING",
+          "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+          "views": 2916718,
+          "age_hours": 5.1
+        },
+        {
+          "id": "fs4n9j0MeDA",
+          "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+          "channel": "HWC Gamerz",
+          "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
+          "views": 4450772,
+          "age_hours": 17.7
+        }
+      ]
+    },
+    {
+      "phrase": "ranking best iphone",
+      "video_count": 2,
+      "momentum": 15.68,
       "regions": [
         "US"
       ],
       "lang": "en",
       "example_videos": [
         {
-          "id": "ZNvD-7LDyg8",
-          "title": "🔴LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
-          "channel": "TheBurntPeanut",
-          "thumbnail": "https://i.ytimg.com/vi/ZNvD-7LDyg8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ZNvD-7LDyg8",
-          "views": 1251851,
-          "age_hours": 19.4
+          "id": "msO9952jmbY",
+          "title": "Ranking The Best iPhone Duo Surprise Ever",
+          "channel": "Monk buzz",
+          "thumbnail": "https://i.ytimg.com/vi/msO9952jmbY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=msO9952jmbY",
+          "views": 17842232,
+          "age_hours": 64.9
         },
         {
-          "id": "M7ml_xtI744",
-          "title": "Another Pressley Christmas Party In The Books - We Had So Much Fun!",
-          "channel": "Celebrating Appalachia",
-          "thumbnail": "https://i.ytimg.com/vi/M7ml_xtI744/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=M7ml_xtI744",
-          "views": 50600,
-          "age_hours": 28.1
+          "id": "0MEhpo5RPnw",
+          "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
+          "channel": "DN Shorts",
+          "thumbnail": "https://i.ytimg.com/vi/0MEhpo5RPnw/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=0MEhpo5RPnw",
+          "views": 10968828,
+          "age_hours": 179.0
+        }
+      ]
+    },
+    {
+      "phrase": "best iphone duo",
+      "video_count": 2,
+      "momentum": 15.68,
+      "regions": [
+        "US"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "msO9952jmbY",
+          "title": "Ranking The Best iPhone Duo Surprise Ever",
+          "channel": "Monk buzz",
+          "thumbnail": "https://i.ytimg.com/vi/msO9952jmbY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=msO9952jmbY",
+          "views": 17842232,
+          "age_hours": 64.9
         },
         {
-          "id": "ggZOuSI-ZVc",
-          "title": "OUR HUGE HOUSEWARMING PARTY + White Elephant!!! VLOGMAS 2026",
-          "channel": "RemLife",
-          "thumbnail": "https://i.ytimg.com/vi/ggZOuSI-ZVc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ggZOuSI-ZVc",
-          "views": 163743,
-          "age_hours": 35.1
+          "id": "0MEhpo5RPnw",
+          "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
+          "channel": "DN Shorts",
+          "thumbnail": "https://i.ytimg.com/vi/0MEhpo5RPnw/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=0MEhpo5RPnw",
+          "views": 10968828,
+          "age_hours": 179.0
         }
       ]
     }
@@ -997,20 +988,67 @@
       {
         "phrase": "gta live",
         "video_count": 4,
-        "momentum": 28.48,
+        "momentum": 28.28,
         "regions": [
           "IN"
         ],
         "lang": "en",
         "example_videos": [
           {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
+          },
+          {
+            "id": "Bk2rPdilgoI",
+            "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+            "channel": "ADITYAISLIVE",
+            "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+            "views": 1411627,
+            "age_hours": 2.5
+          },
+          {
             "id": "TPjrV4KMHG8",
             "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
             "channel": "PAJI IS LIVE",
             "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
+            "views": 3539474,
+            "age_hours": 8.1
+          }
+        ]
+      },
+      {
+        "phrase": "gta live gta5",
+        "video_count": 3,
+        "momentum": 25.45,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
+          },
+          {
+            "id": "Bk2rPdilgoI",
+            "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+            "channel": "ADITYAISLIVE",
+            "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+            "views": 1411627,
+            "age_hours": 2.5
           },
           {
             "id": "fs4n9j0MeDA",
@@ -1018,169 +1056,207 @@
             "channel": "HWC Gamerz",
             "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
-            "views": 4449579,
+            "views": 4450772,
+            "age_hours": 17.7
+          }
+        ]
+      },
+      {
+        "phrase": "gta5",
+        "video_count": 4,
+        "momentum": 22.62,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
+          },
+          {
+            "id": "Bk2rPdilgoI",
+            "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+            "channel": "ADITYAISLIVE",
+            "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+            "views": 1411627,
+            "age_hours": 2.5
+          },
+          {
+            "id": "TPjrV4KMHG8",
+            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
+            "channel": "PAJI IS LIVE",
+            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
+            "views": 3539474,
+            "age_hours": 8.1
+          }
+        ]
+      },
+      {
+        "phrase": "sheru",
+        "video_count": 4,
+        "momentum": 19.87,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "GDc5O0AL21s",
+            "title": "Sheru bhai vs patang competition🪁🦁😂 #schoollife #funny #motivation #comedy",
+            "channel": "Gulshan Kalra",
+            "thumbnail": "https://i.ytimg.com/vi/GDc5O0AL21s/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=GDc5O0AL21s",
+            "views": 18578358,
+            "age_hours": 26.7
+          },
+          {
+            "id": "gtFyYoy1xz8",
+            "title": "💥🦁 Chhote Sheru Ko Kya Hogya?🤯👼🏻indian Theft Aura Simulator🔥💯",
+            "channel": "D A B B U 🐼",
+            "thumbnail": "https://i.ytimg.com/vi/gtFyYoy1xz8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=gtFyYoy1xz8",
+            "views": 477788,
             "age_hours": 9.6
           },
           {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
+            "id": "XtGu1P9haws",
+            "title": "Finally SHERU BHAI Got New Update😱",
+            "channel": "Target siblings Gamerz",
+            "thumbnail": "https://i.ytimg.com/vi/XtGu1P9haws/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=XtGu1P9haws",
+            "views": 667518,
+            "age_hours": 25.7
           }
         ]
       },
       {
-        "phrase": "gta live gameplay",
+        "phrase": "bachpan ki purani",
         "video_count": 2,
-        "momentum": 18.15,
+        "momentum": 18.03,
         "regions": [
           "IN"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
+            "id": "fJhBY0H5zH0",
+            "title": "Bachpan ki purani yaadein 🥰🥹|#cooking #food #vlogging #vlog ##dailyvlog #shorts",
+            "channel": "Mik 33 vlog ",
+            "thumbnail": "https://i.ytimg.com/vi/fJhBY0H5zH0/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fJhBY0H5zH0",
+            "views": 25467667,
+            "age_hours": 23.9
           },
           {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
-          }
-        ]
-      },
-      {
-        "phrase": "live gameplay truck",
-        "video_count": 2,
-        "momentum": 18.15,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
-          },
-          {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
-          }
-        ]
-      },
-      {
-        "phrase": "gameplay truck gta5",
-        "video_count": 2,
-        "momentum": 18.15,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
-          },
-          {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
-          }
-        ]
-      },
-      {
-        "phrase": "truck gta5 gtav",
-        "video_count": 2,
-        "momentum": 18.15,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
-          },
-          {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
+            "id": "Uq1IOM_wwtk",
+            "title": "Bachpan ki purani yaadien 🥰😭 #newminivlog #vlog #ashortaday #shorts #minivlog",
+            "channel": "Shuba Ki Duniya",
+            "thumbnail": "https://i.ytimg.com/vi/Uq1IOM_wwtk/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Uq1IOM_wwtk",
+            "views": 31532374,
+            "age_hours": 47.9
           }
         ]
       },
       {
         "phrase": "gta5 gtav gaming",
         "video_count": 2,
-        "momentum": 18.15,
+        "momentum": 17.13,
         "regions": [
           "IN"
         ],
         "lang": "en",
         "example_videos": [
           {
+            "id": "Bk2rPdilgoI",
+            "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+            "channel": "ADITYAISLIVE",
+            "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+            "views": 1411627,
+            "age_hours": 2.5
+          },
+          {
             "id": "TPjrV4KMHG8",
             "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
             "channel": "PAJI IS LIVE",
             "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
+            "views": 3539474,
+            "age_hours": 8.1
+          }
+        ]
+      },
+      {
+        "phrase": "live gta5 shortslive",
+        "video_count": 2,
+        "momentum": 16.8,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
           },
           {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
+            "id": "fs4n9j0MeDA",
+            "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+            "channel": "HWC Gamerz",
+            "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
+            "views": 4450772,
+            "age_hours": 17.7
+          }
+        ]
+      },
+      {
+        "phrase": "gta5 shortslive gaming",
+        "video_count": 2,
+        "momentum": 16.8,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
+          },
+          {
+            "id": "fs4n9j0MeDA",
+            "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+            "channel": "HWC Gamerz",
+            "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
+            "views": 4450772,
+            "age_hours": 17.7
           }
         ]
       },
       {
         "phrase": "samsung galaxy",
         "video_count": 2,
-        "momentum": 14.6,
+        "momentum": 14.58,
         "regions": [
           "IN"
         ],
@@ -1192,8 +1268,8 @@
             "channel": "Gourab Nill",
             "thumbnail": "https://i.ytimg.com/vi/I9Ix9H53pLo/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=I9Ix9H53pLo",
-            "views": 271198238,
-            "age_hours": 327.0
+            "views": 271199698,
+            "age_hours": 335.1
           },
           {
             "id": "QtI3LAfiWYY",
@@ -1201,44 +1277,15 @@
             "channel": "Smartphone Review Hub",
             "thumbnail": "https://i.ytimg.com/vi/QtI3LAfiWYY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=QtI3LAfiWYY",
-            "views": 142854930,
-            "age_hours": 308.2
-          }
-        ]
-      },
-      {
-        "phrase": "i turned",
-        "video_count": 2,
-        "momentum": 14.15,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "VCFc0-r09Ow",
-            "title": "I Turned Chocolates Into the CUTEST Birthday Surprise! 😍🍫 #DIYChocolateTower #BestFriendBirthday",
-            "channel": "Inaya creates",
-            "thumbnail": "https://i.ytimg.com/vi/VCFc0-r09Ow/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=VCFc0-r09Ow",
-            "views": 81762434,
-            "age_hours": 207.0
-          },
-          {
-            "id": "7Ey7gVDqmCg",
-            "title": "I Turned Mom’s \"Trash\" Autumn Leaves Into a LUXURY Resin Tray! 😍🍁✨",
-            "channel": "Ruhi Creates",
-            "thumbnail": "https://i.ytimg.com/vi/7Ey7gVDqmCg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=7Ey7gVDqmCg",
-            "views": 26867326,
-            "age_hours": 73.0
+            "views": 142856444,
+            "age_hours": 316.3
           }
         ]
       },
       {
         "phrase": "bhojpuri song",
         "video_count": 2,
-        "momentum": 13.99,
+        "momentum": 13.58,
         "regions": [
           "IN"
         ],
@@ -1250,8 +1297,8 @@
             "channel": "PaRa Music Bhojpuri Dhoom",
             "thumbnail": "https://i.ytimg.com/vi/7Iu4V0MNU8o/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7Iu4V0MNU8o",
-            "views": 1192829,
-            "age_hours": 25.3
+            "views": 1480950,
+            "age_hours": 33.4
           },
           {
             "id": "m_qr7flvb8A",
@@ -1259,15 +1306,15 @@
             "channel": "GMJ - Global Music Junction - Bhojpuri",
             "thumbnail": "https://i.ytimg.com/vi/m_qr7flvb8A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=m_qr7flvb8A",
-            "views": 1615235,
-            "age_hours": 25.9
+            "views": 2027320,
+            "age_hours": 34.0
           }
         ]
       },
       {
         "phrase": "shorts minivlog",
         "video_count": 2,
-        "momentum": 13.59,
+        "momentum": 13.55,
         "regions": [
           "IN"
         ],
@@ -1279,8 +1326,8 @@
             "channel": "Shuba Ki Duniya",
             "thumbnail": "https://i.ytimg.com/vi/Uq1IOM_wwtk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Uq1IOM_wwtk",
-            "views": 29896257,
-            "age_hours": 39.8
+            "views": 31532374,
+            "age_hours": 47.9
           },
           {
             "id": "2HZxAo0diV0",
@@ -1288,44 +1335,15 @@
             "channel": "Masti Ki Basti",
             "thumbnail": "https://i.ytimg.com/vi/2HZxAo0diV0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=2HZxAo0diV0",
-            "views": 35958203,
-            "age_hours": 518.6
-          }
-        ]
-      },
-      {
-        "phrase": "i found",
-        "video_count": 2,
-        "momentum": 13.56,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "2XdFeq1DtGc",
-            "title": "I Found Mini Remote Control JCB in Crax Curls 😱 #shorts",
-            "channel": "Desi Trial Sahil",
-            "thumbnail": "https://i.ytimg.com/vi/2XdFeq1DtGc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=2XdFeq1DtGc",
-            "views": 31660835,
-            "age_hours": 115.6
-          },
-          {
-            "id": "hwGLREzZhHM",
-            "title": "I found Hanuman ji mace in biscuit 😱 #shorts",
-            "channel": "Just a shivam",
-            "thumbnail": "https://i.ytimg.com/vi/hwGLREzZhHM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=hwGLREzZhHM",
-            "views": 22173454,
-            "age_hours": 87.1
+            "views": 38738612,
+            "age_hours": 526.7
           }
         ]
       },
       {
         "phrase": "iphone pro",
         "video_count": 2,
-        "momentum": 13.37,
+        "momentum": 13.33,
         "regions": [
           "IN"
         ],
@@ -1337,8 +1355,8 @@
             "channel": "Smartphone Review Hub",
             "thumbnail": "https://i.ytimg.com/vi/QtI3LAfiWYY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=QtI3LAfiWYY",
-            "views": 142854930,
-            "age_hours": 308.2
+            "views": 142856444,
+            "age_hours": 316.3
           },
           {
             "id": "UxdCi2nU1rw",
@@ -1346,256 +1364,46 @@
             "channel": "Next Univerz",
             "thumbnail": "https://i.ytimg.com/vi/UxdCi2nU1rw/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=UxdCi2nU1rw",
-            "views": 9517091,
-            "age_hours": 134.1
+            "views": 9591974,
+            "age_hours": 142.2
           }
         ]
       },
       {
-        "phrase": "sheru riya",
+        "phrase": "sheru bhai",
         "video_count": 2,
-        "momentum": 11.34,
+        "momentum": 13.24,
         "regions": [
           "IN"
         ],
-        "lang": "pt",
+        "lang": "en",
         "example_videos": [
           {
-            "id": "vHXPd3gc_bo",
-            "title": "💥🥦Sheru Riya Se Milne Khet Me Pahuncha 💃🏻🤯 Indian Thetft Aura Simulator 🔥💯",
-            "channel": "D A B B U 🐼",
-            "thumbnail": "https://i.ytimg.com/vi/vHXPd3gc_bo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=vHXPd3gc_bo",
-            "views": 2971492,
-            "age_hours": 68.1
+            "id": "GDc5O0AL21s",
+            "title": "Sheru bhai vs patang competition🪁🦁😂 #schoollife #funny #motivation #comedy",
+            "channel": "Gulshan Kalra",
+            "thumbnail": "https://i.ytimg.com/vi/GDc5O0AL21s/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=GDc5O0AL21s",
+            "views": 18578358,
+            "age_hours": 26.7
           },
           {
-            "id": "GPgc-ncEoM8",
-            "title": "💥🥦Sheru Riya Or Mulli Se Milne Khet Me Pahunch Gya 💃🏻🤯 Indian Theft Aura Simulator 🔥💯",
-            "channel": "Max Zone",
-            "thumbnail": "https://i.ytimg.com/vi/GPgc-ncEoM8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=GPgc-ncEoM8",
-            "views": 507465,
-            "age_hours": 21.0
-          }
-        ]
-      },
-      {
-        "phrase": "milne khet",
-        "video_count": 2,
-        "momentum": 11.34,
-        "regions": [
-          "IN"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "vHXPd3gc_bo",
-            "title": "💥🥦Sheru Riya Se Milne Khet Me Pahuncha 💃🏻🤯 Indian Thetft Aura Simulator 🔥💯",
-            "channel": "D A B B U 🐼",
-            "thumbnail": "https://i.ytimg.com/vi/vHXPd3gc_bo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=vHXPd3gc_bo",
-            "views": 2971492,
-            "age_hours": 68.1
-          },
-          {
-            "id": "GPgc-ncEoM8",
-            "title": "💥🥦Sheru Riya Or Mulli Se Milne Khet Me Pahunch Gya 💃🏻🤯 Indian Theft Aura Simulator 🔥💯",
-            "channel": "Max Zone",
-            "thumbnail": "https://i.ytimg.com/vi/GPgc-ncEoM8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=GPgc-ncEoM8",
-            "views": 507465,
-            "age_hours": 21.0
-          }
-        ]
-      },
-      {
-        "phrase": "aura simulator",
-        "video_count": 2,
-        "momentum": 11.34,
-        "regions": [
-          "IN"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "vHXPd3gc_bo",
-            "title": "💥🥦Sheru Riya Se Milne Khet Me Pahuncha 💃🏻🤯 Indian Thetft Aura Simulator 🔥💯",
-            "channel": "D A B B U 🐼",
-            "thumbnail": "https://i.ytimg.com/vi/vHXPd3gc_bo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=vHXPd3gc_bo",
-            "views": 2971492,
-            "age_hours": 68.1
-          },
-          {
-            "id": "GPgc-ncEoM8",
-            "title": "💥🥦Sheru Riya Or Mulli Se Milne Khet Me Pahunch Gya 💃🏻🤯 Indian Theft Aura Simulator 🔥💯",
-            "channel": "Max Zone",
-            "thumbnail": "https://i.ytimg.com/vi/GPgc-ncEoM8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=GPgc-ncEoM8",
-            "views": 507465,
-            "age_hours": 21.0
+            "id": "XtGu1P9haws",
+            "title": "Finally SHERU BHAI Got New Update😱",
+            "channel": "Target siblings Gamerz",
+            "thumbnail": "https://i.ytimg.com/vi/XtGu1P9haws/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=XtGu1P9haws",
+            "views": 667518,
+            "age_hours": 25.7
           }
         ]
       }
     ],
     "US": [
       {
-        "phrase": "christmas",
-        "video_count": 7,
-        "momentum": 32.82,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "LQisbDBb1Ac",
-            "title": "When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas",
-            "channel": "The Johnson Brothers",
-            "thumbnail": "https://i.ytimg.com/vi/LQisbDBb1Ac/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=LQisbDBb1Ac",
-            "views": 9662451,
-            "age_hours": 28.1
-          },
-          {
-            "id": "8fBcxoVcj2g",
-            "title": "REAL NEW YORK Christmas Cheer😅",
-            "channel": "PaintByMish Official ",
-            "thumbnail": "https://i.ytimg.com/vi/8fBcxoVcj2g/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=8fBcxoVcj2g",
-            "views": 4256449,
-            "age_hours": 79.7
-          },
-          {
-            "id": "dI_MVjoctJM",
-            "title": "This Might Be The Best Christmas Horror Game…",
-            "channel": "CaseOh",
-            "thumbnail": "https://i.ytimg.com/vi/dI_MVjoctJM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=dI_MVjoctJM",
-            "views": 1349695,
-            "age_hours": 28.1
-          }
-        ]
-      },
-      {
-        "phrase": "life",
-        "video_count": 5,
-        "momentum": 26.33,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "Z3qC5jLnVIw",
-            "title": "Final Life: Episode 8 - THE FINALE!",
-            "channel": "Grian",
-            "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-            "views": 742073,
-            "age_hours": 10.1
-          },
-          {
-            "id": "n1gHm0pqn6E",
-            "title": "Fix Your Life Draft!🤣🏝️ #draft #games",
-            "channel": "Waterboyz",
-            "thumbnail": "https://i.ytimg.com/vi/n1gHm0pqn6E/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=n1gHm0pqn6E",
-            "views": 8778012,
-            "age_hours": 30.4
-          },
-          {
-            "id": "yvyK7NRCRAg",
-            "title": "Good Game - FINAL LIFE #8",
-            "channel": "GeminiTay",
-            "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-            "views": 241806,
-            "age_hours": 10.4
-          }
-        ]
-      },
-      {
-        "phrase": "final life",
-        "video_count": 3,
-        "momentum": 21.35,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "Z3qC5jLnVIw",
-            "title": "Final Life: Episode 8 - THE FINALE!",
-            "channel": "Grian",
-            "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-            "views": 742073,
-            "age_hours": 10.1
-          },
-          {
-            "id": "yvyK7NRCRAg",
-            "title": "Good Game - FINAL LIFE #8",
-            "channel": "GeminiTay",
-            "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-            "views": 241806,
-            "age_hours": 10.4
-          },
-          {
-            "id": "W_C7UJoYPGU",
-            "title": "FINAL LIFE: End of an era",
-            "channel": "Mumbo Jumbo",
-            "thumbnail": "https://i.ytimg.com/vi/W_C7UJoYPGU/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
-            "views": 325339,
-            "age_hours": 8.9
-          }
-        ]
-      },
-      {
-        "phrase": "final",
-        "video_count": 4,
-        "momentum": 21.34,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "Z3qC5jLnVIw",
-            "title": "Final Life: Episode 8 - THE FINALE!",
-            "channel": "Grian",
-            "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-            "views": 742073,
-            "age_hours": 10.1
-          },
-          {
-            "id": "yvyK7NRCRAg",
-            "title": "Good Game - FINAL LIFE #8",
-            "channel": "GeminiTay",
-            "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-            "views": 241806,
-            "age_hours": 10.4
-          },
-          {
-            "id": "W_C7UJoYPGU",
-            "title": "FINAL LIFE: End of an era",
-            "channel": "Mumbo Jumbo",
-            "thumbnail": "https://i.ytimg.com/vi/W_C7UJoYPGU/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
-            "views": 325339,
-            "age_hours": 8.9
-          }
-        ]
-      },
-      {
         "phrase": "iphone",
         "video_count": 4,
-        "momentum": 20.76,
+        "momentum": 20.73,
         "regions": [
           "US"
         ],
@@ -1607,8 +1415,8 @@
             "channel": "Monk buzz",
             "thumbnail": "https://i.ytimg.com/vi/msO9952jmbY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=msO9952jmbY",
-            "views": 14998901,
-            "age_hours": 56.8
+            "views": 17842232,
+            "age_hours": 64.9
           },
           {
             "id": "KejTmSxnX3k",
@@ -1616,8 +1424,8 @@
             "channel": "Marvin Blend 2",
             "thumbnail": "https://i.ytimg.com/vi/KejTmSxnX3k/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KejTmSxnX3k",
-            "views": 14740941,
-            "age_hours": 58.3
+            "views": 16919402,
+            "age_hours": 66.4
           },
           {
             "id": "0MEhpo5RPnw",
@@ -1625,15 +1433,91 @@
             "channel": "DN Shorts",
             "thumbnail": "https://i.ytimg.com/vi/0MEhpo5RPnw/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=0MEhpo5RPnw",
-            "views": 10947772,
-            "age_hours": 170.9
+            "views": 10968828,
+            "age_hours": 179.0
+          }
+        ]
+      },
+      {
+        "phrase": "life",
+        "video_count": 4,
+        "momentum": 20.06,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "Z3qC5jLnVIw",
+            "title": "Final Life: Episode 8 - THE FINALE!",
+            "channel": "Grian",
+            "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
+            "views": 1041699,
+            "age_hours": 18.2
+          },
+          {
+            "id": "n1gHm0pqn6E",
+            "title": "Fix Your Life Draft!🤣🏝️ #draft #games",
+            "channel": "Waterboyz",
+            "thumbnail": "https://i.ytimg.com/vi/n1gHm0pqn6E/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=n1gHm0pqn6E",
+            "views": 9306373,
+            "age_hours": 38.5
+          },
+          {
+            "id": "W_C7UJoYPGU",
+            "title": "FINAL LIFE: End of an era",
+            "channel": "Mumbo Jumbo",
+            "thumbnail": "https://i.ytimg.com/vi/W_C7UJoYPGU/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
+            "views": 499981,
+            "age_hours": 17.0
+          }
+        ]
+      },
+      {
+        "phrase": "christmas",
+        "video_count": 4,
+        "momentum": 19.3,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "LQisbDBb1Ac",
+            "title": "When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas",
+            "channel": "The Johnson Brothers",
+            "thumbnail": "https://i.ytimg.com/vi/LQisbDBb1Ac/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=LQisbDBb1Ac",
+            "views": 9939650,
+            "age_hours": 36.2
+          },
+          {
+            "id": "8fBcxoVcj2g",
+            "title": "REAL NEW YORK Christmas Cheer😅",
+            "channel": "PaintByMish Official ",
+            "thumbnail": "https://i.ytimg.com/vi/8fBcxoVcj2g/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=8fBcxoVcj2g",
+            "views": 4412554,
+            "age_hours": 87.9
+          },
+          {
+            "id": "yVwfhx8qBUM",
+            "title": "Here’s Why You’re NOT Getting a PS5 for Christmas… 🎄😭",
+            "channel": "Wire & Plug ",
+            "thumbnail": "https://i.ytimg.com/vi/yVwfhx8qBUM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=yVwfhx8qBUM",
+            "views": 993973,
+            "age_hours": 73.0
           }
         ]
       },
       {
         "phrase": "chipotle bowl ordering",
         "video_count": 2,
-        "momentum": 17.5,
+        "momentum": 17.42,
         "regions": [
           "US"
         ],
@@ -1645,8 +1529,8 @@
             "channel": "Kevlar",
             "thumbnail": "https://i.ytimg.com/vi/jbpvjzYxqO0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jbpvjzYxqO0",
-            "views": 34247369,
-            "age_hours": 79.4
+            "views": 35261685,
+            "age_hours": 87.5
           },
           {
             "id": "9AXOjHwur_w",
@@ -1654,15 +1538,15 @@
             "channel": "Zack D. Films",
             "thumbnail": "https://i.ytimg.com/vi/9AXOjHwur_w/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9AXOjHwur_w",
-            "views": 33309861,
-            "age_hours": 148.6
+            "views": 33493443,
+            "age_hours": 156.7
           }
         ]
       },
       {
         "phrase": "bowl ordering hack",
         "video_count": 2,
-        "momentum": 17.5,
+        "momentum": 17.42,
         "regions": [
           "US"
         ],
@@ -1674,8 +1558,8 @@
             "channel": "Kevlar",
             "thumbnail": "https://i.ytimg.com/vi/jbpvjzYxqO0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jbpvjzYxqO0",
-            "views": 34247369,
-            "age_hours": 79.4
+            "views": 35261685,
+            "age_hours": 87.5
           },
           {
             "id": "9AXOjHwur_w",
@@ -1683,46 +1567,8 @@
             "channel": "Zack D. Films",
             "thumbnail": "https://i.ytimg.com/vi/9AXOjHwur_w/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9AXOjHwur_w",
-            "views": 33309861,
-            "age_hours": 148.6
-          }
-        ]
-      },
-      {
-        "phrase": "party",
-        "video_count": 4,
-        "momentum": 16.13,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "ZNvD-7LDyg8",
-            "title": "🔴LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
-            "channel": "TheBurntPeanut",
-            "thumbnail": "https://i.ytimg.com/vi/ZNvD-7LDyg8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ZNvD-7LDyg8",
-            "views": 1251851,
-            "age_hours": 19.4
-          },
-          {
-            "id": "M7ml_xtI744",
-            "title": "Another Pressley Christmas Party In The Books - We Had So Much Fun!",
-            "channel": "Celebrating Appalachia",
-            "thumbnail": "https://i.ytimg.com/vi/M7ml_xtI744/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=M7ml_xtI744",
-            "views": 50600,
-            "age_hours": 28.1
-          },
-          {
-            "id": "ggZOuSI-ZVc",
-            "title": "OUR HUGE HOUSEWARMING PARTY + White Elephant!!! VLOGMAS 2026",
-            "channel": "RemLife",
-            "thumbnail": "https://i.ytimg.com/vi/ggZOuSI-ZVc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ggZOuSI-ZVc",
-            "views": 163743,
-            "age_hours": 35.1
+            "views": 33493443,
+            "age_hours": 156.7
           }
         ]
       },
@@ -1741,8 +1587,8 @@
             "channel": "Monk buzz",
             "thumbnail": "https://i.ytimg.com/vi/msO9952jmbY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=msO9952jmbY",
-            "views": 14998901,
-            "age_hours": 56.8
+            "views": 17842232,
+            "age_hours": 64.9
           },
           {
             "id": "0MEhpo5RPnw",
@@ -1750,8 +1596,8 @@
             "channel": "DN Shorts",
             "thumbnail": "https://i.ytimg.com/vi/0MEhpo5RPnw/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=0MEhpo5RPnw",
-            "views": 10947772,
-            "age_hours": 170.9
+            "views": 10968828,
+            "age_hours": 179.0
           }
         ]
       },
@@ -1770,8 +1616,8 @@
             "channel": "Monk buzz",
             "thumbnail": "https://i.ytimg.com/vi/msO9952jmbY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=msO9952jmbY",
-            "views": 14998901,
-            "age_hours": 56.8
+            "views": 17842232,
+            "age_hours": 64.9
           },
           {
             "id": "0MEhpo5RPnw",
@@ -1779,86 +1625,17 @@
             "channel": "DN Shorts",
             "thumbnail": "https://i.ytimg.com/vi/0MEhpo5RPnw/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=0MEhpo5RPnw",
-            "views": 10947772,
-            "age_hours": 170.9
+            "views": 10968828,
+            "age_hours": 179.0
           }
         ]
       },
       {
-        "phrase": "vlogmas",
-        "video_count": 4,
-        "momentum": 15.1,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "ZPyqGGVZ1AQ",
-            "title": "vlogmas day 12 ✈️🎄🥳 #lisishops #lisi #vlog #getreadywithme #grwm #dayinmylife #vacation",
-            "channel": "Lisi Shops",
-            "thumbnail": "https://i.ytimg.com/vi/ZPyqGGVZ1AQ/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ZPyqGGVZ1AQ",
-            "views": 524065,
-            "age_hours": 151.1
-          },
-          {
-            "id": "ggZOuSI-ZVc",
-            "title": "OUR HUGE HOUSEWARMING PARTY + White Elephant!!! VLOGMAS 2026",
-            "channel": "RemLife",
-            "thumbnail": "https://i.ytimg.com/vi/ggZOuSI-ZVc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ggZOuSI-ZVc",
-            "views": 163743,
-            "age_hours": 35.1
-          },
-          {
-            "id": "DRTpIWODG-A",
-            "title": "HONG KONG DISNEYLAND 🇭🇰🧸 Vlogmas Days 13, 14, & 15!",
-            "channel": "Nicole Laeno",
-            "thumbnail": "https://i.ytimg.com/vi/DRTpIWODG-A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=DRTpIWODG-A",
-            "views": 145031,
-            "age_hours": 50.3
-          }
-        ]
-      },
-      {
-        "phrase": "christmas party",
+        "phrase": "katseyefan eyekon",
         "video_count": 2,
-        "momentum": 9.19,
+        "momentum": 14.26,
         "regions": [
           "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "M7ml_xtI744",
-            "title": "Another Pressley Christmas Party In The Books - We Had So Much Fun!",
-            "channel": "Celebrating Appalachia",
-            "thumbnail": "https://i.ytimg.com/vi/M7ml_xtI744/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=M7ml_xtI744",
-            "views": 50600,
-            "age_hours": 28.1
-          },
-          {
-            "id": "U2p6HntmNmM",
-            "title": "CHRISTMAS PARTY EXTRAVAGANZA!!! 🎄🎁🍾💕 Vlogmas Day 12",
-            "channel": "AlishaMarieVlogs",
-            "thumbnail": "https://i.ytimg.com/vi/U2p6HntmNmM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=U2p6HntmNmM",
-            "views": 235920,
-            "age_hours": 125.1
-          }
-        ]
-      }
-    ],
-    "GB": [
-      {
-        "phrase": "time",
-        "video_count": 5,
-        "momentum": 24.27,
-        "regions": [
-          "GB"
         ],
         "lang": "en",
         "example_videos": [
@@ -1868,33 +1645,56 @@
             "channel": "pierre-anton",
             "thumbnail": "https://i.ytimg.com/vi/DQJpTFymsi0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=DQJpTFymsi0",
-            "views": 10349389,
-            "age_hours": 23.2
+            "views": 12041188,
+            "age_hours": 31.3
           },
           {
-            "id": "ozEBioseaC8",
-            "title": "First Time At A Fancy Restaurant 😭",
-            "channel": "Junivo",
-            "thumbnail": "https://i.ytimg.com/vi/ozEBioseaC8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ozEBioseaC8",
-            "views": 21728821,
-            "age_hours": 51.5
-          },
-          {
-            "id": "AzxrxiCID5Y",
-            "title": "One Last Time.. | Final Life | Finale",
-            "channel": "SmallishBeans",
-            "thumbnail": "https://i.ytimg.com/vi/AzxrxiCID5Y/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=AzxrxiCID5Y",
-            "views": 145656,
-            "age_hours": 8.9
+            "id": "rUspnBxCZ48",
+            "title": "this is how megan got concussed #katseye #gnarly #katseyefan #eyekon #besties #trio",
+            "channel": "pierre-anton",
+            "thumbnail": "https://i.ytimg.com/vi/rUspnBxCZ48/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=rUspnBxCZ48",
+            "views": 24275934,
+            "age_hours": 80.3
           }
         ]
       },
       {
-        "phrase": "first time",
+        "phrase": "final life",
         "video_count": 2,
-        "momentum": 11.59,
+        "momentum": 13.65,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "Z3qC5jLnVIw",
+            "title": "Final Life: Episode 8 - THE FINALE!",
+            "channel": "Grian",
+            "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
+            "views": 1041699,
+            "age_hours": 18.2
+          },
+          {
+            "id": "W_C7UJoYPGU",
+            "title": "FINAL LIFE: End of an era",
+            "channel": "Mumbo Jumbo",
+            "thumbnail": "https://i.ytimg.com/vi/W_C7UJoYPGU/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
+            "views": 499981,
+            "age_hours": 17.0
+          }
+        ]
+      }
+    ],
+    "AU": [],
+    "GB": [
+      {
+        "phrase": "time",
+        "video_count": 4,
+        "momentum": 18.09,
         "regions": [
           "GB"
         ],
@@ -1906,8 +1706,75 @@
             "channel": "Junivo",
             "thumbnail": "https://i.ytimg.com/vi/ozEBioseaC8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=ozEBioseaC8",
-            "views": 21728821,
-            "age_hours": 51.5
+            "views": 24601526,
+            "age_hours": 59.6
+          },
+          {
+            "id": "AzxrxiCID5Y",
+            "title": "One Last Time.. | Final Life | Finale",
+            "channel": "SmallishBeans",
+            "thumbnail": "https://i.ytimg.com/vi/AzxrxiCID5Y/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=AzxrxiCID5Y",
+            "views": 228065,
+            "age_hours": 17.0
+          },
+          {
+            "id": "fOZqppr_dnY",
+            "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+            "channel": "Christmas Winter Melodies",
+            "thumbnail": "https://i.ytimg.com/vi/fOZqppr_dnY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fOZqppr_dnY",
+            "views": 602444,
+            "age_hours": 50.2
+          }
+        ]
+      },
+      {
+        "phrase": "final life",
+        "video_count": 2,
+        "momentum": 12.57,
+        "regions": [
+          "GB"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "yvyK7NRCRAg",
+            "title": "Good Game - FINAL LIFE #8",
+            "channel": "GeminiTay",
+            "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
+            "views": 338239,
+            "age_hours": 18.5
+          },
+          {
+            "id": "AzxrxiCID5Y",
+            "title": "One Last Time.. | Final Life | Finale",
+            "channel": "SmallishBeans",
+            "thumbnail": "https://i.ytimg.com/vi/AzxrxiCID5Y/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=AzxrxiCID5Y",
+            "views": 228065,
+            "age_hours": 17.0
+          }
+        ]
+      },
+      {
+        "phrase": "first time",
+        "video_count": 2,
+        "momentum": 11.48,
+        "regions": [
+          "GB"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "ozEBioseaC8",
+            "title": "First Time At A Fancy Restaurant 😭",
+            "channel": "Junivo",
+            "thumbnail": "https://i.ytimg.com/vi/ozEBioseaC8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=ozEBioseaC8",
+            "views": 24601526,
+            "age_hours": 59.6
           },
           {
             "id": "2QHOnZeBMu8",
@@ -1915,18 +1782,17 @@
             "channel": "Zoe Rae",
             "thumbnail": "https://i.ytimg.com/vi/2QHOnZeBMu8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=2QHOnZeBMu8",
-            "views": 73315,
-            "age_hours": 31.9
+            "views": 78099,
+            "age_hours": 40.0
           }
         ]
       }
     ],
-    "AU": [],
     "BR": [
       {
         "phrase": "iphone",
         "video_count": 5,
-        "momentum": 23.47,
+        "momentum": 23.15,
         "regions": [
           "BR"
         ],
@@ -1938,8 +1804,8 @@
             "channel": "Daniel Augusto",
             "thumbnail": "https://i.ytimg.com/vi/qpR-VMpX418/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qpR-VMpX418",
-            "views": 4455603,
-            "age_hours": 84.1
+            "views": 4629705,
+            "age_hours": 92.2
           },
           {
             "id": "0t-iYY5JG7g",
@@ -1947,8 +1813,8 @@
             "channel": "RC ASSISTEC ",
             "thumbnail": "https://i.ytimg.com/vi/0t-iYY5JG7g/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=0t-iYY5JG7g",
-            "views": 645275,
-            "age_hours": 9.6
+            "views": 738741,
+            "age_hours": 17.7
           },
           {
             "id": "iToOi3xxzvY",
@@ -1956,15 +1822,15 @@
             "channel": "PX Neves",
             "thumbnail": "https://i.ytimg.com/vi/iToOi3xxzvY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=iToOi3xxzvY",
-            "views": 4949794,
-            "age_hours": 156.1
+            "views": 4958470,
+            "age_hours": 164.2
           }
         ]
       },
       {
         "phrase": "tudo",
         "video_count": 4,
-        "momentum": 20.23,
+        "momentum": 19.16,
         "regions": [
           "BR"
         ],
@@ -1976,8 +1842,8 @@
             "channel": "Time sports pro",
             "thumbnail": "https://i.ytimg.com/vi/SD-inBHMJMg/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=SD-inBHMJMg",
-            "views": 2935494,
-            "age_hours": 17.1
+            "views": 3249569,
+            "age_hours": 25.3
           },
           {
             "id": "FMYI7Xfj4fY",
@@ -1985,24 +1851,24 @@
             "channel": "Jara BR!",
             "thumbnail": "https://i.ytimg.com/vi/FMYI7Xfj4fY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=FMYI7Xfj4fY",
-            "views": 4844215,
-            "age_hours": 49.6
+            "views": 4861233,
+            "age_hours": 57.7
           },
           {
-            "id": "o4_rk5RtVhY",
-            "title": "2 DIAS ORGANIZANDO TUDO PARA MINHA VIAGEM| COMPRAS, MALA PRONTA E DIA DE BELEZA PARA O GRANDE DIA 🥹",
-            "channel": "Aline Silva ",
-            "thumbnail": "https://i.ytimg.com/vi/o4_rk5RtVhY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=o4_rk5RtVhY",
-            "views": 45787,
-            "age_hours": 4.9
+            "id": "lvz9cPnwWRY",
+            "title": "tocar em blocos e mobs  = ENCANTAR TUDO",
+            "channel": "Mendrux",
+            "thumbnail": "https://i.ytimg.com/vi/lvz9cPnwWRY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=lvz9cPnwWRY",
+            "views": 186204,
+            "age_hours": 14.2
           }
         ]
       },
       {
         "phrase": "iphone pro max",
         "video_count": 2,
-        "momentum": 14.38,
+        "momentum": 14.31,
         "regions": [
           "BR"
         ],
@@ -2014,8 +1880,8 @@
             "channel": "Daniel Augusto",
             "thumbnail": "https://i.ytimg.com/vi/qpR-VMpX418/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qpR-VMpX418",
-            "views": 4455603,
-            "age_hours": 84.1
+            "views": 4629705,
+            "age_hours": 92.2
           },
           {
             "id": "iToOi3xxzvY",
@@ -2023,15 +1889,15 @@
             "channel": "PX Neves",
             "thumbnail": "https://i.ytimg.com/vi/iToOi3xxzvY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=iToOi3xxzvY",
-            "views": 4949794,
-            "age_hours": 156.1
+            "views": 4958470,
+            "age_hours": 164.2
           }
         ]
       },
       {
         "phrase": "trailer oficial dublado",
         "video_count": 2,
-        "momentum": 12.79,
+        "momentum": 12.03,
         "regions": [
           "BR"
         ],
@@ -2043,8 +1909,8 @@
             "channel": "Marvel Brasil",
             "thumbnail": "https://i.ytimg.com/vi/QJimPzNc3gQ/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=QJimPzNc3gQ",
-            "views": 64832,
-            "age_hours": 8.2
+            "views": 76732,
+            "age_hours": 16.3
           },
           {
             "id": "qwMqwzi9THE",
@@ -2052,44 +1918,15 @@
             "channel": "ingresso.com",
             "thumbnail": "https://i.ytimg.com/vi/qwMqwzi9THE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qwMqwzi9THE",
-            "views": 89058,
-            "age_hours": 9.9
-          }
-        ]
-      },
-      {
-        "phrase": "dá pra",
-        "video_count": 2,
-        "momentum": 10.66,
-        "regions": [
-          "BR"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "wTjnEKSBEDo",
-            "title": "O FILHO DO ADIBE DESCOBRINDO QUE DÁ PRA IR DE CARRO DE SP PRO RIO  #jonvlogs #cutpro #shorts",
-            "channel": "jonbdjclips",
-            "thumbnail": "https://i.ytimg.com/vi/wTjnEKSBEDo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=wTjnEKSBEDo",
-            "views": 1647088,
-            "age_hours": 126.4
-          },
-          {
-            "id": "e8-Hz4SrNzg",
-            "title": "Quem disse que dia de chuva não dá pra sair? #shorts  projetor: https://dada.link/VjStGz #bettdow",
-            "channel": "Manas MaGia em família - Gi & Nuki",
-            "thumbnail": "https://i.ytimg.com/vi/e8-Hz4SrNzg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=e8-Hz4SrNzg",
-            "views": 409684,
-            "age_hours": 28.9
+            "views": 106351,
+            "age_hours": 18.0
           }
         ]
       },
       {
         "phrase": "mc dricka",
         "video_count": 2,
-        "momentum": 10.62,
+        "momentum": 10.28,
         "regions": [
           "BR"
         ],
@@ -2101,8 +1938,8 @@
             "channel": "DG e Batidão Stronda - Topic",
             "thumbnail": "https://i.ytimg.com/vi/WHPdQb07hKc/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=WHPdQb07hKc",
-            "views": 170171,
-            "age_hours": 11.2
+            "views": 205027,
+            "age_hours": 19.3
           },
           {
             "id": "m9r6zW9vvnE",
@@ -2110,15 +1947,15 @@
             "channel": "NEW FUNK",
             "thumbnail": "https://i.ytimg.com/vi/m9r6zW9vvnE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=m9r6zW9vvnE",
-            "views": 51746,
-            "age_hours": 5.1
+            "views": 111187,
+            "age_hours": 13.2
           }
         ]
       },
       {
         "phrase": "davi motta",
         "video_count": 2,
-        "momentum": 10.62,
+        "momentum": 10.28,
         "regions": [
           "BR"
         ],
@@ -2130,8 +1967,8 @@
             "channel": "DG e Batidão Stronda - Topic",
             "thumbnail": "https://i.ytimg.com/vi/WHPdQb07hKc/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=WHPdQb07hKc",
-            "views": 170171,
-            "age_hours": 11.2
+            "views": 205027,
+            "age_hours": 19.3
           },
           {
             "id": "m9r6zW9vvnE",
@@ -2139,15 +1976,15 @@
             "channel": "NEW FUNK",
             "thumbnail": "https://i.ytimg.com/vi/m9r6zW9vvnE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=m9r6zW9vvnE",
-            "views": 51746,
-            "age_hours": 5.1
+            "views": 111187,
+            "age_hours": 13.2
           }
         ]
       },
       {
         "phrase": "jon vlogs",
         "video_count": 2,
-        "momentum": 9.49,
+        "momentum": 9.39,
         "regions": [
           "BR"
         ],
@@ -2159,8 +1996,8 @@
             "channel": "Gadoug Clips",
             "thumbnail": "https://i.ytimg.com/vi/ZJUf0m-XWDY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=ZJUf0m-XWDY",
-            "views": 317769,
-            "age_hours": 51.5
+            "views": 334164,
+            "age_hours": 59.6
           },
           {
             "id": "QnLJMCCcUjA",
@@ -2168,48 +2005,18 @@
             "channel": "News Adivinho",
             "thumbnail": "https://i.ytimg.com/vi/QnLJMCCcUjA/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=QnLJMCCcUjA",
-            "views": 247838,
-            "age_hours": 104.4
+            "views": 248883,
+            "age_hours": 112.5
           }
         ]
       }
     ],
-    "CA": [
-      {
-        "phrase": "racin' grave",
-        "video_count": 2,
-        "momentum": 10.14,
-        "regions": [
-          "CA"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "bRd5TCKJFFQ",
-            "title": "Hunter Root - Racin' to the Grave (Official Audio)",
-            "channel": "Hunter Root",
-            "thumbnail": "https://i.ytimg.com/vi/bRd5TCKJFFQ/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=bRd5TCKJFFQ",
-            "views": 93211,
-            "age_hours": 22.1
-          },
-          {
-            "id": "C0wD-cPkOjo",
-            "title": "Racin' to the Grave",
-            "channel": "Release - Topic",
-            "thumbnail": "https://i.ytimg.com/vi/C0wD-cPkOjo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=C0wD-cPkOjo",
-            "views": 52521,
-            "age_hours": 41.1
-          }
-        ]
-      }
-    ],
+    "CA": [],
     "DE": [
       {
         "phrase": "warum",
-        "video_count": 6,
-        "momentum": 24.96,
+        "video_count": 7,
+        "momentum": 29.22,
         "regions": [
           "DE"
         ],
@@ -2221,8 +2028,17 @@
             "channel": "wissensweb",
             "thumbnail": "https://i.ytimg.com/vi/pAPgYEQkcBs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=pAPgYEQkcBs",
-            "views": 858861,
-            "age_hours": 38.1
+            "views": 913154,
+            "age_hours": 46.2
+          },
+          {
+            "id": "YI_ISL62tnI",
+            "title": "Warum die Polizei Supercars NICHT verfolgt! 😱🚓",
+            "channel": "Doch die Wahrheit",
+            "thumbnail": "https://i.ytimg.com/vi/YI_ISL62tnI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=YI_ISL62tnI",
+            "views": 627735,
+            "age_hours": 25.6
           },
           {
             "id": "UB-vZAvarFQ",
@@ -2230,8 +2046,28 @@
             "channel": "Selbstgebaut",
             "thumbnail": "https://i.ytimg.com/vi/UB-vZAvarFQ/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=UB-vZAvarFQ",
-            "views": 3017562,
-            "age_hours": 134.1
+            "views": 3075149,
+            "age_hours": 142.2
+          }
+        ]
+      },
+      {
+        "phrase": "warum polizei",
+        "video_count": 2,
+        "momentum": 11.12,
+        "regions": [
+          "DE"
+        ],
+        "lang": "de",
+        "example_videos": [
+          {
+            "id": "YI_ISL62tnI",
+            "title": "Warum die Polizei Supercars NICHT verfolgt! 😱🚓",
+            "channel": "Doch die Wahrheit",
+            "thumbnail": "https://i.ytimg.com/vi/YI_ISL62tnI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=YI_ISL62tnI",
+            "views": 627735,
+            "age_hours": 25.6
           },
           {
             "id": "pw6lnEZDoEM",
@@ -2239,120 +2075,15 @@
             "channel": "Nooizy",
             "thumbnail": "https://i.ytimg.com/vi/pw6lnEZDoEM/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=pw6lnEZDoEM",
-            "views": 3270547,
-            "age_hours": 179.9
-          }
-        ]
-      },
-      {
-        "phrase": "diese",
-        "video_count": 4,
-        "momentum": 16.52,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "ieTYtQ3YgVY",
-            "title": "Versteht du diese Gerichte? #comedyshorts",
-            "channel": "Bayern-COMEDY Bayerischer Humor",
-            "thumbnail": "https://i.ytimg.com/vi/ieTYtQ3YgVY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ieTYtQ3YgVY",
-            "views": 1405767,
-            "age_hours": 83.1
-          },
-          {
-            "id": "ouTB1wgc5e8",
-            "title": "Diese LEGO-Bauweisen sind tatsächlich verboten!😳",
-            "channel": "PeterWeißAlles",
-            "thumbnail": "https://i.ytimg.com/vi/ouTB1wgc5e8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ouTB1wgc5e8",
-            "views": 1467933,
-            "age_hours": 85.1
-          },
-          {
-            "id": "Jn_lg5PUIGw",
-            "title": "Diese Folierung überzeugt sogar Serkan⁉️😱",
-            "channel": "OMID MOUAZZEN",
-            "thumbnail": "https://i.ytimg.com/vi/Jn_lg5PUIGw/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Jn_lg5PUIGw",
-            "views": 830746,
-            "age_hours": 56.5
-          }
-        ]
-      },
-      {
-        "phrase": "iphone",
-        "video_count": 4,
-        "momentum": 15.42,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "IqbZR_xoPzA",
-            "title": "Hast du ein iPhone oder ein Android? 🤣",
-            "channel": "Abi Army",
-            "thumbnail": "https://i.ytimg.com/vi/IqbZR_xoPzA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=IqbZR_xoPzA",
-            "views": 1706777,
-            "age_hours": 86.1
-          },
-          {
-            "id": "4Uq8zalXvGg",
-            "title": "Dieses riesige iPhone ist einfach unglaublich! 📱🔥 #shorts",
-            "channel": "Berlin Factzz",
-            "thumbnail": "https://i.ytimg.com/vi/4Uq8zalXvGg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=4Uq8zalXvGg",
-            "views": 296230,
-            "age_hours": 64.6
-          },
-          {
-            "id": "6NhIP7RMPVA",
-            "title": "Warum Apple iPhone-Diebe nicht aufhält 💀",
-            "channel": "Deutsche Comedy",
-            "thumbnail": "https://i.ytimg.com/vi/6NhIP7RMPVA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=6NhIP7RMPVA",
-            "views": 163216,
-            "age_hours": 38.9
-          }
-        ]
-      },
-      {
-        "phrase": "viral fy",
-        "video_count": 2,
-        "momentum": 11.64,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "YASFqr0YJ1o",
-            "title": "Nichts hören Challenge👂❌ #viral #fy #funny  #nichthören #spiel #challenge #schwester #lustig",
-            "channel": "KevinWhoYT",
-            "thumbnail": "https://i.ytimg.com/vi/YASFqr0YJ1o/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=YASFqr0YJ1o",
-            "views": 1241939,
-            "age_hours": 32.9
-          },
-          {
-            "id": "3KFm66hWz1M",
-            "title": "Selinas Geburtstagsgeschenke😱 #viral #fy #geschenke #unboxing #eroller #schwester #geburtstag",
-            "channel": "KevinWhoYT",
-            "thumbnail": "https://i.ytimg.com/vi/3KFm66hWz1M/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=3KFm66hWz1M",
-            "views": 1229950,
-            "age_hours": 57.3
+            "views": 3315159,
+            "age_hours": 188.0
           }
         ]
       },
       {
         "phrase": "weiter gehen",
         "video_count": 2,
-        "momentum": 9.88,
+        "momentum": 9.62,
         "regions": [
           "DE"
         ],
@@ -2364,8 +2095,8 @@
             "channel": "Trymacs",
             "thumbnail": "https://i.ytimg.com/vi/BsVSgYmpKHk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=BsVSgYmpKHk",
-            "views": 280179,
-            "age_hours": 15.9
+            "views": 318858,
+            "age_hours": 24.0
           },
           {
             "id": "nF1C0CyX1Rc",
@@ -2373,131 +2104,17 @@
             "channel": "Isabeau",
             "thumbnail": "https://i.ytimg.com/vi/nF1C0CyX1Rc/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=nF1C0CyX1Rc",
-            "views": 54726,
-            "age_hours": 40.1
+            "views": 56609,
+            "age_hours": 48.2
           }
         ]
       }
     ],
     "ALL": [
       {
-        "phrase": "christmas",
-        "video_count": 7,
-        "momentum": 32.82,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "LQisbDBb1Ac",
-            "title": "When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas",
-            "channel": "The Johnson Brothers",
-            "thumbnail": "https://i.ytimg.com/vi/LQisbDBb1Ac/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=LQisbDBb1Ac",
-            "views": 9662451,
-            "age_hours": 28.1
-          },
-          {
-            "id": "8fBcxoVcj2g",
-            "title": "REAL NEW YORK Christmas Cheer😅",
-            "channel": "PaintByMish Official ",
-            "thumbnail": "https://i.ytimg.com/vi/8fBcxoVcj2g/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=8fBcxoVcj2g",
-            "views": 4256449,
-            "age_hours": 79.7
-          },
-          {
-            "id": "dI_MVjoctJM",
-            "title": "This Might Be The Best Christmas Horror Game…",
-            "channel": "CaseOh",
-            "thumbnail": "https://i.ytimg.com/vi/dI_MVjoctJM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=dI_MVjoctJM",
-            "views": 1349695,
-            "age_hours": 28.1
-          }
-        ]
-      },
-      {
-        "phrase": "gta live",
-        "video_count": 4,
-        "momentum": 28.48,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
-          },
-          {
-            "id": "fs4n9j0MeDA",
-            "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
-            "channel": "HWC Gamerz",
-            "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
-            "views": 4449579,
-            "age_hours": 9.6
-          },
-          {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
-          }
-        ]
-      },
-      {
-        "phrase": "life",
-        "video_count": 5,
-        "momentum": 26.33,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "Z3qC5jLnVIw",
-            "title": "Final Life: Episode 8 - THE FINALE!",
-            "channel": "Grian",
-            "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-            "views": 742073,
-            "age_hours": 10.1
-          },
-          {
-            "id": "n1gHm0pqn6E",
-            "title": "Fix Your Life Draft!🤣🏝️ #draft #games",
-            "channel": "Waterboyz",
-            "thumbnail": "https://i.ytimg.com/vi/n1gHm0pqn6E/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=n1gHm0pqn6E",
-            "views": 8778012,
-            "age_hours": 30.4
-          },
-          {
-            "id": "yvyK7NRCRAg",
-            "title": "Good Game - FINAL LIFE #8",
-            "channel": "GeminiTay",
-            "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-            "views": 241806,
-            "age_hours": 10.4
-          }
-        ]
-      },
-      {
         "phrase": "warum",
-        "video_count": 6,
-        "momentum": 24.96,
+        "video_count": 7,
+        "momentum": 29.22,
         "regions": [
           "DE"
         ],
@@ -2509,8 +2126,17 @@
             "channel": "wissensweb",
             "thumbnail": "https://i.ytimg.com/vi/pAPgYEQkcBs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=pAPgYEQkcBs",
-            "views": 858861,
-            "age_hours": 38.1
+            "views": 913154,
+            "age_hours": 46.2
+          },
+          {
+            "id": "YI_ISL62tnI",
+            "title": "Warum die Polizei Supercars NICHT verfolgt! 😱🚓",
+            "channel": "Doch die Wahrheit",
+            "thumbnail": "https://i.ytimg.com/vi/YI_ISL62tnI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=YI_ISL62tnI",
+            "views": 627735,
+            "age_hours": 25.6
           },
           {
             "id": "UB-vZAvarFQ",
@@ -2518,62 +2144,91 @@
             "channel": "Selbstgebaut",
             "thumbnail": "https://i.ytimg.com/vi/UB-vZAvarFQ/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=UB-vZAvarFQ",
-            "views": 3017562,
-            "age_hours": 134.1
-          },
-          {
-            "id": "pw6lnEZDoEM",
-            "title": "Warum ist die Polizei so aggressiv?!😳",
-            "channel": "Nooizy",
-            "thumbnail": "https://i.ytimg.com/vi/pw6lnEZDoEM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=pw6lnEZDoEM",
-            "views": 3270547,
-            "age_hours": 179.9
+            "views": 3075149,
+            "age_hours": 142.2
           }
         ]
       },
       {
-        "phrase": "time",
-        "video_count": 5,
-        "momentum": 24.27,
+        "phrase": "gta live",
+        "video_count": 4,
+        "momentum": 28.28,
         "regions": [
-          "GB"
+          "IN"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "DQJpTFymsi0",
-            "title": "time for us to go on hiatus #katseye #hootiefrutti #katseyefan #eyekon #pillow #katseyechallenge",
-            "channel": "pierre-anton",
-            "thumbnail": "https://i.ytimg.com/vi/DQJpTFymsi0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=DQJpTFymsi0",
-            "views": 10349389,
-            "age_hours": 23.2
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
           },
           {
-            "id": "ozEBioseaC8",
-            "title": "First Time At A Fancy Restaurant 😭",
-            "channel": "Junivo",
-            "thumbnail": "https://i.ytimg.com/vi/ozEBioseaC8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ozEBioseaC8",
-            "views": 21728821,
-            "age_hours": 51.5
+            "id": "Bk2rPdilgoI",
+            "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+            "channel": "ADITYAISLIVE",
+            "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+            "views": 1411627,
+            "age_hours": 2.5
           },
           {
-            "id": "AzxrxiCID5Y",
-            "title": "One Last Time.. | Final Life | Finale",
-            "channel": "SmallishBeans",
-            "thumbnail": "https://i.ytimg.com/vi/AzxrxiCID5Y/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=AzxrxiCID5Y",
-            "views": 145656,
-            "age_hours": 8.9
+            "id": "TPjrV4KMHG8",
+            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
+            "channel": "PAJI IS LIVE",
+            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
+            "views": 3539474,
+            "age_hours": 8.1
+          }
+        ]
+      },
+      {
+        "phrase": "gta live gta5",
+        "video_count": 3,
+        "momentum": 25.45,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
+          },
+          {
+            "id": "Bk2rPdilgoI",
+            "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+            "channel": "ADITYAISLIVE",
+            "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+            "views": 1411627,
+            "age_hours": 2.5
+          },
+          {
+            "id": "fs4n9j0MeDA",
+            "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+            "channel": "HWC Gamerz",
+            "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
+            "views": 4450772,
+            "age_hours": 17.7
           }
         ]
       },
       {
         "phrase": "iphone",
         "video_count": 5,
-        "momentum": 23.47,
+        "momentum": 23.15,
         "regions": [
           "BR"
         ],
@@ -2585,8 +2240,8 @@
             "channel": "Daniel Augusto",
             "thumbnail": "https://i.ytimg.com/vi/qpR-VMpX418/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qpR-VMpX418",
-            "views": 4455603,
-            "age_hours": 84.1
+            "views": 4629705,
+            "age_hours": 92.2
           },
           {
             "id": "0t-iYY5JG7g",
@@ -2594,8 +2249,8 @@
             "channel": "RC ASSISTEC ",
             "thumbnail": "https://i.ytimg.com/vi/0t-iYY5JG7g/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=0t-iYY5JG7g",
-            "views": 645275,
-            "age_hours": 9.6
+            "views": 738741,
+            "age_hours": 17.7
           },
           {
             "id": "iToOi3xxzvY",
@@ -2603,53 +2258,53 @@
             "channel": "PX Neves",
             "thumbnail": "https://i.ytimg.com/vi/iToOi3xxzvY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=iToOi3xxzvY",
-            "views": 4949794,
-            "age_hours": 156.1
+            "views": 4958470,
+            "age_hours": 164.2
           }
         ]
       },
       {
-        "phrase": "final life",
-        "video_count": 3,
-        "momentum": 21.35,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "Z3qC5jLnVIw",
-            "title": "Final Life: Episode 8 - THE FINALE!",
-            "channel": "Grian",
-            "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-            "views": 742073,
-            "age_hours": 10.1
-          },
-          {
-            "id": "yvyK7NRCRAg",
-            "title": "Good Game - FINAL LIFE #8",
-            "channel": "GeminiTay",
-            "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-            "views": 241806,
-            "age_hours": 10.4
-          },
-          {
-            "id": "W_C7UJoYPGU",
-            "title": "FINAL LIFE: End of an era",
-            "channel": "Mumbo Jumbo",
-            "thumbnail": "https://i.ytimg.com/vi/W_C7UJoYPGU/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
-            "views": 325339,
-            "age_hours": 8.9
-          }
-        ]
-      },
-      {
-        "phrase": "final",
+        "phrase": "gta5",
         "video_count": 4,
-        "momentum": 21.34,
+        "momentum": 22.62,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
+          },
+          {
+            "id": "Bk2rPdilgoI",
+            "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+            "channel": "ADITYAISLIVE",
+            "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+            "views": 1411627,
+            "age_hours": 2.5
+          },
+          {
+            "id": "TPjrV4KMHG8",
+            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
+            "channel": "PAJI IS LIVE",
+            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
+            "views": 3539474,
+            "age_hours": 8.1
+          }
+        ]
+      },
+      {
+        "phrase": "life",
+        "video_count": 4,
+        "momentum": 20.06,
         "regions": [
           "US"
         ],
@@ -2661,17 +2316,17 @@
             "channel": "Grian",
             "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-            "views": 742073,
-            "age_hours": 10.1
+            "views": 1041699,
+            "age_hours": 18.2
           },
           {
-            "id": "yvyK7NRCRAg",
-            "title": "Good Game - FINAL LIFE #8",
-            "channel": "GeminiTay",
-            "thumbnail": "https://i.ytimg.com/vi/yvyK7NRCRAg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=yvyK7NRCRAg",
-            "views": 241806,
-            "age_hours": 10.4
+            "id": "n1gHm0pqn6E",
+            "title": "Fix Your Life Draft!🤣🏝️ #draft #games",
+            "channel": "Waterboyz",
+            "thumbnail": "https://i.ytimg.com/vi/n1gHm0pqn6E/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=n1gHm0pqn6E",
+            "views": 9306373,
+            "age_hours": 38.5
           },
           {
             "id": "W_C7UJoYPGU",
@@ -2679,15 +2334,91 @@
             "channel": "Mumbo Jumbo",
             "thumbnail": "https://i.ytimg.com/vi/W_C7UJoYPGU/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
-            "views": 325339,
-            "age_hours": 8.9
+            "views": 499981,
+            "age_hours": 17.0
+          }
+        ]
+      },
+      {
+        "phrase": "sheru",
+        "video_count": 4,
+        "momentum": 19.87,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "GDc5O0AL21s",
+            "title": "Sheru bhai vs patang competition🪁🦁😂 #schoollife #funny #motivation #comedy",
+            "channel": "Gulshan Kalra",
+            "thumbnail": "https://i.ytimg.com/vi/GDc5O0AL21s/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=GDc5O0AL21s",
+            "views": 18578358,
+            "age_hours": 26.7
+          },
+          {
+            "id": "gtFyYoy1xz8",
+            "title": "💥🦁 Chhote Sheru Ko Kya Hogya?🤯👼🏻indian Theft Aura Simulator🔥💯",
+            "channel": "D A B B U 🐼",
+            "thumbnail": "https://i.ytimg.com/vi/gtFyYoy1xz8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=gtFyYoy1xz8",
+            "views": 477788,
+            "age_hours": 9.6
+          },
+          {
+            "id": "XtGu1P9haws",
+            "title": "Finally SHERU BHAI Got New Update😱",
+            "channel": "Target siblings Gamerz",
+            "thumbnail": "https://i.ytimg.com/vi/XtGu1P9haws/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=XtGu1P9haws",
+            "views": 667518,
+            "age_hours": 25.7
+          }
+        ]
+      },
+      {
+        "phrase": "christmas",
+        "video_count": 4,
+        "momentum": 19.3,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "LQisbDBb1Ac",
+            "title": "When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas",
+            "channel": "The Johnson Brothers",
+            "thumbnail": "https://i.ytimg.com/vi/LQisbDBb1Ac/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=LQisbDBb1Ac",
+            "views": 9939650,
+            "age_hours": 36.2
+          },
+          {
+            "id": "8fBcxoVcj2g",
+            "title": "REAL NEW YORK Christmas Cheer😅",
+            "channel": "PaintByMish Official ",
+            "thumbnail": "https://i.ytimg.com/vi/8fBcxoVcj2g/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=8fBcxoVcj2g",
+            "views": 4412554,
+            "age_hours": 87.9
+          },
+          {
+            "id": "yVwfhx8qBUM",
+            "title": "Here’s Why You’re NOT Getting a PS5 for Christmas… 🎄😭",
+            "channel": "Wire & Plug ",
+            "thumbnail": "https://i.ytimg.com/vi/yVwfhx8qBUM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=yVwfhx8qBUM",
+            "views": 993973,
+            "age_hours": 73.0
           }
         ]
       },
       {
         "phrase": "tudo",
         "video_count": 4,
-        "momentum": 20.23,
+        "momentum": 19.16,
         "regions": [
           "BR"
         ],
@@ -2699,8 +2430,8 @@
             "channel": "Time sports pro",
             "thumbnail": "https://i.ytimg.com/vi/SD-inBHMJMg/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=SD-inBHMJMg",
-            "views": 2935494,
-            "age_hours": 17.1
+            "views": 3249569,
+            "age_hours": 25.3
           },
           {
             "id": "FMYI7Xfj4fY",
@@ -2708,169 +2439,91 @@
             "channel": "Jara BR!",
             "thumbnail": "https://i.ytimg.com/vi/FMYI7Xfj4fY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=FMYI7Xfj4fY",
-            "views": 4844215,
-            "age_hours": 49.6
+            "views": 4861233,
+            "age_hours": 57.7
           },
           {
-            "id": "o4_rk5RtVhY",
-            "title": "2 DIAS ORGANIZANDO TUDO PARA MINHA VIAGEM| COMPRAS, MALA PRONTA E DIA DE BELEZA PARA O GRANDE DIA 🥹",
-            "channel": "Aline Silva ",
-            "thumbnail": "https://i.ytimg.com/vi/o4_rk5RtVhY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=o4_rk5RtVhY",
-            "views": 45787,
-            "age_hours": 4.9
+            "id": "lvz9cPnwWRY",
+            "title": "tocar em blocos e mobs  = ENCANTAR TUDO",
+            "channel": "Mendrux",
+            "thumbnail": "https://i.ytimg.com/vi/lvz9cPnwWRY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=lvz9cPnwWRY",
+            "views": 186204,
+            "age_hours": 14.2
           }
         ]
       },
       {
-        "phrase": "gta live gameplay",
+        "phrase": "time",
+        "video_count": 4,
+        "momentum": 18.09,
+        "regions": [
+          "GB"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "ozEBioseaC8",
+            "title": "First Time At A Fancy Restaurant 😭",
+            "channel": "Junivo",
+            "thumbnail": "https://i.ytimg.com/vi/ozEBioseaC8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=ozEBioseaC8",
+            "views": 24601526,
+            "age_hours": 59.6
+          },
+          {
+            "id": "AzxrxiCID5Y",
+            "title": "One Last Time.. | Final Life | Finale",
+            "channel": "SmallishBeans",
+            "thumbnail": "https://i.ytimg.com/vi/AzxrxiCID5Y/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=AzxrxiCID5Y",
+            "views": 228065,
+            "age_hours": 17.0
+          },
+          {
+            "id": "fOZqppr_dnY",
+            "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+            "channel": "Christmas Winter Melodies",
+            "thumbnail": "https://i.ytimg.com/vi/fOZqppr_dnY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fOZqppr_dnY",
+            "views": 602444,
+            "age_hours": 50.2
+          }
+        ]
+      },
+      {
+        "phrase": "bachpan ki purani",
         "video_count": 2,
-        "momentum": 18.15,
+        "momentum": 18.03,
         "regions": [
           "IN"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
+            "id": "fJhBY0H5zH0",
+            "title": "Bachpan ki purani yaadein 🥰🥹|#cooking #food #vlogging #vlog ##dailyvlog #shorts",
+            "channel": "Mik 33 vlog ",
+            "thumbnail": "https://i.ytimg.com/vi/fJhBY0H5zH0/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fJhBY0H5zH0",
+            "views": 25467667,
+            "age_hours": 23.9
           },
           {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
-          }
-        ]
-      },
-      {
-        "phrase": "live gameplay truck",
-        "video_count": 2,
-        "momentum": 18.15,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
-          },
-          {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
-          }
-        ]
-      },
-      {
-        "phrase": "gameplay truck gta5",
-        "video_count": 2,
-        "momentum": 18.15,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
-          },
-          {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
-          }
-        ]
-      },
-      {
-        "phrase": "truck gta5 gtav",
-        "video_count": 2,
-        "momentum": 18.15,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
-          },
-          {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
-          }
-        ]
-      },
-      {
-        "phrase": "gta5 gtav gaming",
-        "video_count": 2,
-        "momentum": 18.15,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "TPjrV4KMHG8",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
-            "views": 3391461,
-            "age_hours": 1.0
-          },
-          {
-            "id": "Cec9hhh_SZc",
-            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-            "channel": "PAJI IS LIVE",
-            "thumbnail": "https://i.ytimg.com/vi/Cec9hhh_SZc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Cec9hhh_SZc",
-            "views": 7523369,
-            "age_hours": 22.2
+            "id": "Uq1IOM_wwtk",
+            "title": "Bachpan ki purani yaadien 🥰😭 #newminivlog #vlog #ashortaday #shorts #minivlog",
+            "channel": "Shuba Ki Duniya",
+            "thumbnail": "https://i.ytimg.com/vi/Uq1IOM_wwtk/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Uq1IOM_wwtk",
+            "views": 31532374,
+            "age_hours": 47.9
           }
         ]
       },
       {
         "phrase": "chipotle bowl ordering",
         "video_count": 2,
-        "momentum": 17.5,
+        "momentum": 17.42,
         "regions": [
           "US"
         ],
@@ -2882,8 +2535,8 @@
             "channel": "Kevlar",
             "thumbnail": "https://i.ytimg.com/vi/jbpvjzYxqO0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jbpvjzYxqO0",
-            "views": 34247369,
-            "age_hours": 79.4
+            "views": 35261685,
+            "age_hours": 87.5
           },
           {
             "id": "9AXOjHwur_w",
@@ -2891,15 +2544,15 @@
             "channel": "Zack D. Films",
             "thumbnail": "https://i.ytimg.com/vi/9AXOjHwur_w/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9AXOjHwur_w",
-            "views": 33309861,
-            "age_hours": 148.6
+            "views": 33493443,
+            "age_hours": 156.7
           }
         ]
       },
       {
         "phrase": "bowl ordering hack",
         "video_count": 2,
-        "momentum": 17.5,
+        "momentum": 17.42,
         "regions": [
           "US"
         ],
@@ -2911,8 +2564,8 @@
             "channel": "Kevlar",
             "thumbnail": "https://i.ytimg.com/vi/jbpvjzYxqO0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jbpvjzYxqO0",
-            "views": 34247369,
-            "age_hours": 79.4
+            "views": 35261685,
+            "age_hours": 87.5
           },
           {
             "id": "9AXOjHwur_w",
@@ -2920,84 +2573,153 @@
             "channel": "Zack D. Films",
             "thumbnail": "https://i.ytimg.com/vi/9AXOjHwur_w/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9AXOjHwur_w",
-            "views": 33309861,
-            "age_hours": 148.6
+            "views": 33493443,
+            "age_hours": 156.7
           }
         ]
       },
       {
-        "phrase": "diese",
-        "video_count": 4,
-        "momentum": 16.52,
+        "phrase": "gta5 gtav gaming",
+        "video_count": 2,
+        "momentum": 17.13,
         "regions": [
-          "DE"
+          "IN"
         ],
-        "lang": "de",
+        "lang": "en",
         "example_videos": [
           {
-            "id": "ieTYtQ3YgVY",
-            "title": "Versteht du diese Gerichte? #comedyshorts",
-            "channel": "Bayern-COMEDY Bayerischer Humor",
-            "thumbnail": "https://i.ytimg.com/vi/ieTYtQ3YgVY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ieTYtQ3YgVY",
-            "views": 1405767,
-            "age_hours": 83.1
+            "id": "Bk2rPdilgoI",
+            "title": "GTA 5 LIVE 🔥#gta5 #gtav #gaming",
+            "channel": "ADITYAISLIVE",
+            "thumbnail": "https://i.ytimg.com/vi/Bk2rPdilgoI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Bk2rPdilgoI",
+            "views": 1411627,
+            "age_hours": 2.5
           },
           {
-            "id": "ouTB1wgc5e8",
-            "title": "Diese LEGO-Bauweisen sind tatsächlich verboten!😳",
-            "channel": "PeterWeißAlles",
-            "thumbnail": "https://i.ytimg.com/vi/ouTB1wgc5e8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ouTB1wgc5e8",
-            "views": 1467933,
-            "age_hours": 85.1
-          },
-          {
-            "id": "Jn_lg5PUIGw",
-            "title": "Diese Folierung überzeugt sogar Serkan⁉️😱",
-            "channel": "OMID MOUAZZEN",
-            "thumbnail": "https://i.ytimg.com/vi/Jn_lg5PUIGw/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Jn_lg5PUIGw",
-            "views": 830746,
-            "age_hours": 56.5
+            "id": "TPjrV4KMHG8",
+            "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
+            "channel": "PAJI IS LIVE",
+            "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
+            "views": 3539474,
+            "age_hours": 8.1
           }
         ]
       },
       {
-        "phrase": "party",
-        "video_count": 4,
-        "momentum": 16.13,
+        "phrase": "live gta5 shortslive",
+        "video_count": 2,
+        "momentum": 16.8,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
+          },
+          {
+            "id": "fs4n9j0MeDA",
+            "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+            "channel": "HWC Gamerz",
+            "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
+            "views": 4450772,
+            "age_hours": 17.7
+          }
+        ]
+      },
+      {
+        "phrase": "gta5 shortslive gaming",
+        "video_count": 2,
+        "momentum": 16.8,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "5AP2QoRtxSQ",
+            "title": "GTA 5 LIVE 🔥 #gta5 #shortslive #gaming",
+            "channel": "BOSS GAMING",
+            "thumbnail": "https://i.ytimg.com/vi/5AP2QoRtxSQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5AP2QoRtxSQ",
+            "views": 2916718,
+            "age_hours": 5.1
+          },
+          {
+            "id": "fs4n9j0MeDA",
+            "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+            "channel": "HWC Gamerz",
+            "thumbnail": "https://i.ytimg.com/vi/fs4n9j0MeDA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fs4n9j0MeDA",
+            "views": 4450772,
+            "age_hours": 17.7
+          }
+        ]
+      },
+      {
+        "phrase": "ranking best iphone",
+        "video_count": 2,
+        "momentum": 15.68,
         "regions": [
           "US"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "ZNvD-7LDyg8",
-            "title": "🔴LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE",
-            "channel": "TheBurntPeanut",
-            "thumbnail": "https://i.ytimg.com/vi/ZNvD-7LDyg8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ZNvD-7LDyg8",
-            "views": 1251851,
-            "age_hours": 19.4
+            "id": "msO9952jmbY",
+            "title": "Ranking The Best iPhone Duo Surprise Ever",
+            "channel": "Monk buzz",
+            "thumbnail": "https://i.ytimg.com/vi/msO9952jmbY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=msO9952jmbY",
+            "views": 17842232,
+            "age_hours": 64.9
           },
           {
-            "id": "M7ml_xtI744",
-            "title": "Another Pressley Christmas Party In The Books - We Had So Much Fun!",
-            "channel": "Celebrating Appalachia",
-            "thumbnail": "https://i.ytimg.com/vi/M7ml_xtI744/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=M7ml_xtI744",
-            "views": 50600,
-            "age_hours": 28.1
+            "id": "0MEhpo5RPnw",
+            "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
+            "channel": "DN Shorts",
+            "thumbnail": "https://i.ytimg.com/vi/0MEhpo5RPnw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=0MEhpo5RPnw",
+            "views": 10968828,
+            "age_hours": 179.0
+          }
+        ]
+      },
+      {
+        "phrase": "best iphone duo",
+        "video_count": 2,
+        "momentum": 15.68,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "msO9952jmbY",
+            "title": "Ranking The Best iPhone Duo Surprise Ever",
+            "channel": "Monk buzz",
+            "thumbnail": "https://i.ytimg.com/vi/msO9952jmbY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=msO9952jmbY",
+            "views": 17842232,
+            "age_hours": 64.9
           },
           {
-            "id": "ggZOuSI-ZVc",
-            "title": "OUR HUGE HOUSEWARMING PARTY + White Elephant!!! VLOGMAS 2026",
-            "channel": "RemLife",
-            "thumbnail": "https://i.ytimg.com/vi/ggZOuSI-ZVc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ggZOuSI-ZVc",
-            "views": 163743,
-            "age_hours": 35.1
+            "id": "0MEhpo5RPnw",
+            "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
+            "channel": "DN Shorts",
+            "thumbnail": "https://i.ytimg.com/vi/0MEhpo5RPnw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=0MEhpo5RPnw",
+            "views": 10968828,
+            "age_hours": 179.0
           }
         ]
       }
@@ -3005,87 +2727,87 @@
   },
   "trending_searches": [
     {
-      "phrase": "how to tie a tie",
-      "prefix": "how to",
+      "phrase": "how does it feel d'angelo",
+      "prefix": "how does",
       "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
       "is_new": true
     },
     {
-      "phrase": "how do i say goodbye dean lewis",
-      "prefix": "how do",
+      "phrase": "why is it spicy",
+      "prefix": "why is",
       "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
       "is_new": true
     },
     {
-      "phrase": "why does it hurt so bad whitney houston",
+      "phrase": "why do you keep remembering",
+      "prefix": "why do",
+      "rank": 1,
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "why does doom look like tony stark",
       "prefix": "why does",
       "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
       "is_new": true
     },
     {
-      "phrase": "what is love",
-      "prefix": "what is",
+      "phrase": "should i stay or should i go",
+      "prefix": "should i",
       "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
       "is_new": true
     },
     {
-      "phrase": "what are you listening to chris stapleton",
-      "prefix": "what are",
-      "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "what happened to virgil",
-      "prefix": "what happened",
-      "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "besties",
-      "prefix": "best",
-      "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "worst way riley green",
-      "prefix": "worst",
-      "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "topper guild",
-      "prefix": "top",
-      "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "is it a crime mariah the scientist",
-      "prefix": "is it",
-      "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "can you stand the rain new edition",
-      "prefix": "can you",
-      "rank": 1,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "how do i live without you",
-      "prefix": "how do",
+      "phrase": "how to draw",
+      "prefix": "how to",
       "rank": 2,
-      "first_seen_at": "2026-12-19T03:07:18.470360+00:00",
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "how does ai work",
+      "prefix": "how does",
+      "rank": 2,
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "why is it monday again",
+      "prefix": "why is",
+      "rank": 2,
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "why do birds suddenly appear",
+      "prefix": "why do",
+      "rank": 2,
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "what is love baby dont hurt me no",
+      "prefix": "what is",
+      "rank": 2,
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "what are you doing new year's eve",
+      "prefix": "what are",
+      "rank": 2,
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "what happened to that boy",
+      "prefix": "what happened",
+      "rank": 2,
+      "first_seen_at": "2026-12-19T11:14:06.645821+00:00",
       "is_new": true
     }
   ],
@@ -3098,12 +2820,12 @@
       "thumbnail": "https://i.ytimg.com/vi/JYc1uRVY8v0/mqdefault.jpg",
       "published_at": "2026-12-18T15:20:14Z",
       "category_id": "20",
-      "views": 537790,
-      "likes": 114786,
-      "comments": 26809,
-      "age_hours": 11.8,
-      "views_per_hour": 45640,
-      "momentum": 8.971,
+      "views": 1110259,
+      "likes": 177287,
+      "comments": 34919,
+      "age_hours": 19.9,
+      "views_per_hour": 55802,
+      "momentum": 7.755,
       "url": "https://www.youtube.com/watch?v=JYc1uRVY8v0",
       "region": "IN",
       "category": "Gaming",
@@ -3117,12 +2839,12 @@
       "thumbnail": "https://i.ytimg.com/vi/-sGBeJfB8MU/mqdefault.jpg",
       "published_at": "2026-12-18T15:00:05Z",
       "category_id": "24",
-      "views": 4112073,
-      "likes": 409745,
-      "comments": 54021,
-      "age_hours": 12.1,
-      "views_per_hour": 339331,
-      "momentum": 7.359,
+      "views": 5913418,
+      "likes": 490041,
+      "comments": 60874,
+      "age_hours": 20.2,
+      "views_per_hour": 292288,
+      "momentum": 6.934,
       "url": "https://www.youtube.com/watch?v=-sGBeJfB8MU",
       "region": "US",
       "category": "Entertainment",
@@ -3136,34 +2858,53 @@
       "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/mqdefault.jpg",
       "published_at": "2026-12-18T20:59:59Z",
       "category_id": "20",
-      "views": 1377561,
-      "likes": 90026,
-      "comments": 33419,
-      "age_hours": 6.1,
-      "views_per_hour": 225097,
-      "momentum": 7.35,
+      "views": 3942145,
+      "likes": 146718,
+      "comments": 46909,
+      "age_hours": 14.2,
+      "views_per_hour": 276969,
+      "momentum": 6.495,
       "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M",
       "region": "US",
       "category": "Gaming",
       "_detected_lang": "en"
     },
     {
-      "id": "TPjrV4KMHG8",
-      "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
-      "channel": "PAJI IS LIVE",
-      "channel_id": "UCDFCpzs71ziH52_FcL2eTNA",
-      "thumbnail": "https://i.ytimg.com/vi/TPjrV4KMHG8/mqdefault.jpg",
-      "published_at": "2026-12-19T03:05:19Z",
-      "category_id": "20",
-      "views": 3391461,
-      "likes": 5099,
-      "comments": 0,
-      "age_hours": 1.0,
-      "views_per_hour": 3391461,
-      "momentum": 6.55,
-      "url": "https://www.youtube.com/watch?v=TPjrV4KMHG8",
+      "id": "9OnOhoGfhMQ",
+      "title": "green screen video 😂 #funny #duet #comedy #viralshorts",
+      "channel": "Piryanshu Rajput ",
+      "channel_id": "UCzvrXnGwIVVuqhuZzcfxX4A",
+      "thumbnail": "https://i.ytimg.com/vi/9OnOhoGfhMQ/mqdefault.jpg",
+      "published_at": "2026-12-19T03:58:14Z",
+      "category_id": "22",
+      "views": 18849268,
+      "likes": 92683,
+      "comments": 32,
+      "age_hours": 7.3,
+      "views_per_hour": 2595154,
+      "momentum": 6.477,
+      "url": "https://www.youtube.com/watch?v=9OnOhoGfhMQ",
       "region": "IN",
-      "category": "Gaming",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "OnJdLmtecyI",
+      "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts",
+      "channel": "SM1 shotse",
+      "channel_id": "UCDkZWL9eOpqSqdxw0E_eO0Q",
+      "thumbnail": "https://i.ytimg.com/vi/OnJdLmtecyI/mqdefault.jpg",
+      "published_at": "2026-12-19T03:20:06Z",
+      "category_id": "24",
+      "views": 17024793,
+      "likes": 68403,
+      "comments": 28,
+      "age_hours": 7.9,
+      "views_per_hour": 2155361,
+      "momentum": 6.385,
+      "url": "https://www.youtube.com/watch?v=OnJdLmtecyI",
+      "region": "IN",
+      "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
@@ -3174,12 +2915,12 @@
       "thumbnail": "https://i.ytimg.com/vi/cXJpp3obwjY/mqdefault.jpg",
       "published_at": "2026-12-17T12:47:21Z",
       "category_id": "22",
-      "views": 55310701,
-      "likes": 1025034,
-      "comments": 2337,
-      "age_hours": 38.3,
-      "views_per_hour": 1442964,
-      "momentum": 6.39,
+      "views": 58308700,
+      "likes": 1077707,
+      "comments": 2495,
+      "age_hours": 46.4,
+      "views_per_hour": 1255446,
+      "momentum": 6.327,
       "url": "https://www.youtube.com/watch?v=cXJpp3obwjY",
       "region": "IN",
       "category": "People & Blogs",
@@ -3193,53 +2934,15 @@
       "thumbnail": "https://i.ytimg.com/vi/cwF6-78cw94/mqdefault.jpg",
       "published_at": "2026-12-18T09:00:26Z",
       "category_id": "22",
-      "views": 33855007,
-      "likes": 116270,
-      "comments": 66,
-      "age_hours": 18.1,
-      "views_per_hour": 1869070,
-      "momentum": 6.315,
+      "views": 37424918,
+      "likes": 126012,
+      "comments": 74,
+      "age_hours": 26.2,
+      "views_per_hour": 1426984,
+      "momentum": 6.196,
       "url": "https://www.youtube.com/watch?v=cwF6-78cw94",
       "region": "IN",
       "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "a-ujJUb9Z2M",
-      "title": "Comment “yali” and I will send you the template!. #homealone #fyp #funnyshorts #kevin",
-      "channel": "Rinaaabit",
-      "channel_id": "UCRUvYvUTI6x5aVpVoZ8xoeg",
-      "thumbnail": "https://i.ytimg.com/vi/a-ujJUb9Z2M/mqdefault.jpg",
-      "published_at": "2026-12-18T05:24:57Z",
-      "category_id": "22",
-      "views": 28788227,
-      "likes": 246980,
-      "comments": 7049,
-      "age_hours": 21.7,
-      "views_per_hour": 1326401,
-      "momentum": 6.243,
-      "url": "https://www.youtube.com/watch?v=a-ujJUb9Z2M",
-      "region": "GB",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "Z3qC5jLnVIw",
-      "title": "Final Life: Episode 8 - THE FINALE!",
-      "channel": "Grian",
-      "channel_id": "UCR9Gcq0CMm6YgTzsDxAxjOQ",
-      "thumbnail": "https://i.ytimg.com/vi/Z3qC5jLnVIw/mqdefault.jpg",
-      "published_at": "2026-12-18T17:00:08Z",
-      "category_id": "20",
-      "views": 742073,
-      "likes": 67374,
-      "comments": 7111,
-      "age_hours": 10.1,
-      "views_per_hour": 73347,
-      "momentum": 6.215,
-      "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
-      "region": "US",
-      "category": "Gaming",
       "_detected_lang": "en"
     },
     {
@@ -3250,52 +2953,109 @@
       "thumbnail": "https://i.ytimg.com/vi/ICA0FzFn1eE/mqdefault.jpg",
       "published_at": "2026-12-15T06:45:15Z",
       "category_id": "24",
-      "views": 106638563,
-      "likes": 787208,
-      "comments": 88531,
-      "age_hours": 92.4,
-      "views_per_hour": 1154522,
-      "momentum": 6.202,
+      "views": 110724611,
+      "likes": 795027,
+      "comments": 88999,
+      "age_hours": 100.5,
+      "views_per_hour": 1101964,
+      "momentum": 6.178,
       "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
       "region": "AU",
       "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
-      "id": "VPlMOXbyJ5c",
-      "title": "skibidi toilet 83 (full episode)",
-      "channel": "skibidi",
-      "channel_id": "UCsSsgPaZ2GSmO6il8Cb5iGA",
-      "thumbnail": "https://i.ytimg.com/vi/VPlMOXbyJ5c/mqdefault.jpg",
-      "published_at": "2026-12-18T15:00:06Z",
-      "category_id": "24",
-      "views": 3437093,
-      "likes": 130242,
-      "comments": 18991,
-      "age_hours": 12.1,
-      "views_per_hour": 283637,
-      "momentum": 6.167,
-      "url": "https://www.youtube.com/watch?v=VPlMOXbyJ5c",
-      "region": "US",
-      "category": "Entertainment",
+      "id": "a-ujJUb9Z2M",
+      "title": "Comment “yali” and I will send you the template!. #homealone #fyp #funnyshorts #kevin",
+      "channel": "Rinaaabit",
+      "channel_id": "UCRUvYvUTI6x5aVpVoZ8xoeg",
+      "thumbnail": "https://i.ytimg.com/vi/a-ujJUb9Z2M/mqdefault.jpg",
+      "published_at": "2026-12-18T05:24:57Z",
+      "category_id": "22",
+      "views": 34174658,
+      "likes": 267832,
+      "comments": 7853,
+      "age_hours": 29.8,
+      "views_per_hour": 1146135,
+      "momentum": 6.168,
+      "url": "https://www.youtube.com/watch?v=a-ujJUb9Z2M",
+      "region": "GB",
+      "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
-      "id": "nXrnjDFXnFw",
-      "title": "Cặp đôi hài hước😂😂#shorts",
-      "channel": "Thảo Hoàng",
-      "channel_id": "UC6rH6_OGi36DbyVz34nw9Cg",
-      "thumbnail": "https://i.ytimg.com/vi/nXrnjDFXnFw/mqdefault.jpg",
-      "published_at": "2026-12-17T12:00:03Z",
-      "category_id": "24",
-      "views": 50531408,
-      "likes": 178308,
-      "comments": 168,
-      "age_hours": 39.1,
-      "views_per_hour": 1291713,
-      "momentum": 6.154,
-      "url": "https://www.youtube.com/watch?v=nXrnjDFXnFw",
+      "id": "fJhBY0H5zH0",
+      "title": "Bachpan ki purani yaadein 🥰🥹|#cooking #food #vlogging #vlog ##dailyvlog #shorts",
+      "channel": "Mik 33 vlog ",
+      "channel_id": "UClyqyvCwTcY2b-V_bSABciQ",
+      "thumbnail": "https://i.ytimg.com/vi/fJhBY0H5zH0/mqdefault.jpg",
+      "published_at": "2026-12-18T11:18:43Z",
+      "category_id": "22",
+      "views": 25467667,
+      "likes": 178136,
+      "comments": 86,
+      "age_hours": 23.9,
+      "views_per_hour": 1064617,
+      "momentum": 6.112,
+      "url": "https://www.youtube.com/watch?v=fJhBY0H5zH0",
       "region": "IN",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "9C3BXHhxUz8",
+      "title": "Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳",
+      "channel": "Insane",
+      "channel_id": "UCoAuQ3RdlwaJFMMl5w-gz6g",
+      "thumbnail": "https://i.ytimg.com/vi/9C3BXHhxUz8/mqdefault.jpg",
+      "published_at": "2026-12-17T23:11:10Z",
+      "category_id": "22",
+      "views": 23176441,
+      "likes": 529789,
+      "comments": 3606,
+      "age_hours": 36.0,
+      "views_per_hour": 642953,
+      "momentum": 6.083,
+      "url": "https://www.youtube.com/watch?v=9C3BXHhxUz8",
+      "region": "US",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "G-Dz-JuUs6Y",
+      "title": "RUSSIA WANTED ALASKA BACK… 🇷🇺🇺🇸💀",
+      "channel": "Vexorian",
+      "channel_id": "UC8A5Lj_HMspOWxWYjzmEBqA",
+      "thumbnail": "https://i.ytimg.com/vi/G-Dz-JuUs6Y/mqdefault.jpg",
+      "published_at": "2026-12-18T16:49:41Z",
+      "category_id": "1",
+      "views": 9702239,
+      "likes": 174729,
+      "comments": 26131,
+      "age_hours": 18.4,
+      "views_per_hour": 527155,
+      "momentum": 6.082,
+      "url": "https://www.youtube.com/watch?v=G-Dz-JuUs6Y",
+      "region": "US",
+      "category": "Other",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "LFjwIjW_5EU",
+      "title": "Ugly outfit exchange at the airport 😂 #shorts",
+      "channel": "Brotherofcolor",
+      "channel_id": "UCehiWoL5IOQXvt2hNqlXEzQ",
+      "thumbnail": "https://i.ytimg.com/vi/LFjwIjW_5EU/mqdefault.jpg",
+      "published_at": "2026-12-16T22:53:46Z",
+      "category_id": "24",
+      "views": 15939556,
+      "likes": 891658,
+      "comments": 12902,
+      "age_hours": 60.3,
+      "views_per_hour": 264176,
+      "momentum": 6.072,
+      "url": "https://www.youtube.com/watch?v=LFjwIjW_5EU",
+      "region": "US",
       "category": "Entertainment",
       "_detected_lang": "en"
     },
@@ -3307,34 +3067,15 @@
       "thumbnail": "https://i.ytimg.com/vi/FRPzos4159I/mqdefault.jpg",
       "published_at": "2026-12-17T19:13:19Z",
       "category_id": "22",
-      "views": 30429200,
-      "likes": 427304,
-      "comments": 1179,
-      "age_hours": 31.9,
-      "views_per_hour": 953962,
-      "momentum": 6.15,
+      "views": 31201070,
+      "likes": 438733,
+      "comments": 1197,
+      "age_hours": 40.0,
+      "views_per_hour": 779812,
+      "momentum": 6.06,
       "url": "https://www.youtube.com/watch?v=FRPzos4159I",
       "region": "US",
       "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "LFjwIjW_5EU",
-      "title": "Ugly outfit exchange at the airport 😂 #shorts",
-      "channel": "Brotherofcolor",
-      "channel_id": "UCehiWoL5IOQXvt2hNqlXEzQ",
-      "thumbnail": "https://i.ytimg.com/vi/LFjwIjW_5EU/mqdefault.jpg",
-      "published_at": "2026-12-16T22:53:46Z",
-      "category_id": "24",
-      "views": 15277062,
-      "likes": 865116,
-      "comments": 12631,
-      "age_hours": 52.2,
-      "views_per_hour": 292532,
-      "momentum": 6.13,
-      "url": "https://www.youtube.com/watch?v=LFjwIjW_5EU",
-      "region": "US",
-      "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
@@ -3345,12 +3086,12 @@
       "thumbnail": "https://i.ytimg.com/vi/FG5IsroW-ew/mqdefault.jpg",
       "published_at": "2026-12-17T10:11:43Z",
       "category_id": "22",
-      "views": 46942412,
-      "likes": 238928,
-      "comments": 388,
-      "age_hours": 40.9,
-      "views_per_hour": 1147018,
-      "momentum": 6.122,
+      "views": 48506541,
+      "likes": 245907,
+      "comments": 390,
+      "age_hours": 49.0,
+      "views_per_hour": 989142,
+      "momentum": 6.057,
       "url": "https://www.youtube.com/watch?v=FG5IsroW-ew",
       "region": "BR",
       "category": "People & Blogs",
@@ -3364,13 +3105,32 @@
       "thumbnail": "https://i.ytimg.com/vi/VzqH_zcNPxE/mqdefault.jpg",
       "published_at": "2026-12-15T01:19:52Z",
       "category_id": "22",
-      "views": 83690066,
-      "likes": 999679,
-      "comments": 5328,
-      "age_hours": 97.8,
-      "views_per_hour": 855820,
-      "momentum": 6.078,
+      "views": 85113909,
+      "likes": 1013021,
+      "comments": 5410,
+      "age_hours": 105.9,
+      "views_per_hour": 803699,
+      "momentum": 6.049,
       "url": "https://www.youtube.com/watch?v=VzqH_zcNPxE",
+      "region": "IN",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "zjWqnncoW_Q",
+      "title": "A True Friend’s Love! His Safety Comes First! ♥️",
+      "channel": "Animetoontv4u ",
+      "channel_id": "UCIlcyqJUrg5cDInvEUB9lAg",
+      "thumbnail": "https://i.ytimg.com/vi/zjWqnncoW_Q/mqdefault.jpg",
+      "published_at": "2026-12-18T09:29:12Z",
+      "category_id": "22",
+      "views": 17624938,
+      "likes": 297123,
+      "comments": 978,
+      "age_hours": 25.7,
+      "views_per_hour": 684540,
+      "momentum": 6.035,
+      "url": "https://www.youtube.com/watch?v=zjWqnncoW_Q",
       "region": "IN",
       "category": "People & Blogs",
       "_detected_lang": "en"
@@ -3383,89 +3143,108 @@
       "thumbnail": "https://i.ytimg.com/vi/Iz0EbvPojJg/mqdefault.jpg",
       "published_at": "2026-12-11T12:00:11Z",
       "category_id": "24",
-      "views": 145406562,
-      "likes": 1751491,
-      "comments": 5211,
-      "age_hours": 183.1,
-      "views_per_hour": 794062,
-      "momentum": 6.044,
+      "views": 146491028,
+      "likes": 1762789,
+      "comments": 5234,
+      "age_hours": 191.2,
+      "views_per_hour": 766043,
+      "momentum": 6.028,
       "url": "https://www.youtube.com/watch?v=Iz0EbvPojJg",
       "region": "IN",
       "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
-      "id": "doqLERGyj7M",
-      "title": "A ERA DO GELO 13 - Minecraft Em busca da casa automática #406",
-      "channel": "viniccius13",
-      "channel_id": "UCiIZY89KwQkxAW-4Le7U7zg",
-      "thumbnail": "https://i.ytimg.com/vi/doqLERGyj7M/mqdefault.jpg",
-      "published_at": "2026-12-18T22:12:07Z",
+      "id": "iTPe96IbqIA",
+      "title": "Jesus' Kindness Saves All Living Creatures ❤️ 🙏  #Jesus #GodsLove #Kindness #Salvation #Love#Shorts",
+      "channel": "ZORiX",
+      "channel_id": "UC_-wjKBstusGlyq1_PTcxmg",
+      "thumbnail": "https://i.ytimg.com/vi/iTPe96IbqIA/mqdefault.jpg",
+      "published_at": "2026-12-18T11:00:21Z",
+      "category_id": "22",
+      "views": 22682272,
+      "likes": 105116,
+      "comments": 95,
+      "age_hours": 24.2,
+      "views_per_hour": 936200,
+      "momentum": 6.027,
+      "url": "https://www.youtube.com/watch?v=iTPe96IbqIA",
+      "region": "IN",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "I9Ix9H53pLo",
+      "title": "OPPO Reno16c vs vivo X300 FE vs Samsung Galaxy S25 FE Photography Test Ultimate Camera king 2026",
+      "channel": "Gourab Nill",
+      "channel_id": "UCz8pWa3TQiq7eQwjCBlia5A",
+      "thumbnail": "https://i.ytimg.com/vi/I9Ix9H53pLo/mqdefault.jpg",
+      "published_at": "2026-12-05T12:08:35Z",
+      "category_id": "28",
+      "views": 271199698,
+      "likes": 976298,
+      "comments": 3409,
+      "age_hours": 335.1,
+      "views_per_hour": 809332,
+      "momentum": 5.951,
+      "url": "https://www.youtube.com/watch?v=I9Ix9H53pLo",
+      "region": "IN",
+      "category": "Science & Tech",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "GDc5O0AL21s",
+      "title": "Sheru bhai vs patang competition🪁🦁😂 #schoollife #funny #motivation #comedy",
+      "channel": "Gulshan Kalra",
+      "channel_id": "UCWPDdpgRKuFUCWwZldyJvSw",
+      "thumbnail": "https://i.ytimg.com/vi/GDc5O0AL21s/mqdefault.jpg",
+      "published_at": "2026-12-18T08:32:33Z",
+      "category_id": "22",
+      "views": 18578358,
+      "likes": 169030,
+      "comments": 92,
+      "age_hours": 26.7,
+      "views_per_hour": 696046,
+      "momentum": 5.949,
+      "url": "https://www.youtube.com/watch?v=GDc5O0AL21s",
+      "region": "IN",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "jbpvjzYxqO0",
+      "title": "Chipotle Bowl Ordering Hack 😳 @zackdfilms",
+      "channel": "Kevlar",
+      "channel_id": "UCCG6-i9Deu7U1IXE6QGWMqg",
+      "thumbnail": "https://i.ytimg.com/vi/jbpvjzYxqO0/mqdefault.jpg",
+      "published_at": "2026-12-15T19:44:06Z",
       "category_id": "20",
-      "views": 236103,
-      "likes": 28273,
-      "comments": 1092,
-      "age_hours": 4.9,
-      "views_per_hour": 48000,
-      "momentum": 6.019,
-      "url": "https://www.youtube.com/watch?v=doqLERGyj7M",
-      "region": "BR",
+      "views": 35261685,
+      "likes": 1044449,
+      "comments": 2913,
+      "age_hours": 87.5,
+      "views_per_hour": 403000,
+      "momentum": 5.942,
+      "url": "https://www.youtube.com/watch?v=jbpvjzYxqO0",
+      "region": "US",
       "category": "Gaming",
-      "_detected_lang": "pt"
-    },
-    {
-      "id": "SMC5WPV0FNU",
-      "title": "He could finally sleep ❤️",
-      "channel": "Reverse Rage",
-      "channel_id": "UC6xCuVDtRM577i0I76YCGwg",
-      "thumbnail": "https://i.ytimg.com/vi/SMC5WPV0FNU/mqdefault.jpg",
-      "published_at": "2026-12-17T21:00:16Z",
-      "category_id": "22",
-      "views": 19234644,
-      "likes": 312525,
-      "comments": 4872,
-      "age_hours": 30.1,
-      "views_per_hour": 638701,
-      "momentum": 6.009,
-      "url": "https://www.youtube.com/watch?v=SMC5WPV0FNU",
-      "region": "US",
-      "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
-      "id": "9C3BXHhxUz8",
-      "title": "Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳",
-      "channel": "Insane",
-      "channel_id": "UCoAuQ3RdlwaJFMMl5w-gz6g",
-      "thumbnail": "https://i.ytimg.com/vi/9C3BXHhxUz8/mqdefault.jpg",
-      "published_at": "2026-12-17T23:11:10Z",
-      "category_id": "22",
-      "views": 15833469,
-      "likes": 330642,
-      "comments": 2338,
-      "age_hours": 27.9,
-      "views_per_hour": 566826,
-      "momentum": 6.002,
-      "url": "https://www.youtube.com/watch?v=9C3BXHhxUz8",
-      "region": "US",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "Olfqn9XLvdI",
-      "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-      "channel": "PVR",
-      "channel_id": "UCQAGGxDiY8mCBvorddZFymQ",
-      "thumbnail": "https://i.ytimg.com/vi/Olfqn9XLvdI/mqdefault.jpg",
-      "published_at": "2026-12-18T07:16:57Z",
+      "id": "VPlMOXbyJ5c",
+      "title": "skibidi toilet 83 (full episode)",
+      "channel": "skibidi",
+      "channel_id": "UCsSsgPaZ2GSmO6il8Cb5iGA",
+      "thumbnail": "https://i.ytimg.com/vi/VPlMOXbyJ5c/mqdefault.jpg",
+      "published_at": "2026-12-18T15:00:06Z",
       "category_id": "24",
-      "views": 9996179,
-      "likes": 192805,
-      "comments": 13660,
-      "age_hours": 19.8,
-      "views_per_hour": 503914,
-      "momentum": 6.0,
-      "url": "https://www.youtube.com/watch?v=Olfqn9XLvdI",
+      "views": 4383505,
+      "likes": 145437,
+      "comments": 20001,
+      "age_hours": 20.2,
+      "views_per_hour": 216670,
+      "momentum": 5.933,
+      "url": "https://www.youtube.com/watch?v=VPlMOXbyJ5c",
       "region": "US",
       "category": "Entertainment",
       "_detected_lang": "en"
@@ -3478,72 +3257,15 @@
       "thumbnail": "https://i.ytimg.com/vi/_aHfHXncmRs/mqdefault.jpg",
       "published_at": "2026-12-17T05:30:27Z",
       "category_id": "22",
-      "views": 40760410,
-      "likes": 134082,
-      "comments": 614,
-      "age_hours": 45.6,
-      "views_per_hour": 893613,
-      "momentum": 5.991,
+      "views": 40776430,
+      "likes": 134169,
+      "comments": 616,
+      "age_hours": 53.7,
+      "views_per_hour": 758965,
+      "momentum": 5.92,
       "url": "https://www.youtube.com/watch?v=_aHfHXncmRs",
       "region": "IN",
       "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "Og8z7o76ZAQ",
-      "title": "This kid is a GENIUS... #shorts #shortsfeed #youtubeshorts #cringe #school #comedy #funny",
-      "channel": "LouisAyy",
-      "channel_id": "UCgOjLy9aHn5zyhcnY-pUY7w",
-      "thumbnail": "https://i.ytimg.com/vi/Og8z7o76ZAQ/mqdefault.jpg",
-      "published_at": "2026-12-17T21:06:17Z",
-      "category_id": "22",
-      "views": 8429725,
-      "likes": 180859,
-      "comments": 47261,
-      "age_hours": 30.0,
-      "views_per_hour": 280849,
-      "momentum": 5.988,
-      "url": "https://www.youtube.com/watch?v=Og8z7o76ZAQ",
-      "region": "GB",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "jbpvjzYxqO0",
-      "title": "Chipotle Bowl Ordering Hack 😳 @zackdfilms",
-      "channel": "Kevlar",
-      "channel_id": "UCCG6-i9Deu7U1IXE6QGWMqg",
-      "thumbnail": "https://i.ytimg.com/vi/jbpvjzYxqO0/mqdefault.jpg",
-      "published_at": "2026-12-15T19:44:06Z",
-      "category_id": "20",
-      "views": 34247369,
-      "likes": 1004352,
-      "comments": 2781,
-      "age_hours": 79.4,
-      "views_per_hour": 431410,
-      "momentum": 5.97,
-      "url": "https://www.youtube.com/watch?v=jbpvjzYxqO0",
-      "region": "US",
-      "category": "Gaming",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "Uq1IOM_wwtk",
-      "title": "Bachpan ki purani yaadien 🥰😭 #newminivlog #vlog #ashortaday #shorts #minivlog",
-      "channel": "Shuba Ki Duniya",
-      "channel_id": "UCKPC6ROyFrQNQj3CO272G2g",
-      "thumbnail": "https://i.ytimg.com/vi/Uq1IOM_wwtk/mqdefault.jpg",
-      "published_at": "2026-12-17T11:17:59Z",
-      "category_id": "23",
-      "views": 29896257,
-      "likes": 238482,
-      "comments": 191,
-      "age_hours": 39.8,
-      "views_per_hour": 750770,
-      "momentum": 5.97,
-      "url": "https://www.youtube.com/watch?v=Uq1IOM_wwtk",
-      "region": "IN",
-      "category": "Comedy",
       "_detected_lang": "en"
     }
   ]
