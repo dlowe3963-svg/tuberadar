@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:41:36.945963+00:00",
+  "generated_at": "2026-12-28T03:55:04.309865+00:00",
   "regions": [
     "US",
     "GB",
@@ -40,482 +40,444 @@
     }
   ],
   "stats": {
-    "total_videos": 433,
+    "total_videos": 434,
     "total_topics": 18,
     "total_themes": 8,
     "total_searches": 12,
     "by_category": {
-      "People & Blogs": 146,
-      "Entertainment": 115,
-      "Science & Tech": 16,
-      "Other": 56,
-      "Gaming": 68,
+      "People & Blogs": 142,
+      "Science & Tech": 19,
+      "Entertainment": 108,
+      "Other": 58,
+      "Gaming": 74,
       "Comedy": 14,
-      "Education": 7,
-      "Howto & Style": 11
+      "Education": 6,
+      "Howto & Style": 13
     }
   },
   "emerging_themes": [
     {
       "phrase": "best christmas music",
       "video_count": 30,
-      "channel_count": 28,
-      "total_channels_seen": 28,
-      "uploads_per_hour": 2.33,
+      "channel_count": 30,
+      "total_channels_seen": 30,
+      "uploads_per_hour": 2.5,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "wS-rl8qd5XE",
-          "title": "Top 100 Christmas Songs of All Time 2027🎄 Best Christmas Playlist 🎅🏼 Merry Christmas Hits",
-          "channel": "Christmas Winter Melodies",
-          "channel_id": "UCJxt6vKnrCMcQkea0ReWJQA",
-          "subscribers": 10300,
-          "thumbnail": "https://i.ytimg.com/vi/wS-rl8qd5XE/mqdefault.jpg",
-          "published_at": "2026-12-27T21:30:35Z",
-          "url": "https://www.youtube.com/watch?v=wS-rl8qd5XE"
+          "id": "tGVuyw2FbZc",
+          "title": "Christmas Disco 2027 🎄 Happy New Year Dance Party | Best Christmas Songs Remix",
+          "channel": "Santa Christmas Disco",
+          "channel_id": "UCNzb38Y89kw9Om1-9R7lXqQ",
+          "subscribers": 16000,
+          "thumbnail": "https://i.ytimg.com/vi/tGVuyw2FbZc/mqdefault.jpg",
+          "published_at": "2026-12-28T03:44:47Z",
+          "url": "https://www.youtube.com/watch?v=tGVuyw2FbZc"
         },
         {
-          "id": "sqaB_5NayaM",
-          "title": "Top Christmas Songs of All Time 🎄 Best Christmas Music Playlist 2027",
-          "channel": "BLUVERA MUSIC",
-          "channel_id": "UCfz9lM9NEXTR9ZvQtE8O1XA",
-          "subscribers": 151,
-          "thumbnail": "https://i.ytimg.com/vi/sqaB_5NayaM/mqdefault.jpg",
-          "published_at": "2026-12-27T21:18:57Z",
-          "url": "https://www.youtube.com/watch?v=sqaB_5NayaM"
+          "id": "r8rZnYM1FLI",
+          "title": "Christmas is the best time of the year 🎄 #song #christmas #happynewyear #singalong #christmasmusic",
+          "channel": "Suki Loves Life",
+          "channel_id": "UCdQkWxcjMqZ1vH4BlPZ1VoA",
+          "subscribers": 81,
+          "thumbnail": "https://i.ytimg.com/vi/r8rZnYM1FLI/mqdefault.jpg",
+          "published_at": "2026-12-28T03:26:02Z",
+          "url": "https://www.youtube.com/watch?v=r8rZnYM1FLI"
         },
         {
-          "id": "rdQg-eU7SBM",
-          "title": "Best Christmas Spots in NYC: Part 2!🎄Miracle on 34th St with the Macy’s holiday windows!",
-          "channel": "Lighttravelsfaster - Eileen Rhein, Esq.",
-          "channel_id": "UCrnqm_epz2OUwput7PeXKqQ",
-          "subscribers": 5460,
-          "thumbnail": "https://i.ytimg.com/vi/rdQg-eU7SBM/mqdefault.jpg",
-          "published_at": "2026-12-27T21:18:00Z",
-          "url": "https://www.youtube.com/watch?v=rdQg-eU7SBM"
+          "id": "0TlsWLVPJB8",
+          "title": "NON-STOP Christmas Beautiful Gospel Medley 🎄  The Best Christmas Music Collection",
+          "channel": "Utilize Your Voice",
+          "channel_id": "UCC7sAK0xQyfOTj_B2-06ToQ",
+          "subscribers": 10100,
+          "thumbnail": "https://i.ytimg.com/vi/0TlsWLVPJB8/mqdefault.jpg",
+          "published_at": "2026-12-28T03:17:00Z",
+          "url": "https://www.youtube.com/watch?v=0TlsWLVPJB8"
         },
         {
-          "id": "4TX6lO2Mk2U",
-          "title": "Merry Christmas! 🎄🌹🕯️✨#catholic #catholicgirl #grwm #mass #christmas",
-          "channel": "I'm Catholic Girl",
-          "channel_id": "UCgx4JrmwUDnsOvgFTeqcysQ",
-          "subscribers": 5110,
-          "thumbnail": "https://i.ytimg.com/vi/4TX6lO2Mk2U/mqdefault.jpg",
-          "published_at": "2026-12-27T21:04:00Z",
-          "url": "https://www.youtube.com/watch?v=4TX6lO2Mk2U"
+          "id": "2csW0b3vBtY",
+          "title": "Top Christmas Songs of All Time 🎄 Best Christmas Music 2027 🎅 Top Christmas Playlist",
+          "channel": "Christmas evo",
+          "channel_id": "UC4seV6WGj86X_I3993HCE1A",
+          "subscribers": 9520,
+          "thumbnail": "https://i.ytimg.com/vi/2csW0b3vBtY/mqdefault.jpg",
+          "published_at": "2026-12-28T03:11:54Z",
+          "url": "https://www.youtube.com/watch?v=2csW0b3vBtY"
         }
       ],
       "first_detected_at": "2026-12-27T21:41:36.945963+00:00",
-      "last_seen_at": "2026-12-27T21:41:36.945963+00:00"
-    },
-    {
-      "phrase": "originally priced around",
-      "video_count": 30,
-      "channel_count": 28,
-      "total_channels_seen": 28,
-      "uploads_per_hour": 2.33,
-      "window_hours": 12,
-      "example_videos": [
-        {
-          "id": "nPifaaBV_Sc",
-          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive a",
-          "channel": "Aditi Ghosh official ",
-          "channel_id": "UCtYtF584FgbSjptm5JBr9rw",
-          "subscribers": 847000,
-          "thumbnail": "https://i.ytimg.com/vi/nPifaaBV_Sc/mqdefault.jpg",
-          "published_at": "2026-12-27T18:19:00Z",
-          "url": "https://www.youtube.com/watch?v=nPifaaBV_Sc"
-        },
-        {
-          "id": "Y9UEpzI87ok",
-          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive a",
-          "channel": "Fyz Trunk",
-          "channel_id": "UC2f2jqg2WoypoC8vHPZLeAw",
-          "subscribers": 7670,
-          "thumbnail": "https://i.ytimg.com/vi/Y9UEpzI87ok/mqdefault.jpg",
-          "published_at": "2026-12-27T18:00:00Z",
-          "url": "https://www.youtube.com/watch?v=Y9UEpzI87ok"
-        },
-        {
-          "id": "PDQHpbyrZRw",
-          "title": "Originally priced around $1.5 million, the Mercedes CLRGTR is considered oneof the most exclusive a💞",
-          "channel": "Screen Craft HD",
-          "channel_id": "UC1ofbOXiSXFGJdY6bWE3alQ",
-          "subscribers": 30300,
-          "thumbnail": "https://i.ytimg.com/vi/PDQHpbyrZRw/mqdefault.jpg",
-          "published_at": "2026-12-27T17:35:24Z",
-          "url": "https://www.youtube.com/watch?v=PDQHpbyrZRw"
-        },
-        {
-          "id": "dBO2w2RAMCo",
-          "title": "Originally priced around $1.5 million, the Mercedes CLR",
-          "channel": "Rock Blacked ",
-          "channel_id": "UC3p4u_zNS84u1PnkQ4ofGTQ",
-          "subscribers": 894,
-          "thumbnail": "https://i.ytimg.com/vi/dBO2w2RAMCo/mqdefault.jpg",
-          "published_at": "2026-12-27T17:19:43Z",
-          "url": "https://www.youtube.com/watch?v=dBO2w2RAMCo"
-        }
-      ],
-      "first_detected_at": "2026-12-26T21:13:27.497677+00:00",
-      "last_seen_at": "2026-12-27T21:41:36.945963+00:00"
-    },
-    {
-      "phrase": "priced around million",
-      "video_count": 30,
-      "channel_count": 28,
-      "total_channels_seen": 28,
-      "uploads_per_hour": 2.33,
-      "window_hours": 12,
-      "example_videos": [
-        {
-          "id": "nPifaaBV_Sc",
-          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive a",
-          "channel": "Aditi Ghosh official ",
-          "channel_id": "UCtYtF584FgbSjptm5JBr9rw",
-          "subscribers": 847000,
-          "thumbnail": "https://i.ytimg.com/vi/nPifaaBV_Sc/mqdefault.jpg",
-          "published_at": "2026-12-27T18:19:00Z",
-          "url": "https://www.youtube.com/watch?v=nPifaaBV_Sc"
-        },
-        {
-          "id": "Y9UEpzI87ok",
-          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive a",
-          "channel": "Fyz Trunk",
-          "channel_id": "UC2f2jqg2WoypoC8vHPZLeAw",
-          "subscribers": 7670,
-          "thumbnail": "https://i.ytimg.com/vi/Y9UEpzI87ok/mqdefault.jpg",
-          "published_at": "2026-12-27T18:00:00Z",
-          "url": "https://www.youtube.com/watch?v=Y9UEpzI87ok"
-        },
-        {
-          "id": "PDQHpbyrZRw",
-          "title": "Originally priced around $1.5 million, the Mercedes CLRGTR is considered oneof the most exclusive a💞",
-          "channel": "Screen Craft HD",
-          "channel_id": "UC1ofbOXiSXFGJdY6bWE3alQ",
-          "subscribers": 30300,
-          "thumbnail": "https://i.ytimg.com/vi/PDQHpbyrZRw/mqdefault.jpg",
-          "published_at": "2026-12-27T17:35:24Z",
-          "url": "https://www.youtube.com/watch?v=PDQHpbyrZRw"
-        },
-        {
-          "id": "dBO2w2RAMCo",
-          "title": "Originally priced around $1.5 million, the Mercedes CLR",
-          "channel": "Rock Blacked ",
-          "channel_id": "UC3p4u_zNS84u1PnkQ4ofGTQ",
-          "subscribers": 894,
-          "thumbnail": "https://i.ytimg.com/vi/dBO2w2RAMCo/mqdefault.jpg",
-          "published_at": "2026-12-27T17:19:43Z",
-          "url": "https://www.youtube.com/watch?v=dBO2w2RAMCo"
-        }
-      ],
-      "first_detected_at": "2026-12-26T21:13:27.497677+00:00",
-      "last_seen_at": "2026-12-27T21:41:36.945963+00:00"
+      "last_seen_at": "2026-12-28T03:55:04.309865+00:00"
     },
     {
       "phrase": "merry christmas",
-      "video_count": 28,
-      "channel_count": 28,
-      "total_channels_seen": 30,
-      "uploads_per_hour": 2.33,
-      "window_hours": 12,
-      "example_videos": [
-        {
-          "id": "dRfH538dyFU",
-          "title": "FELIZ NATAL E OBRIGADO...",
-          "channel": "MISTER FRITA ",
-          "channel_id": "UCKP3HhDDXHI6k2CgwQDtzcg",
-          "subscribers": 2730,
-          "thumbnail": "https://i.ytimg.com/vi/dRfH538dyFU/mqdefault.jpg",
-          "published_at": "2026-12-27T21:01:42Z",
-          "url": "https://www.youtube.com/watch?v=dRfH538dyFU"
-        },
-        {
-          "id": "vaIU0Evtj8s",
-          "title": "St. Mary&#39;s Immaculate conception cathedral#Merry christmas#church#prayer#ranchi_jharkhand",
-          "channel": "priyanka snehee",
-          "channel_id": "UChVwcRPO85GG60u4t6evOiw",
-          "subscribers": 698,
-          "thumbnail": "https://i.ytimg.com/vi/vaIU0Evtj8s/mqdefault.jpg",
-          "published_at": "2026-12-27T20:41:04Z",
-          "url": "https://www.youtube.com/watch?v=vaIU0Evtj8s"
-        },
-        {
-          "id": "y8Uh1Tny4fU",
-          "title": "CHRISTMAS VLOG 🎄 | MERRY CHRISTMAS 🎅 | JESS &amp; JAKE",
-          "channel": "Jess & Jake",
-          "channel_id": "UC7c0LZOsZjI-WbGgJ1Wffaw",
-          "subscribers": 17700,
-          "thumbnail": "https://i.ytimg.com/vi/y8Uh1Tny4fU/mqdefault.jpg",
-          "published_at": "2026-12-27T20:10:01Z",
-          "url": "https://www.youtube.com/watch?v=y8Uh1Tny4fU"
-        },
-        {
-          "id": "uYpCeX6raeI",
-          "title": "Feliz Navidad para todos 🥰part2 #merrychristmas #navidad #juanocmarysyabraham #family #grwmroutine",
-          "channel": "Thereal Ocmarys",
-          "channel_id": "UCJAOcqBJSpixNMTPucu53Nw",
-          "subscribers": 11400,
-          "thumbnail": "https://i.ytimg.com/vi/uYpCeX6raeI/mqdefault.jpg",
-          "published_at": "2026-12-27T19:56:22Z",
-          "url": "https://www.youtube.com/watch?v=uYpCeX6raeI"
-        }
-      ],
-      "first_detected_at": "2026-12-26T12:07:32.143959+00:00",
-      "last_seen_at": "2026-12-27T21:41:36.945963+00:00"
-    },
-    {
-      "phrase": "christmas songs time",
-      "video_count": 30,
+      "video_count": 27,
       "channel_count": 27,
-      "total_channels_seen": 27,
+      "total_channels_seen": 30,
       "uploads_per_hour": 2.25,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "wS-rl8qd5XE",
-          "title": "Top 100 Christmas Songs of All Time 2027🎄 Best Christmas Playlist 🎅🏼 Merry Christmas Hits",
-          "channel": "Christmas Winter Melodies",
-          "channel_id": "UCJxt6vKnrCMcQkea0ReWJQA",
-          "subscribers": 10300,
-          "thumbnail": "https://i.ytimg.com/vi/wS-rl8qd5XE/mqdefault.jpg",
-          "published_at": "2026-12-27T21:30:35Z",
-          "url": "https://www.youtube.com/watch?v=wS-rl8qd5XE"
+          "id": "PjKjl6aq5O8",
+          "title": "🧑‍🎄 Ho Ho Merry Christmas 🎄🧑‍🎄#Santaclaus #Gifts #Christmas #Like #Enjoylife #MerryChristmas 🧑‍🎄🎄🦌☃️",
+          "channel": "Rashmi Tiwari ",
+          "channel_id": "UCkYTPAsOYMBjSu2piz1aGjw",
+          "subscribers": 280,
+          "thumbnail": "https://i.ytimg.com/vi/PjKjl6aq5O8/mqdefault.jpg",
+          "published_at": "2026-12-28T03:28:42Z",
+          "url": "https://www.youtube.com/watch?v=PjKjl6aq5O8"
         },
         {
-          "id": "eZ_L835NYWQ",
-          "title": "“THIS CHRISTMAS” BY DONNY HATHAWAY ON SENSATIONAL SINGLES",
-          "channel": "SENSATIONAL SINGLES",
-          "channel_id": "UCYj3rdP5PKJ8kJZN2ElTvZA",
-          "subscribers": 153,
-          "thumbnail": "https://i.ytimg.com/vi/eZ_L835NYWQ/mqdefault.jpg",
-          "published_at": "2026-12-27T21:27:35Z",
-          "url": "https://www.youtube.com/watch?v=eZ_L835NYWQ"
+          "id": "JCrghD_7WK8",
+          "title": "Merry Christmas 🎅 🌲 #video #viral #christmas #december #video #festival #celebration #ytshorts 🎄",
+          "channel": "Chahat Thakkar",
+          "channel_id": "UCeXMujbIHwOO-TKEuvaZk_A",
+          "subscribers": 4160,
+          "thumbnail": "https://i.ytimg.com/vi/JCrghD_7WK8/mqdefault.jpg",
+          "published_at": "2026-12-28T03:22:55Z",
+          "url": "https://www.youtube.com/watch?v=JCrghD_7WK8"
         },
         {
-          "id": "reIyMC2anLc",
-          "title": "A JOYFUL CELEBRATION OF JESUS CHRIST",
-          "channel": "JCE Joy Chinonye Ekwuribe",
-          "channel_id": "UCp9tIpLP49ktwx_YR1Rvm7Q",
-          "subscribers": 6160,
-          "thumbnail": "https://i.ytimg.com/vi/reIyMC2anLc/mqdefault.jpg",
-          "published_at": "2026-12-27T21:15:39Z",
-          "url": "https://www.youtube.com/watch?v=reIyMC2anLc"
+          "id": "sEsEcIhRefY",
+          "title": "MMA GURU MINECRAFT STREAM PART 2! MERRY CHRISTMAS!",
+          "channel": "THE MMA GURU",
+          "channel_id": "UCIhQvpinmS8Eq6PrQ021DKQ",
+          "subscribers": 474000,
+          "thumbnail": "https://i.ytimg.com/vi/sEsEcIhRefY/mqdefault.jpg",
+          "published_at": "2026-12-28T03:19:15Z",
+          "url": "https://www.youtube.com/watch?v=sEsEcIhRefY"
         },
         {
-          "id": "E0OYUVZ8Bks",
-          "title": "Top Christmas Songs of All Time 🎅🏼🏻 Christmas Music Playlist 🎄 Christmas Songs 2027",
-          "channel": "Deep Bass Reggae",
-          "channel_id": "UCKC2PT_atF1Tp36FOQmLvNA",
-          "subscribers": 293,
-          "thumbnail": "https://i.ytimg.com/vi/E0OYUVZ8Bks/mqdefault.jpg",
-          "published_at": "2026-12-27T21:14:18Z",
-          "url": "https://www.youtube.com/watch?v=E0OYUVZ8Bks"
+          "id": "qtHLsWnriG8",
+          "title": "Merry Christmas 2026",
+          "channel": "Kaliana Apartment",
+          "channel_id": "UCxwpbSrYY438q95wb4GsZzQ",
+          "subscribers": 231,
+          "thumbnail": "https://i.ytimg.com/vi/qtHLsWnriG8/mqdefault.jpg",
+          "published_at": "2026-12-28T03:16:55Z",
+          "url": "https://www.youtube.com/watch?v=qtHLsWnriG8"
         }
       ],
-      "first_detected_at": "2026-12-27T21:41:36.945963+00:00",
-      "last_seen_at": "2026-12-27T21:41:36.945963+00:00"
+      "first_detected_at": "2026-12-26T12:07:32.143959+00:00",
+      "last_seen_at": "2026-12-28T03:55:04.309865+00:00"
     },
     {
       "phrase": "top christmas songs",
       "video_count": 30,
-      "channel_count": 24,
-      "total_channels_seen": 24,
-      "uploads_per_hour": 2.0,
+      "channel_count": 26,
+      "total_channels_seen": 26,
+      "uploads_per_hour": 2.17,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "MdispTTiyKk",
-          "title": "🎄 The Best Christmas Music Playlist 🎅 Top Christmas Songs, Holiday Classics &amp; Merry Christmas",
-          "channel": "Sudut Kopi Jazz",
-          "channel_id": "UCxhn6QO8y9O6hfVD29zA25w",
-          "subscribers": 96,
-          "thumbnail": "https://i.ytimg.com/vi/MdispTTiyKk/mqdefault.jpg",
-          "published_at": "2026-12-27T21:31:19Z",
-          "url": "https://www.youtube.com/watch?v=MdispTTiyKk"
+          "id": "BsSFNuEkZlo",
+          "title": "🎆 Happy New Year 2027 Countdown with Music &amp; Voice Over Wishes ❤️ Welcome 2027 Celebration!",
+          "channel": "Nostalgic Christmas",
+          "channel_id": "UCvru8gi9yPhWN75MzeA7V2g",
+          "subscribers": 2440,
+          "thumbnail": "https://i.ytimg.com/vi/BsSFNuEkZlo/mqdefault.jpg",
+          "published_at": "2026-12-28T03:48:21Z",
+          "url": "https://www.youtube.com/watch?v=BsSFNuEkZlo"
         },
         {
-          "id": "mYVwUl6zess",
-          "title": "2 Hour of Best Christmas Songs 🎅 Top Christmas Hits &amp; Holiday Music Playlist 2027",
-          "channel": "CHRISTMAS STREET",
-          "channel_id": "UCSrWJtlxTU6G-b3-brLCe8g",
-          "subscribers": 38,
-          "thumbnail": "https://i.ytimg.com/vi/mYVwUl6zess/mqdefault.jpg",
-          "published_at": "2026-12-27T21:31:01Z",
-          "url": "https://www.youtube.com/watch?v=mYVwUl6zess"
+          "id": "tGVuyw2FbZc",
+          "title": "Christmas Disco 2027 🎄 Happy New Year Dance Party | Best Christmas Songs Remix",
+          "channel": "Santa Christmas Disco",
+          "channel_id": "UCNzb38Y89kw9Om1-9R7lXqQ",
+          "subscribers": 16000,
+          "thumbnail": "https://i.ytimg.com/vi/tGVuyw2FbZc/mqdefault.jpg",
+          "published_at": "2026-12-28T03:44:47Z",
+          "url": "https://www.youtube.com/watch?v=tGVuyw2FbZc"
         },
         {
-          "id": "E0OYUVZ8Bks",
-          "title": "Top Christmas Songs of All Time 🎅🏼🏻 Christmas Music Playlist 🎄 Christmas Songs 2027",
-          "channel": "Deep Bass Reggae",
-          "channel_id": "UCKC2PT_atF1Tp36FOQmLvNA",
-          "subscribers": 293,
-          "thumbnail": "https://i.ytimg.com/vi/E0OYUVZ8Bks/mqdefault.jpg",
-          "published_at": "2026-12-27T21:14:18Z",
-          "url": "https://www.youtube.com/watch?v=E0OYUVZ8Bks"
+          "id": "T_BGd7JtuFA",
+          "title": "Ariana Grande, Mariah Carey, Justin Bieber Top Christmas Songs All Time ~ Christmas Playlist 2027🎄✨🎅",
+          "channel": "Christmas evo",
+          "channel_id": "UC4seV6WGj86X_I3993HCE1A",
+          "subscribers": 9520,
+          "thumbnail": "https://i.ytimg.com/vi/T_BGd7JtuFA/mqdefault.jpg",
+          "published_at": "2026-12-28T03:29:37Z",
+          "url": "https://www.youtube.com/watch?v=T_BGd7JtuFA"
         },
         {
-          "id": "c5oM-2d5LWQ",
-          "title": "Top Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-          "channel": "CHRISTMAS STARLIGHT RECORDS",
-          "channel_id": "UCksdWaWw2jyPW9r_zKzDO-A",
-          "subscribers": 4,
-          "thumbnail": "https://i.ytimg.com/vi/c5oM-2d5LWQ/mqdefault.jpg",
-          "published_at": "2026-12-27T21:00:11Z",
-          "url": "https://www.youtube.com/watch?v=c5oM-2d5LWQ"
+          "id": "6zBwPq5fRXc",
+          "title": "Top Christmas Songs of All Time 🎄 Top Christmas Hits 🎅 The Best of Christmas Playlist 2027",
+          "channel": "Christmas evo",
+          "channel_id": "UC4seV6WGj86X_I3993HCE1A",
+          "subscribers": 9520,
+          "thumbnail": "https://i.ytimg.com/vi/6zBwPq5fRXc/mqdefault.jpg",
+          "published_at": "2026-12-28T03:24:27Z",
+          "url": "https://www.youtube.com/watch?v=6zBwPq5fRXc"
         }
       ],
       "first_detected_at": "2026-12-27T21:41:36.945963+00:00",
-      "last_seen_at": "2026-12-27T21:41:36.945963+00:00"
+      "last_seen_at": "2026-12-28T03:55:04.309865+00:00"
+    },
+    {
+      "phrase": "christmas songs time",
+      "video_count": 30,
+      "channel_count": 25,
+      "total_channels_seen": 25,
+      "uploads_per_hour": 2.08,
+      "window_hours": 12,
+      "example_videos": [
+        {
+          "id": "6PT7CJq4fek",
+          "title": "Mary&#39;s Boy Child | Long Time Ago in Bethlehem | Christmas Song with Lyrics | GCC Worship",
+          "channel": "GCC Worship Platform",
+          "channel_id": "UCdtaCSCH4gtibrDZ_Biwqxw",
+          "subscribers": 2530,
+          "thumbnail": "https://i.ytimg.com/vi/6PT7CJq4fek/mqdefault.jpg",
+          "published_at": "2026-12-28T03:31:56Z",
+          "url": "https://www.youtube.com/watch?v=6PT7CJq4fek"
+        },
+        {
+          "id": "E9hN2xKMyXI",
+          "title": "Christmas time #christmas #music #youtubeshorts #germanshepherd #labrador #viral #shorts #shortvideo",
+          "channel": "Toby & Fluffy's Adventure",
+          "channel_id": "UC992hLi9ALZuFl-ielyQZDg",
+          "subscribers": 7110,
+          "thumbnail": "https://i.ytimg.com/vi/E9hN2xKMyXI/mqdefault.jpg",
+          "published_at": "2026-12-28T03:31:20Z",
+          "url": "https://www.youtube.com/watch?v=E9hN2xKMyXI"
+        },
+        {
+          "id": "8trpvK4mUAc",
+          "title": "It&#39;s Time #shorts #merrychristmas #songs #xmas #christmas",
+          "channel": "PaulPauljonhLogoEditor / PPLE",
+          "channel_id": "UCx7JdJcX33y-C5xN07DvuhA",
+          "subscribers": 791,
+          "thumbnail": "https://i.ytimg.com/vi/8trpvK4mUAc/mqdefault.jpg",
+          "published_at": "2026-12-28T03:30:20Z",
+          "url": "https://www.youtube.com/watch?v=8trpvK4mUAc"
+        },
+        {
+          "id": "T_BGd7JtuFA",
+          "title": "Ariana Grande, Mariah Carey, Justin Bieber Top Christmas Songs All Time ~ Christmas Playlist 2027🎄✨🎅",
+          "channel": "Christmas evo",
+          "channel_id": "UC4seV6WGj86X_I3993HCE1A",
+          "subscribers": 9520,
+          "thumbnail": "https://i.ytimg.com/vi/T_BGd7JtuFA/mqdefault.jpg",
+          "published_at": "2026-12-28T03:29:37Z",
+          "url": "https://www.youtube.com/watch?v=T_BGd7JtuFA"
+        }
+      ],
+      "first_detected_at": "2026-12-27T21:41:36.945963+00:00",
+      "last_seen_at": "2026-12-28T03:55:04.309865+00:00"
     },
     {
       "phrase": "christmas shorts",
-      "video_count": 24,
-      "channel_count": 24,
-      "total_channels_seen": 30,
-      "uploads_per_hour": 2.0,
+      "video_count": 21,
+      "channel_count": 21,
+      "total_channels_seen": 26,
+      "uploads_per_hour": 1.75,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "0DEV36qMeTs",
-          "title": "This why toon link the strongest💀 #zelda #animation #christmas",
-          "channel": "That_One_Animator",
-          "channel_id": "UCMz4lKxDXKYCMMVYOsgoEDQ",
-          "subscribers": 173000,
-          "thumbnail": "https://i.ytimg.com/vi/0DEV36qMeTs/mqdefault.jpg",
-          "published_at": "2026-12-27T21:17:12Z",
-          "url": "https://www.youtube.com/watch?v=0DEV36qMeTs"
+          "id": "IvNZySw8SJk",
+          "title": "Which Countries Celebrate Christmas? 🎄 Not All on December 25!",
+          "channel": "Kattyplays",
+          "channel_id": "UCna9CtstFNJs0b15VMv2QQg",
+          "subscribers": 104,
+          "thumbnail": "https://i.ytimg.com/vi/IvNZySw8SJk/mqdefault.jpg",
+          "published_at": "2026-12-28T03:27:23Z",
+          "url": "https://www.youtube.com/watch?v=IvNZySw8SJk"
         },
         {
-          "id": "BNdB-Vg2Eps",
-          "title": "Coach Prime, Shilo, Karrueche &amp; Grandma Connie Open Christmas Gifts!",
-          "channel": "Shilo Sanders",
-          "channel_id": "UCOakMLj0qms-ZarxWgRKlAw",
-          "subscribers": 336000,
-          "thumbnail": "https://i.ytimg.com/vi/BNdB-Vg2Eps/mqdefault.jpg",
-          "published_at": "2026-12-27T21:08:30Z",
-          "url": "https://www.youtube.com/watch?v=BNdB-Vg2Eps"
+          "id": "tjvgis0ktbA",
+          "title": "Cari pasangan kue natal",
+          "channel": "SuperMom",
+          "channel_id": "UCsuV3e-y_CsqLqFv0sQ9f3A",
+          "subscribers": 22800,
+          "thumbnail": "https://i.ytimg.com/vi/tjvgis0ktbA/mqdefault.jpg",
+          "published_at": "2026-12-28T03:23:12Z",
+          "url": "https://www.youtube.com/watch?v=tjvgis0ktbA"
         },
         {
-          "id": "qc_qFt5l_q4",
-          "title": "MOMMY KISSED SANTA CLAUS 🫢🎄😜 #funny #family #christmas #santa",
-          "channel": "The Matranga Family",
-          "channel_id": "UCOSCyL7uqnC0LnkUYU1PFqQ",
-          "subscribers": 497000,
-          "thumbnail": "https://i.ytimg.com/vi/qc_qFt5l_q4/mqdefault.jpg",
-          "published_at": "2026-12-27T21:02:31Z",
-          "url": "https://www.youtube.com/watch?v=qc_qFt5l_q4"
+          "id": "XlE-gc1NuCU",
+          "title": "เหตุเกิดจากภรรยาพามาเดิน Christmas Market ที่ เซี่ยงไฮ้ #เซี่ยงไฮ้ #Christmas #Christmasmarket",
+          "channel": "Time to Shane",
+          "channel_id": "UCnGPGloQka_so_Op9Y5RuyA",
+          "subscribers": 316,
+          "thumbnail": "https://i.ytimg.com/vi/XlE-gc1NuCU/mqdefault.jpg",
+          "published_at": "2026-12-28T03:21:36Z",
+          "url": "https://www.youtube.com/watch?v=XlE-gc1NuCU"
         },
         {
-          "id": "dRfH538dyFU",
-          "title": "FELIZ NATAL E OBRIGADO...",
-          "channel": "MISTER FRITA ",
-          "channel_id": "UCKP3HhDDXHI6k2CgwQDtzcg",
-          "subscribers": 2730,
-          "thumbnail": "https://i.ytimg.com/vi/dRfH538dyFU/mqdefault.jpg",
-          "published_at": "2026-12-27T21:01:42Z",
-          "url": "https://www.youtube.com/watch?v=dRfH538dyFU"
+          "id": "1Pm-Wh-VbBE",
+          "title": "N3on finally takes NEVEAH OUT on a CHRISTMAS DATE as she FEEDS him AFFECTIONATELY!!! ",
+          "channel": "Not_N3on",
+          "channel_id": "UC83XDL8uXiIxOF-qxwh7KBQ",
+          "subscribers": 6850,
+          "thumbnail": "https://i.ytimg.com/vi/1Pm-Wh-VbBE/mqdefault.jpg",
+          "published_at": "2026-12-28T03:15:35Z",
+          "url": "https://www.youtube.com/watch?v=1Pm-Wh-VbBE"
         }
       ],
       "first_detected_at": "2026-12-25T12:50:22.068375+00:00",
-      "last_seen_at": "2026-12-27T21:41:36.945963+00:00"
+      "last_seen_at": "2026-12-28T03:55:04.309865+00:00"
     },
     {
-      "phrase": "helene fischer show",
-      "video_count": 24,
-      "channel_count": 16,
-      "total_channels_seen": 16,
-      "uploads_per_hour": 1.33,
+      "phrase": "priced around million",
+      "video_count": 30,
+      "channel_count": 19,
+      "total_channels_seen": 19,
+      "uploads_per_hour": 1.58,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "TGq3heJKsjo",
-          "title": "Auld Lang Syne × Wunderschön (Helene Fischer Show 2026) — Unheilig &amp; Helene Fis… (Inspiration Remix)",
-          "channel": "musicbestremix",
-          "channel_id": "UCgN25SV6Cg6WSB_kn4O1ekg",
-          "subscribers": 9,
-          "thumbnail": "https://i.ytimg.com/vi/TGq3heJKsjo/mqdefault.jpg",
-          "published_at": "2026-12-27T21:25:19Z",
-          "url": "https://www.youtube.com/watch?v=TGq3heJKsjo"
+          "id": "TDFagngymX0",
+          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive a",
+          "channel": "VIP BOT ",
+          "channel_id": "UCF3jwdn0zYTCGHHPdBBKcZA",
+          "subscribers": 12300,
+          "thumbnail": "https://i.ytimg.com/vi/TDFagngymX0/mqdefault.jpg",
+          "published_at": "2026-12-28T03:42:15Z",
+          "url": "https://www.youtube.com/watch?v=TDFagngymX0"
         },
         {
-          "id": "BNRBzBfhDno",
-          "title": "Helene Fischer - Dolly Parton Nine to Five live 2026 #Shorts #Subscribe #YouTube #Shortsfeed",
-          "channel": "Truthseeker2",
-          "channel_id": "UC_hZePAxxiT05OYhOqFWX5Q",
-          "subscribers": 9700,
-          "thumbnail": "https://i.ytimg.com/vi/BNRBzBfhDno/mqdefault.jpg",
-          "published_at": "2026-12-27T20:57:31Z",
-          "url": "https://www.youtube.com/watch?v=BNRBzBfhDno"
+          "id": "tuWusN1egcA",
+          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered sath pera  like  #trending",
+          "channel": "Ayajlove143",
+          "channel_id": "UCyXPbKe_Wki0TGcElgHkK7w",
+          "subscribers": 54000,
+          "thumbnail": "https://i.ytimg.com/vi/tuWusN1egcA/mqdefault.jpg",
+          "published_at": "2026-12-28T03:40:57Z",
+          "url": "https://www.youtube.com/watch?v=tuWusN1egcA"
         },
         {
-          "id": "uYAxhDnN9uk",
-          "title": "Helene Fischer - Dolly Parton Nine to Five live 2026",
-          "channel": "Truthseeker & THE FLAT EARTH GIRL",
-          "channel_id": "UCohoBJoDn5t0sDgGHkog3yA",
-          "subscribers": 2450,
-          "thumbnail": "https://i.ytimg.com/vi/uYAxhDnN9uk/mqdefault.jpg",
-          "published_at": "2026-12-27T20:30:55Z",
-          "url": "https://www.youtube.com/watch?v=uYAxhDnN9uk"
+          "id": "0yxtxwKR9a8",
+          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive",
+          "channel": "YOU ARE BOXES ",
+          "channel_id": "UCWJ6P7NaO_TnfzMpLIIjnNg",
+          "subscribers": 123000,
+          "thumbnail": "https://i.ytimg.com/vi/0yxtxwKR9a8/mqdefault.jpg",
+          "published_at": "2026-12-28T03:36:02Z",
+          "url": "https://www.youtube.com/watch?v=0yxtxwKR9a8"
         },
         {
-          "id": "shVLamhBBR0",
-          "title": "Auld Lang Syne × Wunderschön (Helene Fischer Show 2026) — Unheilig &amp; He… (Inspiration Remix) #Shorts",
-          "channel": "musicbestremix",
-          "channel_id": "UCgN25SV6Cg6WSB_kn4O1ekg",
-          "subscribers": 9,
-          "thumbnail": "https://i.ytimg.com/vi/shVLamhBBR0/mqdefault.jpg",
-          "published_at": "2026-12-27T20:12:46Z",
-          "url": "https://www.youtube.com/watch?v=shVLamhBBR0"
+          "id": "6InT3EClQ4Y",
+          "title": "Originally priced around $1.5 million the Mercedes CLR GTR is considered oneof the most exclusive a",
+          "channel": " @Kushma-Satish",
+          "channel_id": "UCkKaThWsLIg9LS62kkbHcRw",
+          "subscribers": 8980,
+          "thumbnail": "https://i.ytimg.com/vi/6InT3EClQ4Y/mqdefault.jpg",
+          "published_at": "2026-12-28T03:33:17Z",
+          "url": "https://www.youtube.com/watch?v=6InT3EClQ4Y"
+        }
+      ],
+      "first_detected_at": "2026-12-26T21:13:27.497677+00:00",
+      "last_seen_at": "2026-12-28T03:55:04.309865+00:00"
+    },
+    {
+      "phrase": "originally priced around",
+      "video_count": 30,
+      "channel_count": 18,
+      "total_channels_seen": 18,
+      "uploads_per_hour": 1.5,
+      "window_hours": 12,
+      "example_videos": [
+        {
+          "id": "TDFagngymX0",
+          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive a",
+          "channel": "VIP BOT ",
+          "channel_id": "UCF3jwdn0zYTCGHHPdBBKcZA",
+          "subscribers": 12300,
+          "thumbnail": "https://i.ytimg.com/vi/TDFagngymX0/mqdefault.jpg",
+          "published_at": "2026-12-28T03:42:15Z",
+          "url": "https://www.youtube.com/watch?v=TDFagngymX0"
+        },
+        {
+          "id": "tuWusN1egcA",
+          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered sath pera  like  #trending",
+          "channel": "Ayajlove143",
+          "channel_id": "UCyXPbKe_Wki0TGcElgHkK7w",
+          "subscribers": 54000,
+          "thumbnail": "https://i.ytimg.com/vi/tuWusN1egcA/mqdefault.jpg",
+          "published_at": "2026-12-28T03:40:57Z",
+          "url": "https://www.youtube.com/watch?v=tuWusN1egcA"
+        },
+        {
+          "id": "0yxtxwKR9a8",
+          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive",
+          "channel": "YOU ARE BOXES ",
+          "channel_id": "UCWJ6P7NaO_TnfzMpLIIjnNg",
+          "subscribers": 123000,
+          "thumbnail": "https://i.ytimg.com/vi/0yxtxwKR9a8/mqdefault.jpg",
+          "published_at": "2026-12-28T03:36:02Z",
+          "url": "https://www.youtube.com/watch?v=0yxtxwKR9a8"
+        },
+        {
+          "id": "6InT3EClQ4Y",
+          "title": "Originally priced around $1.5 million the Mercedes CLR GTR is considered oneof the most exclusive a",
+          "channel": " @Kushma-Satish",
+          "channel_id": "UCkKaThWsLIg9LS62kkbHcRw",
+          "subscribers": 8980,
+          "thumbnail": "https://i.ytimg.com/vi/6InT3EClQ4Y/mqdefault.jpg",
+          "published_at": "2026-12-28T03:33:17Z",
+          "url": "https://www.youtube.com/watch?v=6InT3EClQ4Y"
+        }
+      ],
+      "first_detected_at": "2026-12-26T21:13:27.497677+00:00",
+      "last_seen_at": "2026-12-28T03:55:04.309865+00:00"
+    },
+    {
+      "phrase": "helene fischer show",
+      "video_count": 13,
+      "channel_count": 11,
+      "total_channels_seen": 11,
+      "uploads_per_hour": 0.92,
+      "window_hours": 12,
+      "example_videos": [
+        {
+          "id": "tT-Gv8Bh9m4",
+          "title": "Eklat nach Helene Fischer Show: Gast erntet Shitstorm!",
+          "channel": "SpectaNewsTV",
+          "channel_id": "UCgi-vJO07tvBfPGJl7ATiEA",
+          "subscribers": 304,
+          "thumbnail": "https://i.ytimg.com/vi/tT-Gv8Bh9m4/mqdefault.jpg",
+          "published_at": "2026-12-28T02:12:06Z",
+          "url": "https://www.youtube.com/watch?v=tT-Gv8Bh9m4"
+        },
+        {
+          "id": "Wc_Kx3ii8aU",
+          "title": "Helene Fischer: Überraschende Konzertpause für 2027 angekündigt",
+          "channel": "USA Magazine - Neueste Nachrichten auf Deutsch ",
+          "channel_id": "UCrseoZF_kAEYP3-o4sqAKbQ",
+          "subscribers": 431,
+          "thumbnail": "https://i.ytimg.com/vi/Wc_Kx3ii8aU/mqdefault.jpg",
+          "published_at": "2026-12-28T01:49:25Z",
+          "url": "https://www.youtube.com/watch?v=Wc_Kx3ii8aU"
+        },
+        {
+          "id": "F5ADEXxtg5c",
+          "title": "Helenes Outfit bei der „Helene Fischer Show“ soll ein Geschenk  #celebrity#Helene Fischer#Florian",
+          "channel": "Ma Xiyou",
+          "channel_id": "UCANaj3E6Iv-_ywYkSeNrNEw",
+          "subscribers": 3750,
+          "thumbnail": "https://i.ytimg.com/vi/F5ADEXxtg5c/mqdefault.jpg",
+          "published_at": "2026-12-28T00:56:49Z",
+          "url": "https://www.youtube.com/watch?v=F5ADEXxtg5c"
+        },
+        {
+          "id": "FE7ktwQnIi4",
+          "title": "Florian Silbereisen Traumschiff Quoten: Bestwert nach 45 Jahren – aber nicht so, wie man denkt",
+          "channel": "FOLX TV | FOLX MUSIC TELEVISION ",
+          "channel_id": "UCOpXzw2zgO3aQPX0znqHY1g",
+          "subscribers": 64300,
+          "thumbnail": "https://i.ytimg.com/vi/FE7ktwQnIi4/mqdefault.jpg",
+          "published_at": "2026-12-28T00:00:01Z",
+          "url": "https://www.youtube.com/watch?v=FE7ktwQnIi4"
         }
       ],
       "first_detected_at": "2026-12-26T12:07:32.143959+00:00",
-      "last_seen_at": "2026-12-27T21:41:36.945963+00:00"
+      "last_seen_at": "2026-12-28T03:55:04.309865+00:00"
     }
   ],
   "topics": [
     {
-      "phrase": "christmas",
-      "video_count": 12,
-      "momentum": 59.48,
-      "regions": [
-        "US"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "PRpQCBNKwZ0",
-          "title": "The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁",
-          "channel": "RealCartoonGPT",
-          "thumbnail": "https://i.ytimg.com/vi/PRpQCBNKwZ0/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=PRpQCBNKwZ0",
-          "views": 75451014,
-          "age_hours": 46.4
-        },
-        {
-          "id": "dfVCtQIXRnM",
-          "title": "Merry Christmas 🎄🎁",
-          "channel": "Amyah Bennett",
-          "thumbnail": "https://i.ytimg.com/vi/dfVCtQIXRnM/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=dfVCtQIXRnM",
-          "views": 21634686,
-          "age_hours": 48.5
-        },
-        {
-          "id": "hhsQczOyZPY",
-          "title": "We Wrapped Grandma's Own Stuff as Christmas Gifts 😭🎁",
-          "channel": "Mae Bloom",
-          "thumbnail": "https://i.ytimg.com/vi/hhsQczOyZPY/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=hhsQczOyZPY",
-          "views": 24775069,
-          "age_hours": 100.0
-        }
-      ]
-    },
-    {
       "phrase": "natal",
-      "video_count": 10,
-      "momentum": 46.26,
+      "video_count": 9,
+      "momentum": 42.4,
       "regions": [
         "BR"
       ],
@@ -527,8 +489,8 @@
           "channel": "Yara e Lauren ",
           "thumbnail": "https://i.ytimg.com/vi/Ap9xmuh5kTg/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Ap9xmuh5kTg",
-          "views": 9255086,
-          "age_hours": 76.7
+          "views": 9580439,
+          "age_hours": 83.0
         },
         {
           "id": "4ltJf8OTOLc",
@@ -536,176 +498,24 @@
           "channel": "Galipex",
           "thumbnail": "https://i.ytimg.com/vi/4ltJf8OTOLc/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=4ltJf8OTOLc",
-          "views": 8602120,
-          "age_hours": 72.2
+          "views": 8774207,
+          "age_hours": 78.4
         },
         {
-          "id": "Luz-o2_3W18",
-          "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
-          "channel": "Karol Babadeira",
-          "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
-          "views": 5514357,
-          "age_hours": 47.1
+          "id": "_xk7eNhjVVA",
+          "title": "COMO É O NATAL DO BRASIL X EM OUTROS PAÍSES",
+          "channel": "Rick Santina",
+          "thumbnail": "https://i.ytimg.com/vi/_xk7eNhjVVA/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=_xk7eNhjVVA",
+          "views": 10398007,
+          "age_hours": 101.9
         }
       ]
     },
     {
-      "phrase": "humor",
-      "video_count": 6,
-      "momentum": 29.4,
-      "regions": [
-        "BR"
-      ],
-      "lang": "pt",
-      "example_videos": [
-        {
-          "id": "IGRJumkArbs",
-          "title": "Panettone #humor #comedia #brincadeira #meme #foryou",
-          "channel": "Memes Brasil",
-          "thumbnail": "https://i.ytimg.com/vi/IGRJumkArbs/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=IGRJumkArbs",
-          "views": 7869081,
-          "age_hours": 51.4
-        },
-        {
-          "id": "Qr9on96rHBE",
-          "title": "sexta feira esse horário é complicado😂#humor #shorts #memes",
-          "channel": "PHSHORTS",
-          "thumbnail": "https://i.ytimg.com/vi/Qr9on96rHBE/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Qr9on96rHBE",
-          "views": 12734442,
-          "age_hours": 119.7
-        },
-        {
-          "id": "Luz-o2_3W18",
-          "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
-          "channel": "Karol Babadeira",
-          "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
-          "views": 5514357,
-          "age_hours": 47.1
-        }
-      ]
-    },
-    {
-      "phrase": "helene fischer show",
-      "video_count": 5,
-      "momentum": 29.33,
-      "regions": [
-        "DE"
-      ],
-      "lang": "de",
-      "example_videos": [
-        {
-          "id": "KhDNDe35DZk",
-          "title": "Wincent Weiss & Helene Fischer – Wer wenn nicht wir (Helene Fischer Show 2026)",
-          "channel": "Wincent Weiss",
-          "thumbnail": "https://i.ytimg.com/vi/KhDNDe35DZk/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=KhDNDe35DZk",
-          "views": 579818,
-          "age_hours": 47.3
-        },
-        {
-          "id": "EIDWrve6OiM",
-          "title": "Unheilig & Helene Fischer – Wunderschön (Helene Fischer Show 2026)",
-          "channel": "Unheilig",
-          "thumbnail": "https://i.ytimg.com/vi/EIDWrve6OiM/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=EIDWrve6OiM",
-          "views": 433718,
-          "age_hours": 47.3
-        },
-        {
-          "id": "sykOcvNS-Q8",
-          "title": "Melissa Naschenweng, Helene Fischer - Ein Kompliment (Helene Fischer Show 2026)",
-          "channel": "Melissa Naschenweng",
-          "thumbnail": "https://i.ytimg.com/vi/sykOcvNS-Q8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=sykOcvNS-Q8",
-          "views": 424853,
-          "age_hours": 49.7
-        }
-      ]
-    },
-    {
-      "phrase": "iphone",
-      "video_count": 6,
-      "momentum": 26.77,
-      "regions": [
-        "BR"
-      ],
-      "lang": "pt",
-      "example_videos": [
-        {
-          "id": "30ipbqIbB4s",
-          "title": "o IPHONE tem um BOTÃO SECRETO???",
-          "channel": "Giuliana Mafra",
-          "thumbnail": "https://i.ytimg.com/vi/30ipbqIbB4s/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=30ipbqIbB4s",
-          "views": 3150711,
-          "age_hours": 102.7
-        },
-        {
-          "id": "y8EYSYwMHWs",
-          "title": "Recebi este celular quebrado para arrumar e tinha uma cartinha para o Papai Noel   #iphone",
-          "channel": "Oficina Do celular",
-          "thumbnail": "https://i.ytimg.com/vi/y8EYSYwMHWs/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=y8EYSYwMHWs",
-          "views": 946941,
-          "age_hours": 57.9
-        },
-        {
-          "id": "m2LMwpoms3U",
-          "title": "Ele achou um iPhone 18 Pro Max LACRADO no lixo e vários outros celulares 🤯 #iphone #shorts",
-          "channel": "E Agora?",
-          "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
-          "views": 5097183,
-          "age_hours": 217.7
-        }
-      ]
-    },
-    {
-      "phrase": "weihnachten",
-      "video_count": 5,
-      "momentum": 23.64,
-      "regions": [
-        "DE"
-      ],
-      "lang": "de",
-      "example_videos": [
-        {
-          "id": "WKdS2sq2dgY",
-          "title": "Pov: Alle Cousins und Cousinen sind an Weihnachten beisammen🧑‍🎄😂#weihnachten #familie #lustig #fy",
-          "channel": "KevinWhoYT",
-          "thumbnail": "https://i.ytimg.com/vi/WKdS2sq2dgY/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=WKdS2sq2dgY",
-          "views": 4585968,
-          "age_hours": 76.7
-        },
-        {
-          "id": "iPv0VvajJJg",
-          "title": "Gibt es den Weihnachtsmann?🥶 #fy #weihnachten #weihnachtsmann #tannitanniboom #geschwister #spiel",
-          "channel": "KevinWhoYT",
-          "thumbnail": "https://i.ytimg.com/vi/iPv0VvajJJg/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=iPv0VvajJJg",
-          "views": 1513938,
-          "age_hours": 28.3
-        },
-        {
-          "id": "CZ77ZrbUjhY",
-          "title": "JEDER Vater an Weihnachten! 😂🎁 #xmas #shorts",
-          "channel": "Lukas 712",
-          "thumbnail": "https://i.ytimg.com/vi/CZ77ZrbUjhY/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=CZ77ZrbUjhY",
-          "views": 2909903,
-          "age_hours": 78.1
-        }
-      ]
-    },
-    {
-      "phrase": "christmas shorts",
-      "video_count": 3,
-      "momentum": 22.74,
+      "phrase": "christmas",
+      "video_count": 7,
+      "momentum": 39.6,
       "regions": [
         "IN"
       ],
@@ -717,8 +527,8 @@
           "channel": "WrongTimelineTV",
           "thumbnail": "https://i.ytimg.com/vi/uqs7iCA2Aho/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=uqs7iCA2Aho",
-          "views": 86758947,
-          "age_hours": 54.7
+          "views": 88501802,
+          "age_hours": 60.9
         },
         {
           "id": "9W8am7uckzY",
@@ -726,8 +536,198 @@
           "channel": "Dean prin",
           "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
-          "views": 101086925,
-          "age_hours": 125.6
+          "views": 101157285,
+          "age_hours": 131.9
+        },
+        {
+          "id": "dOYHKgfk6T8",
+          "title": "Kya SANTA gift dega?🎄#shorts #christmas #trending",
+          "channel": "Aadi & Diu World",
+          "thumbnail": "https://i.ytimg.com/vi/dOYHKgfk6T8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=dOYHKgfk6T8",
+          "views": 22216857,
+          "age_hours": 66.7
+        }
+      ]
+    },
+    {
+      "phrase": "humor",
+      "video_count": 6,
+      "momentum": 29.36,
+      "regions": [
+        "BR"
+      ],
+      "lang": "pt",
+      "example_videos": [
+        {
+          "id": "IGRJumkArbs",
+          "title": "Panettone #humor #comedia #brincadeira #meme #foryou",
+          "channel": "Memes Brasil",
+          "thumbnail": "https://i.ytimg.com/vi/IGRJumkArbs/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=IGRJumkArbs",
+          "views": 9272100,
+          "age_hours": 57.6
+        },
+        {
+          "id": "Qr9on96rHBE",
+          "title": "sexta feira esse horário é complicado😂#humor #shorts #memes",
+          "channel": "PHSHORTS",
+          "thumbnail": "https://i.ytimg.com/vi/Qr9on96rHBE/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Qr9on96rHBE",
+          "views": 13040409,
+          "age_hours": 125.9
+        },
+        {
+          "id": "Luz-o2_3W18",
+          "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
+          "channel": "Karol Babadeira",
+          "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
+          "views": 5671876,
+          "age_hours": 53.3
+        }
+      ]
+    },
+    {
+      "phrase": "helene fischer show",
+      "video_count": 5,
+      "momentum": 29.05,
+      "regions": [
+        "DE"
+      ],
+      "lang": "de",
+      "example_videos": [
+        {
+          "id": "KhDNDe35DZk",
+          "title": "Wincent Weiss & Helene Fischer – Wer wenn nicht wir (Helene Fischer Show 2026)",
+          "channel": "Wincent Weiss",
+          "thumbnail": "https://i.ytimg.com/vi/KhDNDe35DZk/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=KhDNDe35DZk",
+          "views": 608088,
+          "age_hours": 53.5
+        },
+        {
+          "id": "EIDWrve6OiM",
+          "title": "Unheilig & Helene Fischer – Wunderschön (Helene Fischer Show 2026)",
+          "channel": "Unheilig",
+          "thumbnail": "https://i.ytimg.com/vi/EIDWrve6OiM/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=EIDWrve6OiM",
+          "views": 458934,
+          "age_hours": 53.5
+        },
+        {
+          "id": "sykOcvNS-Q8",
+          "title": "Melissa Naschenweng, Helene Fischer - Ein Kompliment (Helene Fischer Show 2026)",
+          "channel": "Melissa Naschenweng",
+          "thumbnail": "https://i.ytimg.com/vi/sykOcvNS-Q8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=sykOcvNS-Q8",
+          "views": 447168,
+          "age_hours": 55.9
+        }
+      ]
+    },
+    {
+      "phrase": "weihnachten",
+      "video_count": 6,
+      "momentum": 27.42,
+      "regions": [
+        "DE"
+      ],
+      "lang": "de",
+      "example_videos": [
+        {
+          "id": "WKdS2sq2dgY",
+          "title": "Pov: Alle Cousins und Cousinen sind an Weihnachten beisammen🧑‍🎄😂#weihnachten #familie #lustig #fy",
+          "channel": "KevinWhoYT",
+          "thumbnail": "https://i.ytimg.com/vi/WKdS2sq2dgY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=WKdS2sq2dgY",
+          "views": 4656214,
+          "age_hours": 82.9
+        },
+        {
+          "id": "iPv0VvajJJg",
+          "title": "Gibt es den Weihnachtsmann?🥶 #fy #weihnachten #weihnachtsmann #tannitanniboom #geschwister #spiel",
+          "channel": "KevinWhoYT",
+          "thumbnail": "https://i.ytimg.com/vi/iPv0VvajJJg/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=iPv0VvajJJg",
+          "views": 1578762,
+          "age_hours": 34.5
+        },
+        {
+          "id": "CZ77ZrbUjhY",
+          "title": "JEDER Vater an Weihnachten! 😂🎁 #xmas #shorts",
+          "channel": "Lukas 712",
+          "thumbnail": "https://i.ytimg.com/vi/CZ77ZrbUjhY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=CZ77ZrbUjhY",
+          "views": 2958984,
+          "age_hours": 84.3
+        }
+      ]
+    },
+    {
+      "phrase": "iphone",
+      "video_count": 6,
+      "momentum": 26.71,
+      "regions": [
+        "BR"
+      ],
+      "lang": "pt",
+      "example_videos": [
+        {
+          "id": "30ipbqIbB4s",
+          "title": "o IPHONE tem um BOTÃO SECRETO???",
+          "channel": "Giuliana Mafra",
+          "thumbnail": "https://i.ytimg.com/vi/30ipbqIbB4s/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=30ipbqIbB4s",
+          "views": 3160791,
+          "age_hours": 108.9
+        },
+        {
+          "id": "y8EYSYwMHWs",
+          "title": "Recebi este celular quebrado para arrumar e tinha uma cartinha para o Papai Noel   #iphone",
+          "channel": "Oficina Do celular",
+          "thumbnail": "https://i.ytimg.com/vi/y8EYSYwMHWs/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=y8EYSYwMHWs",
+          "views": 1054586,
+          "age_hours": 64.2
+        },
+        {
+          "id": "m2LMwpoms3U",
+          "title": "Ele achou um iPhone 18 Pro Max LACRADO no lixo e vários outros celulares 🤯 #iphone #shorts",
+          "channel": "E Agora?",
+          "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
+          "views": 5172346,
+          "age_hours": 223.9
+        }
+      ]
+    },
+    {
+      "phrase": "christmas shorts",
+      "video_count": 3,
+      "momentum": 22.63,
+      "regions": [
+        "IN"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "uqs7iCA2Aho",
+          "title": "This is what happens when you steal Christmas #Grinch #Christmas #Shorts",
+          "channel": "WrongTimelineTV",
+          "thumbnail": "https://i.ytimg.com/vi/uqs7iCA2Aho/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=uqs7iCA2Aho",
+          "views": 88501802,
+          "age_hours": 60.9
+        },
+        {
+          "id": "9W8am7uckzY",
+          "title": "Merry Christmas 🎁 #shorts #funny #christmas",
+          "channel": "Dean prin",
+          "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
+          "views": 101157285,
+          "age_hours": 131.9
         },
         {
           "id": "YFz8GRLBK4A",
@@ -735,15 +735,15 @@
           "channel": "Koushal Monga",
           "thumbnail": "https://i.ytimg.com/vi/YFz8GRLBK4A/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=YFz8GRLBK4A",
-          "views": 42373739,
-          "age_hours": 80.1
+          "views": 42519848,
+          "age_hours": 86.3
         }
       ]
     },
     {
       "phrase": "merry christmas",
       "video_count": 3,
-      "momentum": 21.96,
+      "momentum": 21.85,
       "regions": [
         "IN"
       ],
@@ -755,8 +755,8 @@
           "channel": "Dean prin",
           "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
-          "views": 101086925,
-          "age_hours": 125.6
+          "views": 101157285,
+          "age_hours": 131.9
         },
         {
           "id": "YFz8GRLBK4A",
@@ -764,8 +764,8 @@
           "channel": "Koushal Monga",
           "thumbnail": "https://i.ytimg.com/vi/YFz8GRLBK4A/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=YFz8GRLBK4A",
-          "views": 42373739,
-          "age_hours": 80.1
+          "views": 42519848,
+          "age_hours": 86.3
         },
         {
           "id": "EhlHZ4Bq1JE",
@@ -773,15 +773,15 @@
           "channel": "Apachho Singh",
           "thumbnail": "https://i.ytimg.com/vi/EhlHZ4Bq1JE/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=EhlHZ4Bq1JE",
-          "views": 26068587,
-          "age_hours": 63.4
+          "views": 26311824,
+          "age_hours": 69.6
         }
       ]
     },
     {
       "phrase": "top christmas songs",
       "video_count": 3,
-      "momentum": 19.84,
+      "momentum": 19.74,
       "regions": [
         "AU"
       ],
@@ -793,8 +793,8 @@
           "channel": "Christmas Songs and Carols - Love to Sing",
           "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-          "views": 5412965,
-          "age_hours": 127.4
+          "views": 5465364,
+          "age_hours": 133.7
         },
         {
           "id": "Ftf73fWgL2o",
@@ -802,8 +802,8 @@
           "channel": "Christmas Winter Melodies",
           "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-          "views": 3270766,
-          "age_hours": 82.8
+          "views": 3277871,
+          "age_hours": 89.0
         },
         {
           "id": "_YAo0Ug1O9A",
@@ -811,15 +811,15 @@
           "channel": "Timeless Music",
           "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-          "views": 1135389,
-          "age_hours": 127.2
+          "views": 1151604,
+          "age_hours": 133.4
         }
       ]
     },
     {
       "phrase": "christmas songs time",
       "video_count": 3,
-      "momentum": 19.84,
+      "momentum": 19.74,
       "regions": [
         "AU"
       ],
@@ -831,8 +831,8 @@
           "channel": "Christmas Songs and Carols - Love to Sing",
           "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-          "views": 5412965,
-          "age_hours": 127.4
+          "views": 5465364,
+          "age_hours": 133.7
         },
         {
           "id": "Ftf73fWgL2o",
@@ -840,8 +840,8 @@
           "channel": "Christmas Winter Melodies",
           "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-          "views": 3270766,
-          "age_hours": 82.8
+          "views": 3277871,
+          "age_hours": 89.0
         },
         {
           "id": "_YAo0Ug1O9A",
@@ -849,15 +849,15 @@
           "channel": "Timeless Music",
           "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-          "views": 1135389,
-          "age_hours": 127.2
+          "views": 1151604,
+          "age_hours": 133.4
         }
       ]
     },
     {
       "phrase": "best christmas music",
       "video_count": 3,
-      "momentum": 19.84,
+      "momentum": 19.74,
       "regions": [
         "AU"
       ],
@@ -869,8 +869,8 @@
           "channel": "Christmas Songs and Carols - Love to Sing",
           "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-          "views": 5412965,
-          "age_hours": 127.4
+          "views": 5465364,
+          "age_hours": 133.7
         },
         {
           "id": "Ftf73fWgL2o",
@@ -878,8 +878,8 @@
           "channel": "Christmas Winter Melodies",
           "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-          "views": 3270766,
-          "age_hours": 82.8
+          "views": 3277871,
+          "age_hours": 89.0
         },
         {
           "id": "_YAo0Ug1O9A",
@@ -887,53 +887,91 @@
           "channel": "Timeless Music",
           "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-          "views": 1135389,
-          "age_hours": 127.2
+          "views": 1151604,
+          "age_hours": 133.4
         }
       ]
     },
     {
-      "phrase": "time",
+      "phrase": "pais",
       "video_count": 4,
-      "momentum": 18.23,
+      "momentum": 19.05,
       "regions": [
-        "AU"
+        "BR"
       ],
-      "lang": "en",
+      "lang": "pt",
       "example_videos": [
         {
-          "id": "MjadgkqoWzs",
-          "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
-          "channel": "GothamChess",
-          "thumbnail": "https://i.ytimg.com/vi/MjadgkqoWzs/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=MjadgkqoWzs",
-          "views": 3599799,
-          "age_hours": 75.0
+          "id": "BY6D2mZzlyM",
+          "title": "Os pais lisos kkk",
+          "channel": "Andressa Marcii",
+          "thumbnail": "https://i.ytimg.com/vi/BY6D2mZzlyM/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=BY6D2mZzlyM",
+          "views": 34720304,
+          "age_hours": 161.4
         },
         {
-          "id": "NJI21Rwx64Y",
-          "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-          "channel": "Christmas Songs and Carols - Love to Sing",
-          "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-          "views": 5412965,
-          "age_hours": 127.4
+          "id": "RDmxTHlddws",
+          "title": "Os pais contando como estudavam antigamente",
+          "channel": "Suênio Acessórios ",
+          "thumbnail": "https://i.ytimg.com/vi/RDmxTHlddws/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=RDmxTHlddws",
+          "views": 2409866,
+          "age_hours": 30.8
         },
         {
-          "id": "Ftf73fWgL2o",
-          "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-          "channel": "Christmas Winter Melodies",
-          "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-          "views": 3270766,
-          "age_hours": 82.8
+          "id": "Jauqt9pHmDA",
+          "title": "Os Filhos Aprendem Com as Atitudes dos Pais!👱‍♂️👼#curiosidades",
+          "channel": "Big Z Guys",
+          "thumbnail": "https://i.ytimg.com/vi/Jauqt9pHmDA/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Jauqt9pHmDA",
+          "views": 4817622,
+          "age_hours": 60.9
+        }
+      ]
+    },
+    {
+      "phrase": "viral",
+      "video_count": 4,
+      "momentum": 18.9,
+      "regions": [
+        "BR"
+      ],
+      "lang": "pt",
+      "example_videos": [
+        {
+          "id": "2593JzPEdZc",
+          "title": "por isso PS5 tava esquentando no gta6 #shorts #short #ytshorts #apple #ps5 #viral #fy #gta6 #fyp #yt",
+          "channel": "Pedro Ribeiro",
+          "thumbnail": "https://i.ytimg.com/vi/2593JzPEdZc/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=2593JzPEdZc",
+          "views": 592361,
+          "age_hours": 6.6
+        },
+        {
+          "id": "znH9f7HvmMk",
+          "title": "Agora tem salto no show 🤡 #viral #shorts",
+          "channel": "Rafael Garcez",
+          "thumbnail": "https://i.ytimg.com/vi/znH9f7HvmMk/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=znH9f7HvmMk",
+          "views": 12125980,
+          "age_hours": 101.2
+        },
+        {
+          "id": "Luz-o2_3W18",
+          "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
+          "channel": "Karol Babadeira",
+          "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
+          "views": 5671876,
+          "age_hours": 53.3
         }
       ]
     },
     {
       "phrase": "originally priced around",
       "video_count": 2,
-      "momentum": 16.77,
+      "momentum": 16.64,
       "regions": [
         "IN"
       ],
@@ -945,8 +983,8 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-          "views": 18228861,
-          "age_hours": 40.9
+          "views": 18315900,
+          "age_hours": 47.1
         },
         {
           "id": "KTzFXt0IMM8",
@@ -954,15 +992,15 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-          "views": 25732644,
-          "age_hours": 75.7
+          "views": 25821976,
+          "age_hours": 81.9
         }
       ]
     },
     {
       "phrase": "priced around million",
       "video_count": 2,
-      "momentum": 16.77,
+      "momentum": 16.64,
       "regions": [
         "IN"
       ],
@@ -974,8 +1012,8 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-          "views": 18228861,
-          "age_hours": 40.9
+          "views": 18315900,
+          "age_hours": 47.1
         },
         {
           "id": "KTzFXt0IMM8",
@@ -983,15 +1021,15 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-          "views": 25732644,
-          "age_hours": 75.7
+          "views": 25821976,
+          "age_hours": 81.9
         }
       ]
     },
     {
       "phrase": "around million mercedes",
       "video_count": 2,
-      "momentum": 16.77,
+      "momentum": 16.64,
       "regions": [
         "IN"
       ],
@@ -1003,8 +1041,8 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-          "views": 18228861,
-          "age_hours": 40.9
+          "views": 18315900,
+          "age_hours": 47.1
         },
         {
           "id": "KTzFXt0IMM8",
@@ -1012,15 +1050,15 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-          "views": 25732644,
-          "age_hours": 75.7
+          "views": 25821976,
+          "age_hours": 81.9
         }
       ]
     },
     {
       "phrase": "million mercedes clr",
       "video_count": 2,
-      "momentum": 16.77,
+      "momentum": 16.64,
       "regions": [
         "IN"
       ],
@@ -1032,8 +1070,8 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-          "views": 18228861,
-          "age_hours": 40.9
+          "views": 18315900,
+          "age_hours": 47.1
         },
         {
           "id": "KTzFXt0IMM8",
@@ -1041,15 +1079,15 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-          "views": 25732644,
-          "age_hours": 75.7
+          "views": 25821976,
+          "age_hours": 81.9
         }
       ]
     },
     {
       "phrase": "mercedes clr gtr",
       "video_count": 2,
-      "momentum": 16.77,
+      "momentum": 16.64,
       "regions": [
         "IN"
       ],
@@ -1061,8 +1099,8 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-          "views": 18228861,
-          "age_hours": 40.9
+          "views": 18315900,
+          "age_hours": 47.1
         },
         {
           "id": "KTzFXt0IMM8",
@@ -1070,37 +1108,8 @@
           "channel": "Movie Shot 01",
           "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-          "views": 25732644,
-          "age_hours": 75.7
-        }
-      ]
-    },
-    {
-      "phrase": "clr gtr considered",
-      "video_count": 2,
-      "momentum": 16.77,
-      "regions": [
-        "IN"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "jyTgouDUfdE",
-          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive",
-          "channel": "Movie Shot 01",
-          "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-          "views": 18228861,
-          "age_hours": 40.9
-        },
-        {
-          "id": "KTzFXt0IMM8",
-          "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive",
-          "channel": "Movie Shot 01",
-          "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-          "views": 25732644,
-          "age_hours": 75.7
+          "views": 25821976,
+          "age_hours": 81.9
         }
       ]
     }
@@ -1108,47 +1117,96 @@
   "topics_by_region": {
     "US": [
       {
-        "phrase": "christmas",
-        "video_count": 12,
-        "momentum": 59.48,
+        "phrase": "live tarkov season",
+        "video_count": 2,
+        "momentum": 16.46,
         "regions": [
           "US"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "PRpQCBNKwZ0",
-            "title": "The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁",
-            "channel": "RealCartoonGPT",
-            "thumbnail": "https://i.ytimg.com/vi/PRpQCBNKwZ0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=PRpQCBNKwZ0",
-            "views": 75451014,
-            "age_hours": 46.4
+            "id": "EQzT64rybAw",
+            "title": "🔴LIVE | NEW Tarkov Season | HUTCH X CLOAKZY | 3 HOUR BONUS BANGER SUNDAY STREAM | #BUNGULATE",
+            "channel": "TheBurntPeanut",
+            "thumbnail": "https://i.ytimg.com/vi/EQzT64rybAw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=EQzT64rybAw",
+            "views": 604552,
+            "age_hours": 1.3
           },
           {
-            "id": "dfVCtQIXRnM",
-            "title": "Merry Christmas 🎄🎁",
-            "channel": "Amyah Bennett",
-            "thumbnail": "https://i.ytimg.com/vi/dfVCtQIXRnM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=dfVCtQIXRnM",
-            "views": 21634686,
-            "age_hours": 48.5
+            "id": "th3Zpc5jsmY",
+            "title": "🔴LIVE | NEW Tarkov Season | Hutch X Cloakzy | SLUR SATURDAY | #BUNGULATE",
+            "channel": "TheBurntPeanut",
+            "thumbnail": "https://i.ytimg.com/vi/th3Zpc5jsmY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=th3Zpc5jsmY",
+            "views": 2204931,
+            "age_hours": 19.0
+          }
+        ]
+      },
+      {
+        "phrase": "tarkov season hutch",
+        "video_count": 2,
+        "momentum": 16.46,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "EQzT64rybAw",
+            "title": "🔴LIVE | NEW Tarkov Season | HUTCH X CLOAKZY | 3 HOUR BONUS BANGER SUNDAY STREAM | #BUNGULATE",
+            "channel": "TheBurntPeanut",
+            "thumbnail": "https://i.ytimg.com/vi/EQzT64rybAw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=EQzT64rybAw",
+            "views": 604552,
+            "age_hours": 1.3
           },
           {
-            "id": "hhsQczOyZPY",
-            "title": "We Wrapped Grandma's Own Stuff as Christmas Gifts 😭🎁",
-            "channel": "Mae Bloom",
-            "thumbnail": "https://i.ytimg.com/vi/hhsQczOyZPY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=hhsQczOyZPY",
-            "views": 24775069,
-            "age_hours": 100.0
+            "id": "th3Zpc5jsmY",
+            "title": "🔴LIVE | NEW Tarkov Season | Hutch X Cloakzy | SLUR SATURDAY | #BUNGULATE",
+            "channel": "TheBurntPeanut",
+            "thumbnail": "https://i.ytimg.com/vi/th3Zpc5jsmY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=th3Zpc5jsmY",
+            "views": 2204931,
+            "age_hours": 19.0
+          }
+        ]
+      },
+      {
+        "phrase": "season hutch cloakzy",
+        "video_count": 2,
+        "momentum": 16.46,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "EQzT64rybAw",
+            "title": "🔴LIVE | NEW Tarkov Season | HUTCH X CLOAKZY | 3 HOUR BONUS BANGER SUNDAY STREAM | #BUNGULATE",
+            "channel": "TheBurntPeanut",
+            "thumbnail": "https://i.ytimg.com/vi/EQzT64rybAw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=EQzT64rybAw",
+            "views": 604552,
+            "age_hours": 1.3
+          },
+          {
+            "id": "th3Zpc5jsmY",
+            "title": "🔴LIVE | NEW Tarkov Season | Hutch X Cloakzy | SLUR SATURDAY | #BUNGULATE",
+            "channel": "TheBurntPeanut",
+            "thumbnail": "https://i.ytimg.com/vi/th3Zpc5jsmY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=th3Zpc5jsmY",
+            "views": 2204931,
+            "age_hours": 19.0
           }
         ]
       },
       {
         "phrase": "christmas gifts",
         "video_count": 2,
-        "momentum": 14.75,
+        "momentum": 14.67,
         "regions": [
           "US"
         ],
@@ -1160,8 +1218,8 @@
             "channel": "RealCartoonGPT",
             "thumbnail": "https://i.ytimg.com/vi/PRpQCBNKwZ0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=PRpQCBNKwZ0",
-            "views": 75451014,
-            "age_hours": 46.4
+            "views": 78625153,
+            "age_hours": 52.6
           },
           {
             "id": "hhsQczOyZPY",
@@ -1169,15 +1227,15 @@
             "channel": "Mae Bloom",
             "thumbnail": "https://i.ytimg.com/vi/hhsQczOyZPY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=hhsQczOyZPY",
-            "views": 24775069,
-            "age_hours": 100.0
+            "views": 25036201,
+            "age_hours": 106.2
           }
         ]
       },
       {
         "phrase": "merry christmas",
         "video_count": 2,
-        "momentum": 12.92,
+        "momentum": 12.81,
         "regions": [
           "US"
         ],
@@ -1189,8 +1247,8 @@
             "channel": "Amyah Bennett",
             "thumbnail": "https://i.ytimg.com/vi/dfVCtQIXRnM/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=dfVCtQIXRnM",
-            "views": 21634686,
-            "age_hours": 48.5
+            "views": 23070153,
+            "age_hours": 54.7
           },
           {
             "id": "2RGmYRJs3Bc",
@@ -1198,44 +1256,15 @@
             "channel": "Raising Cades",
             "thumbnail": "https://i.ytimg.com/vi/2RGmYRJs3Bc/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=2RGmYRJs3Bc",
-            "views": 187040,
-            "age_hours": 39.0
-          }
-        ]
-      },
-      {
-        "phrase": "ate chapter",
-        "video_count": 2,
-        "momentum": 12.13,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "frVbQXmDiOQ",
-            "title": "ROBLOX HE ATE THEM CHAPTER 3..",
-            "channel": "Foltyn",
-            "thumbnail": "https://i.ytimg.com/vi/frVbQXmDiOQ/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=frVbQXmDiOQ",
-            "views": 1073340,
-            "age_hours": 22.7
-          },
-          {
-            "id": "TuiFBA4w9W8",
-            "title": "HE ATE THEM CHAPTER 4.. (FANMADE)",
-            "channel": "steak",
-            "thumbnail": "https://i.ytimg.com/vi/TuiFBA4w9W8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TuiFBA4w9W8",
-            "views": 986910,
-            "age_hours": 25.5
+            "views": 195842,
+            "age_hours": 45.2
           }
         ]
       },
       {
         "phrase": "i got",
         "video_count": 2,
-        "momentum": 12.04,
+        "momentum": 11.94,
         "regions": [
           "US"
         ],
@@ -1247,8 +1276,8 @@
             "channel": "Matt Motors",
             "thumbnail": "https://i.ytimg.com/vi/p5DZT-RVlx8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=p5DZT-RVlx8",
-            "views": 10892678,
-            "age_hours": 44.0
+            "views": 11376635,
+            "age_hours": 50.2
           },
           {
             "id": "NN-xetx3DT0",
@@ -1256,47 +1285,17 @@
             "channel": "AlishaMarieVlogs",
             "thumbnail": "https://i.ytimg.com/vi/NN-xetx3DT0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=NN-xetx3DT0",
-            "views": 144962,
-            "age_hours": 24.3
-          }
-        ]
-      },
-      {
-        "phrase": "shopping wrapping",
-        "video_count": 2,
-        "momentum": 8.99,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "rGy5uoW_BCE",
-            "title": "a week in my life preparing for Christmas *ULTIMATE SHOPPING AND WRAPPING*",
-            "channel": "Nathaly Cuevas",
-            "thumbnail": "https://i.ytimg.com/vi/rGy5uoW_BCE/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=rGy5uoW_BCE",
-            "views": 85062,
-            "age_hours": 29.2
-          },
-          {
-            "id": "3OaAkU_sbmA",
-            "title": "LAST MINUTE CHRISTMAS SHOPPING + Wrapping Presents!! VLOGMAS 2026",
-            "channel": "RemLife",
-            "thumbnail": "https://i.ytimg.com/vi/3OaAkU_sbmA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=3OaAkU_sbmA",
-            "views": 202823,
-            "age_hours": 79.7
+            "views": 172040,
+            "age_hours": 30.6
           }
         ]
       }
     ],
-    "CA": [],
     "IN": [
       {
         "phrase": "christmas",
         "video_count": 7,
-        "momentum": 39.79,
+        "momentum": 39.6,
         "regions": [
           "IN"
         ],
@@ -1308,8 +1307,8 @@
             "channel": "WrongTimelineTV",
             "thumbnail": "https://i.ytimg.com/vi/uqs7iCA2Aho/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=uqs7iCA2Aho",
-            "views": 86758947,
-            "age_hours": 54.7
+            "views": 88501802,
+            "age_hours": 60.9
           },
           {
             "id": "9W8am7uckzY",
@@ -1317,8 +1316,8 @@
             "channel": "Dean prin",
             "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
-            "views": 101086925,
-            "age_hours": 125.6
+            "views": 101157285,
+            "age_hours": 131.9
           },
           {
             "id": "dOYHKgfk6T8",
@@ -1326,15 +1325,15 @@
             "channel": "Aadi & Diu World",
             "thumbnail": "https://i.ytimg.com/vi/dOYHKgfk6T8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=dOYHKgfk6T8",
-            "views": 21147914,
-            "age_hours": 60.4
+            "views": 22216857,
+            "age_hours": 66.7
           }
         ]
       },
       {
         "phrase": "christmas shorts",
         "video_count": 3,
-        "momentum": 22.74,
+        "momentum": 22.63,
         "regions": [
           "IN"
         ],
@@ -1346,8 +1345,8 @@
             "channel": "WrongTimelineTV",
             "thumbnail": "https://i.ytimg.com/vi/uqs7iCA2Aho/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=uqs7iCA2Aho",
-            "views": 86758947,
-            "age_hours": 54.7
+            "views": 88501802,
+            "age_hours": 60.9
           },
           {
             "id": "9W8am7uckzY",
@@ -1355,8 +1354,8 @@
             "channel": "Dean prin",
             "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
-            "views": 101086925,
-            "age_hours": 125.6
+            "views": 101157285,
+            "age_hours": 131.9
           },
           {
             "id": "YFz8GRLBK4A",
@@ -1364,15 +1363,15 @@
             "channel": "Koushal Monga",
             "thumbnail": "https://i.ytimg.com/vi/YFz8GRLBK4A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=YFz8GRLBK4A",
-            "views": 42373739,
-            "age_hours": 80.1
+            "views": 42519848,
+            "age_hours": 86.3
           }
         ]
       },
       {
         "phrase": "merry christmas",
         "video_count": 3,
-        "momentum": 21.96,
+        "momentum": 21.85,
         "regions": [
           "IN"
         ],
@@ -1384,8 +1383,8 @@
             "channel": "Dean prin",
             "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
-            "views": 101086925,
-            "age_hours": 125.6
+            "views": 101157285,
+            "age_hours": 131.9
           },
           {
             "id": "YFz8GRLBK4A",
@@ -1393,8 +1392,8 @@
             "channel": "Koushal Monga",
             "thumbnail": "https://i.ytimg.com/vi/YFz8GRLBK4A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=YFz8GRLBK4A",
-            "views": 42373739,
-            "age_hours": 80.1
+            "views": 42519848,
+            "age_hours": 86.3
           },
           {
             "id": "EhlHZ4Bq1JE",
@@ -1402,15 +1401,15 @@
             "channel": "Apachho Singh",
             "thumbnail": "https://i.ytimg.com/vi/EhlHZ4Bq1JE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=EhlHZ4Bq1JE",
-            "views": 26068587,
-            "age_hours": 63.4
+            "views": 26311824,
+            "age_hours": 69.6
           }
         ]
       },
       {
         "phrase": "originally priced around",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -1422,8 +1421,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -1431,15 +1430,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "priced around million",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -1451,8 +1450,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -1460,15 +1459,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "around million mercedes",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -1480,8 +1479,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -1489,15 +1488,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "million mercedes clr",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -1509,8 +1508,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -1518,15 +1517,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "mercedes clr gtr",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -1538,8 +1537,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -1547,15 +1546,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "clr gtr considered",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -1567,8 +1566,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -1576,15 +1575,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "gtr considered oneof",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -1596,8 +1595,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -1605,15 +1604,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "considered oneof exclusive",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -1625,8 +1624,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -1634,15 +1633,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "gta live",
         "video_count": 2,
-        "momentum": 13.65,
+        "momentum": 13.27,
         "regions": [
           "IN"
         ],
@@ -1654,8 +1653,8 @@
             "channel": "PAJI IS LIVE",
             "thumbnail": "https://i.ytimg.com/vi/ruYeMbfNRu4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=ruYeMbfNRu4",
-            "views": 5074535,
-            "age_hours": 13.2
+            "views": 5074698,
+            "age_hours": 19.4
           },
           {
             "id": "3edHb6vubcU",
@@ -1663,15 +1662,15 @@
             "channel": "SANGU IS LIVE",
             "thumbnail": "https://i.ytimg.com/vi/3edHb6vubcU/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=3edHb6vubcU",
-            "views": 3460559,
-            "age_hours": 16.9
+            "views": 3460717,
+            "age_hours": 23.1
           }
         ]
       },
       {
         "phrase": "i made",
         "video_count": 2,
-        "momentum": 12.94,
+        "momentum": 12.85,
         "regions": [
           "IN"
         ],
@@ -1683,8 +1682,8 @@
             "channel": "Ujjwal",
             "thumbnail": "https://i.ytimg.com/vi/pKyzTYd4boQ/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=pKyzTYd4boQ",
-            "views": 5125184,
-            "age_hours": 38.2
+            "views": 5182317,
+            "age_hours": 44.4
           },
           {
             "id": "T-ocOggKQLA",
@@ -1692,15 +1691,15 @@
             "channel": "Counting Unique",
             "thumbnail": "https://i.ytimg.com/vi/T-ocOggKQLA/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=T-ocOggKQLA",
-            "views": 11501947,
-            "age_hours": 226.7
+            "views": 11529359,
+            "age_hours": 232.9
           }
         ]
       },
       {
         "phrase": "samsung galaxy",
         "video_count": 2,
-        "momentum": 11.98,
+        "momentum": 11.92,
         "regions": [
           "IN"
         ],
@@ -1712,8 +1711,8 @@
             "channel": "Jeyka Shorts",
             "thumbnail": "https://i.ytimg.com/vi/0rQDBjqQ300/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=0rQDBjqQ300",
-            "views": 7975315,
-            "age_hours": 85.9
+            "views": 7975486,
+            "age_hours": 92.1
           },
           {
             "id": "04_H_QzMiFI",
@@ -1721,15 +1720,15 @@
             "channel": "Trade With Vinay",
             "thumbnail": "https://i.ytimg.com/vi/04_H_QzMiFI/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=04_H_QzMiFI",
-            "views": 4438400,
-            "age_hours": 162.9
+            "views": 4459129,
+            "age_hours": 169.2
           }
         ]
       },
       {
         "phrase": "chhota sheru",
         "video_count": 2,
-        "momentum": 11.6,
+        "momentum": 11.37,
         "regions": [
           "IN"
         ],
@@ -1741,8 +1740,8 @@
             "channel": "ProBoii",
             "thumbnail": "https://i.ytimg.com/vi/klKqXN-xtzc/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=klKqXN-xtzc",
-            "views": 1271681,
-            "age_hours": 31.7
+            "views": 1282911,
+            "age_hours": 38.0
           },
           {
             "id": "Zb6II7B_OKE",
@@ -1750,512 +1749,18 @@
             "channel": "Reneex",
             "thumbnail": "https://i.ytimg.com/vi/Zb6II7B_OKE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Zb6II7B_OKE",
-            "views": 521695,
-            "age_hours": 17.4
+            "views": 547572,
+            "age_hours": 23.7
           }
         ]
       }
     ],
-    "AU": [
-      {
-        "phrase": "top christmas songs",
-        "video_count": 3,
-        "momentum": 19.84,
-        "regions": [
-          "AU"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "NJI21Rwx64Y",
-            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-            "channel": "Christmas Songs and Carols - Love to Sing",
-            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
-          },
-          {
-            "id": "Ftf73fWgL2o",
-            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-            "channel": "Christmas Winter Melodies",
-            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
-          },
-          {
-            "id": "_YAo0Ug1O9A",
-            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
-            "channel": "Timeless Music",
-            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
-          }
-        ]
-      },
-      {
-        "phrase": "christmas songs time",
-        "video_count": 3,
-        "momentum": 19.84,
-        "regions": [
-          "AU"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "NJI21Rwx64Y",
-            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-            "channel": "Christmas Songs and Carols - Love to Sing",
-            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
-          },
-          {
-            "id": "Ftf73fWgL2o",
-            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-            "channel": "Christmas Winter Melodies",
-            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
-          },
-          {
-            "id": "_YAo0Ug1O9A",
-            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
-            "channel": "Timeless Music",
-            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
-          }
-        ]
-      },
-      {
-        "phrase": "best christmas music",
-        "video_count": 3,
-        "momentum": 19.84,
-        "regions": [
-          "AU"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "NJI21Rwx64Y",
-            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-            "channel": "Christmas Songs and Carols - Love to Sing",
-            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
-          },
-          {
-            "id": "Ftf73fWgL2o",
-            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-            "channel": "Christmas Winter Melodies",
-            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
-          },
-          {
-            "id": "_YAo0Ug1O9A",
-            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
-            "channel": "Timeless Music",
-            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
-          }
-        ]
-      },
-      {
-        "phrase": "time",
-        "video_count": 4,
-        "momentum": 18.23,
-        "regions": [
-          "AU"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "MjadgkqoWzs",
-            "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
-            "channel": "GothamChess",
-            "thumbnail": "https://i.ytimg.com/vi/MjadgkqoWzs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=MjadgkqoWzs",
-            "views": 3599799,
-            "age_hours": 75.0
-          },
-          {
-            "id": "NJI21Rwx64Y",
-            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-            "channel": "Christmas Songs and Carols - Love to Sing",
-            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
-          },
-          {
-            "id": "Ftf73fWgL2o",
-            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-            "channel": "Christmas Winter Melodies",
-            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
-          }
-        ]
-      },
-      {
-        "phrase": "christmas songs playlist",
-        "video_count": 2,
-        "momentum": 12.93,
-        "regions": [
-          "AU"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "NJI21Rwx64Y",
-            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-            "channel": "Christmas Songs and Carols - Love to Sing",
-            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
-          },
-          {
-            "id": "_YAo0Ug1O9A",
-            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
-            "channel": "Timeless Music",
-            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
-          }
-        ]
-      },
-      {
-        "phrase": "songs time best",
-        "video_count": 2,
-        "momentum": 12.85,
-        "regions": [
-          "AU"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "Ftf73fWgL2o",
-            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-            "channel": "Christmas Winter Melodies",
-            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
-          },
-          {
-            "id": "_YAo0Ug1O9A",
-            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
-            "channel": "Timeless Music",
-            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
-          }
-        ]
-      },
-      {
-        "phrase": "time best christmas",
-        "video_count": 2,
-        "momentum": 12.85,
-        "regions": [
-          "AU"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "Ftf73fWgL2o",
-            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-            "channel": "Christmas Winter Melodies",
-            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
-          },
-          {
-            "id": "_YAo0Ug1O9A",
-            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
-            "channel": "Timeless Music",
-            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
-          }
-        ]
-      }
-    ],
-    "GB": [
-      {
-        "phrase": "christmas vlog",
-        "video_count": 2,
-        "momentum": 9.92,
-        "regions": [
-          "GB"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "3nJyVHb3yJY",
-            "title": "Spend Christmas Day with us #vlog",
-            "channel": "Kat Clark",
-            "thumbnail": "https://i.ytimg.com/vi/3nJyVHb3yJY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=3nJyVHb3yJY",
-            "views": 321412,
-            "age_hours": 40.8
-          },
-          {
-            "id": "bRcurrvvL5Q",
-            "title": "Christmas day vlog🥹❤️",
-            "channel": "Chloe Rose",
-            "thumbnail": "https://i.ytimg.com/vi/bRcurrvvL5Q/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=bRcurrvvL5Q",
-            "views": 23992,
-            "age_hours": 11.1
-          }
-        ]
-      },
-      {
-        "phrase": "christmas eve",
-        "video_count": 2,
-        "momentum": 7.86,
-        "regions": [
-          "GB"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "RybOLv7SQq8",
-            "title": "vlogmas day 13: making a christmas cake & christmas eve 🎁",
-            "channel": "livvy dimartino",
-            "thumbnail": "https://i.ytimg.com/vi/RybOLv7SQq8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=RybOLv7SQq8",
-            "views": 86110,
-            "age_hours": 74.7
-          },
-          {
-            "id": "rAJckd_7NhA",
-            "title": "VLOGMAS DAY 25/CHRISTMAS EVE",
-            "channel": "Julie Stanton",
-            "thumbnail": "https://i.ytimg.com/vi/rAJckd_7NhA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=rAJckd_7NhA",
-            "views": 33498,
-            "age_hours": 53.7
-          }
-        ]
-      }
-    ],
-    "DE": [
-      {
-        "phrase": "helene fischer show",
-        "video_count": 5,
-        "momentum": 29.33,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "KhDNDe35DZk",
-            "title": "Wincent Weiss & Helene Fischer – Wer wenn nicht wir (Helene Fischer Show 2026)",
-            "channel": "Wincent Weiss",
-            "thumbnail": "https://i.ytimg.com/vi/KhDNDe35DZk/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=KhDNDe35DZk",
-            "views": 579818,
-            "age_hours": 47.3
-          },
-          {
-            "id": "EIDWrve6OiM",
-            "title": "Unheilig & Helene Fischer – Wunderschön (Helene Fischer Show 2026)",
-            "channel": "Unheilig",
-            "thumbnail": "https://i.ytimg.com/vi/EIDWrve6OiM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=EIDWrve6OiM",
-            "views": 433718,
-            "age_hours": 47.3
-          },
-          {
-            "id": "sykOcvNS-Q8",
-            "title": "Melissa Naschenweng, Helene Fischer - Ein Kompliment (Helene Fischer Show 2026)",
-            "channel": "Melissa Naschenweng",
-            "thumbnail": "https://i.ytimg.com/vi/sykOcvNS-Q8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=sykOcvNS-Q8",
-            "views": 424853,
-            "age_hours": 49.7
-          }
-        ]
-      },
-      {
-        "phrase": "weihnachten",
-        "video_count": 5,
-        "momentum": 23.64,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "WKdS2sq2dgY",
-            "title": "Pov: Alle Cousins und Cousinen sind an Weihnachten beisammen🧑‍🎄😂#weihnachten #familie #lustig #fy",
-            "channel": "KevinWhoYT",
-            "thumbnail": "https://i.ytimg.com/vi/WKdS2sq2dgY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=WKdS2sq2dgY",
-            "views": 4585968,
-            "age_hours": 76.7
-          },
-          {
-            "id": "iPv0VvajJJg",
-            "title": "Gibt es den Weihnachtsmann?🥶 #fy #weihnachten #weihnachtsmann #tannitanniboom #geschwister #spiel",
-            "channel": "KevinWhoYT",
-            "thumbnail": "https://i.ytimg.com/vi/iPv0VvajJJg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=iPv0VvajJJg",
-            "views": 1513938,
-            "age_hours": 28.3
-          },
-          {
-            "id": "CZ77ZrbUjhY",
-            "title": "JEDER Vater an Weihnachten! 😂🎁 #xmas #shorts",
-            "channel": "Lukas 712",
-            "thumbnail": "https://i.ytimg.com/vi/CZ77ZrbUjhY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=CZ77ZrbUjhY",
-            "views": 2909903,
-            "age_hours": 78.1
-          }
-        ]
-      },
-      {
-        "phrase": "sketch family lustig",
-        "video_count": 2,
-        "momentum": 13.75,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "8Dt3WiYJqWs",
-            "title": "Gibt es nun den Weihnachtsmann?! #sketch #family #lustig #humor",
-            "channel": "Mamiversum",
-            "thumbnail": "https://i.ytimg.com/vi/8Dt3WiYJqWs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=8Dt3WiYJqWs",
-            "views": 1645787,
-            "age_hours": 52.4
-          },
-          {
-            "id": "Dc6TEP1gMWc",
-            "title": "In welcher Farbe schmückt ihr euren Baum?! #sketch #family #lustig #spaß",
-            "channel": "Mamiversum",
-            "thumbnail": "https://i.ytimg.com/vi/Dc6TEP1gMWc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Dc6TEP1gMWc",
-            "views": 2687617,
-            "age_hours": 100.7
-          }
-        ]
-      },
-      {
-        "phrase": "lustig humor",
-        "video_count": 2,
-        "momentum": 11.68,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "npKhGbW4gxM",
-            "title": "Das ist super krass😳😂 #shorts #shortvideos #comedy #lustigevideos #lustig #humor #reels #funny",
-            "channel": "Comedy Jess",
-            "thumbnail": "https://i.ytimg.com/vi/npKhGbW4gxM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=npKhGbW4gxM",
-            "views": 2178079,
-            "age_hours": 53.5
-          },
-          {
-            "id": "8Dt3WiYJqWs",
-            "title": "Gibt es nun den Weihnachtsmann?! #sketch #family #lustig #humor",
-            "channel": "Mamiversum",
-            "thumbnail": "https://i.ytimg.com/vi/8Dt3WiYJqWs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=8Dt3WiYJqWs",
-            "views": 1645787,
-            "age_hours": 52.4
-          }
-        ]
-      },
-      {
-        "phrase": "steal brainrot",
-        "video_count": 2,
-        "momentum": 10.72,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "t8Wnd3pdQoM",
-            "title": "ich DURCHSUCHE meine ALTEN ACCOUNTS und finde das... in Steal a Brainrot!",
-            "channel": "Standart Skill",
-            "thumbnail": "https://i.ytimg.com/vi/t8Wnd3pdQoM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=t8Wnd3pdQoM",
-            "views": 138940,
-            "age_hours": 9.3
-          },
-          {
-            "id": "XXubenpCe10",
-            "title": "ICH spiele STEAL A BRAINROT nach 212 TAGEN! 😳 | Mohi Plays",
-            "channel": "Mohi Plays",
-            "thumbnail": "https://i.ytimg.com/vi/XXubenpCe10/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=XXubenpCe10",
-            "views": 270421,
-            "age_hours": 31.7
-          }
-        ]
-      },
-      {
-        "phrase": "kerstin ott",
-        "video_count": 2,
-        "momentum": 9.31,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "7WmrPw00lM4",
-            "title": "Helene Fischer, Kerstin Ott - Regenbogenfarben (Die Helene Fischer Show 2026)",
-            "channel": "Helene Fischer (Official)",
-            "thumbnail": "https://i.ytimg.com/vi/7WmrPw00lM4/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=7WmrPw00lM4",
-            "views": 283441,
-            "age_hours": 47.9
-          },
-          {
-            "id": "7wUHqFcasnw",
-            "title": "Kerstin Ott - Hit Medley (Die Helene Fischer Show 2026)",
-            "channel": "ICH FIND SCHLAGER TOLL",
-            "thumbnail": "https://i.ytimg.com/vi/7wUHqFcasnw/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=7wUHqFcasnw",
-            "views": 145564,
-            "age_hours": 34.7
-          }
-        ]
-      }
-    ],
+    "CA": [],
     "BR": [
       {
         "phrase": "natal",
-        "video_count": 10,
-        "momentum": 46.26,
+        "video_count": 9,
+        "momentum": 42.4,
         "regions": [
           "BR"
         ],
@@ -2267,8 +1772,8 @@
             "channel": "Yara e Lauren ",
             "thumbnail": "https://i.ytimg.com/vi/Ap9xmuh5kTg/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ap9xmuh5kTg",
-            "views": 9255086,
-            "age_hours": 76.7
+            "views": 9580439,
+            "age_hours": 83.0
           },
           {
             "id": "4ltJf8OTOLc",
@@ -2276,24 +1781,24 @@
             "channel": "Galipex",
             "thumbnail": "https://i.ytimg.com/vi/4ltJf8OTOLc/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=4ltJf8OTOLc",
-            "views": 8602120,
-            "age_hours": 72.2
+            "views": 8774207,
+            "age_hours": 78.4
           },
           {
-            "id": "Luz-o2_3W18",
-            "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
-            "channel": "Karol Babadeira",
-            "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
-            "views": 5514357,
-            "age_hours": 47.1
+            "id": "_xk7eNhjVVA",
+            "title": "COMO É O NATAL DO BRASIL X EM OUTROS PAÍSES",
+            "channel": "Rick Santina",
+            "thumbnail": "https://i.ytimg.com/vi/_xk7eNhjVVA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_xk7eNhjVVA",
+            "views": 10398007,
+            "age_hours": 101.9
           }
         ]
       },
       {
         "phrase": "humor",
         "video_count": 6,
-        "momentum": 29.4,
+        "momentum": 29.36,
         "regions": [
           "BR"
         ],
@@ -2305,8 +1810,8 @@
             "channel": "Memes Brasil",
             "thumbnail": "https://i.ytimg.com/vi/IGRJumkArbs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=IGRJumkArbs",
-            "views": 7869081,
-            "age_hours": 51.4
+            "views": 9272100,
+            "age_hours": 57.6
           },
           {
             "id": "Qr9on96rHBE",
@@ -2314,8 +1819,8 @@
             "channel": "PHSHORTS",
             "thumbnail": "https://i.ytimg.com/vi/Qr9on96rHBE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Qr9on96rHBE",
-            "views": 12734442,
-            "age_hours": 119.7
+            "views": 13040409,
+            "age_hours": 125.9
           },
           {
             "id": "Luz-o2_3W18",
@@ -2323,15 +1828,15 @@
             "channel": "Karol Babadeira",
             "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
-            "views": 5514357,
-            "age_hours": 47.1
+            "views": 5671876,
+            "age_hours": 53.3
           }
         ]
       },
       {
         "phrase": "iphone",
         "video_count": 6,
-        "momentum": 26.77,
+        "momentum": 26.71,
         "regions": [
           "BR"
         ],
@@ -2343,8 +1848,8 @@
             "channel": "Giuliana Mafra",
             "thumbnail": "https://i.ytimg.com/vi/30ipbqIbB4s/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=30ipbqIbB4s",
-            "views": 3150711,
-            "age_hours": 102.7
+            "views": 3160791,
+            "age_hours": 108.9
           },
           {
             "id": "y8EYSYwMHWs",
@@ -2352,8 +1857,8 @@
             "channel": "Oficina Do celular",
             "thumbnail": "https://i.ytimg.com/vi/y8EYSYwMHWs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=y8EYSYwMHWs",
-            "views": 946941,
-            "age_hours": 57.9
+            "views": 1054586,
+            "age_hours": 64.2
           },
           {
             "id": "m2LMwpoms3U",
@@ -2361,15 +1866,91 @@
             "channel": "E Agora?",
             "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
-            "views": 5097183,
-            "age_hours": 217.7
+            "views": 5172346,
+            "age_hours": 223.9
+          }
+        ]
+      },
+      {
+        "phrase": "pais",
+        "video_count": 4,
+        "momentum": 19.05,
+        "regions": [
+          "BR"
+        ],
+        "lang": "pt",
+        "example_videos": [
+          {
+            "id": "BY6D2mZzlyM",
+            "title": "Os pais lisos kkk",
+            "channel": "Andressa Marcii",
+            "thumbnail": "https://i.ytimg.com/vi/BY6D2mZzlyM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=BY6D2mZzlyM",
+            "views": 34720304,
+            "age_hours": 161.4
+          },
+          {
+            "id": "RDmxTHlddws",
+            "title": "Os pais contando como estudavam antigamente",
+            "channel": "Suênio Acessórios ",
+            "thumbnail": "https://i.ytimg.com/vi/RDmxTHlddws/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=RDmxTHlddws",
+            "views": 2409866,
+            "age_hours": 30.8
+          },
+          {
+            "id": "Jauqt9pHmDA",
+            "title": "Os Filhos Aprendem Com as Atitudes dos Pais!👱‍♂️👼#curiosidades",
+            "channel": "Big Z Guys",
+            "thumbnail": "https://i.ytimg.com/vi/Jauqt9pHmDA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Jauqt9pHmDA",
+            "views": 4817622,
+            "age_hours": 60.9
+          }
+        ]
+      },
+      {
+        "phrase": "viral",
+        "video_count": 4,
+        "momentum": 18.9,
+        "regions": [
+          "BR"
+        ],
+        "lang": "pt",
+        "example_videos": [
+          {
+            "id": "2593JzPEdZc",
+            "title": "por isso PS5 tava esquentando no gta6 #shorts #short #ytshorts #apple #ps5 #viral #fy #gta6 #fyp #yt",
+            "channel": "Pedro Ribeiro",
+            "thumbnail": "https://i.ytimg.com/vi/2593JzPEdZc/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=2593JzPEdZc",
+            "views": 592361,
+            "age_hours": 6.6
+          },
+          {
+            "id": "znH9f7HvmMk",
+            "title": "Agora tem salto no show 🤡 #viral #shorts",
+            "channel": "Rafael Garcez",
+            "thumbnail": "https://i.ytimg.com/vi/znH9f7HvmMk/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=znH9f7HvmMk",
+            "views": 12125980,
+            "age_hours": 101.2
+          },
+          {
+            "id": "Luz-o2_3W18",
+            "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
+            "channel": "Karol Babadeira",
+            "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
+            "views": 5671876,
+            "age_hours": 53.3
           }
         ]
       },
       {
         "phrase": "achou iphone pro",
         "video_count": 2,
-        "momentum": 13.54,
+        "momentum": 13.52,
         "regions": [
           "BR"
         ],
@@ -2381,8 +1962,8 @@
             "channel": "E Agora?",
             "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
-            "views": 5097183,
-            "age_hours": 217.7
+            "views": 5172346,
+            "age_hours": 223.9
           },
           {
             "id": "qpR-VMpX418",
@@ -2390,15 +1971,15 @@
             "channel": "Daniel Augusto",
             "thumbnail": "https://i.ytimg.com/vi/qpR-VMpX418/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qpR-VMpX418",
-            "views": 6144812,
-            "age_hours": 294.7
+            "views": 6166079,
+            "age_hours": 300.9
           }
         ]
       },
       {
         "phrase": "iphone pro max",
         "video_count": 2,
-        "momentum": 13.54,
+        "momentum": 13.52,
         "regions": [
           "BR"
         ],
@@ -2410,8 +1991,8 @@
             "channel": "E Agora?",
             "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
-            "views": 5097183,
-            "age_hours": 217.7
+            "views": 5172346,
+            "age_hours": 223.9
           },
           {
             "id": "qpR-VMpX418",
@@ -2419,15 +2000,15 @@
             "channel": "Daniel Augusto",
             "thumbnail": "https://i.ytimg.com/vi/qpR-VMpX418/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qpR-VMpX418",
-            "views": 6144812,
-            "age_hours": 294.7
+            "views": 6166079,
+            "age_hours": 300.9
           }
         ]
       },
       {
         "phrase": "pro max lacrado",
         "video_count": 2,
-        "momentum": 13.54,
+        "momentum": 13.52,
         "regions": [
           "BR"
         ],
@@ -2439,8 +2020,8 @@
             "channel": "E Agora?",
             "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
-            "views": 5097183,
-            "age_hours": 217.7
+            "views": 5172346,
+            "age_hours": 223.9
           },
           {
             "id": "qpR-VMpX418",
@@ -2448,15 +2029,15 @@
             "channel": "Daniel Augusto",
             "thumbnail": "https://i.ytimg.com/vi/qpR-VMpX418/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qpR-VMpX418",
-            "views": 6144812,
-            "age_hours": 294.7
+            "views": 6166079,
+            "age_hours": 300.9
           }
         ]
       },
       {
         "phrase": "max lacrado lixo",
         "video_count": 2,
-        "momentum": 13.54,
+        "momentum": 13.52,
         "regions": [
           "BR"
         ],
@@ -2468,8 +2049,8 @@
             "channel": "E Agora?",
             "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
-            "views": 5097183,
-            "age_hours": 217.7
+            "views": 5172346,
+            "age_hours": 223.9
           },
           {
             "id": "qpR-VMpX418",
@@ -2477,15 +2058,15 @@
             "channel": "Daniel Augusto",
             "thumbnail": "https://i.ytimg.com/vi/qpR-VMpX418/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qpR-VMpX418",
-            "views": 6144812,
-            "age_hours": 294.7
+            "views": 6166079,
+            "age_hours": 300.9
           }
         ]
       },
       {
         "phrase": "feliz natal",
         "video_count": 2,
-        "momentum": 13.01,
+        "momentum": 12.96,
         "regions": [
           "BR"
         ],
@@ -2497,8 +2078,8 @@
             "channel": "Yara e Lauren ",
             "thumbnail": "https://i.ytimg.com/vi/Ap9xmuh5kTg/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ap9xmuh5kTg",
-            "views": 9255086,
-            "age_hours": 76.7
+            "views": 9580439,
+            "age_hours": 83.0
           },
           {
             "id": "4tVpzY1y3qk",
@@ -2506,15 +2087,15 @@
             "channel": "Renatinsz",
             "thumbnail": "https://i.ytimg.com/vi/4tVpzY1y3qk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=4tVpzY1y3qk",
-            "views": 3271457,
-            "age_hours": 28.4
+            "views": 3841155,
+            "age_hours": 34.7
           }
         ]
       },
       {
         "phrase": "humor shorts",
         "video_count": 2,
-        "momentum": 12.84,
+        "momentum": 12.82,
         "regions": [
           "BR"
         ],
@@ -2526,8 +2107,8 @@
             "channel": "PHSHORTS",
             "thumbnail": "https://i.ytimg.com/vi/Qr9on96rHBE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Qr9on96rHBE",
-            "views": 12734442,
-            "age_hours": 119.7
+            "views": 13040409,
+            "age_hours": 125.9
           },
           {
             "id": "D16TeZi_M3Y",
@@ -2535,15 +2116,15 @@
             "channel": "Guizin Santos",
             "thumbnail": "https://i.ytimg.com/vi/D16TeZi_M3Y/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=D16TeZi_M3Y",
-            "views": 3268213,
-            "age_hours": 47.5
+            "views": 3724549,
+            "age_hours": 53.7
           }
         ]
       },
       {
         "phrase": "ao vivo",
         "video_count": 2,
-        "momentum": 9.8,
+        "momentum": 9.96,
         "regions": [
           "BR"
         ],
@@ -2555,8 +2136,8 @@
             "channel": "STATUS FUNK",
             "thumbnail": "https://i.ytimg.com/vi/_61h8Cm7zfg/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_61h8Cm7zfg",
-            "views": 40214,
-            "age_hours": 5.7
+            "views": 137481,
+            "age_hours": 11.9
           },
           {
             "id": "8q2cN1XBcIs",
@@ -2564,15 +2145,15 @@
             "channel": "Bruno & Marrone",
             "thumbnail": "https://i.ytimg.com/vi/8q2cN1XBcIs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=8q2cN1XBcIs",
-            "views": 46057,
-            "age_hours": 9.9
+            "views": 72211,
+            "age_hours": 16.1
           }
         ]
       },
       {
         "phrase": "jonvlogs anacastela",
         "video_count": 2,
-        "momentum": 9.77,
+        "momentum": 9.74,
         "regions": [
           "BR"
         ],
@@ -2584,8 +2165,8 @@
             "channel": "Jgzinclips",
             "thumbnail": "https://i.ytimg.com/vi/OuxSMxZOUdY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=OuxSMxZOUdY",
-            "views": 1946844,
-            "age_hours": 128.1
+            "views": 2023657,
+            "age_hours": 134.3
           },
           {
             "id": "lrNdXF-2tuI",
@@ -2593,131 +2174,280 @@
             "channel": "Cortes da Kings ",
             "thumbnail": "https://i.ytimg.com/vi/lrNdXF-2tuI/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=lrNdXF-2tuI",
-            "views": 265937,
-            "age_hours": 118.0
+            "views": 271137,
+            "age_hours": 124.2
           }
         ]
       }
     ],
-    "ALL": [
+    "AU": [
       {
-        "phrase": "christmas",
-        "video_count": 12,
-        "momentum": 59.48,
+        "phrase": "top christmas songs",
+        "video_count": 3,
+        "momentum": 19.74,
         "regions": [
-          "US"
+          "AU"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "PRpQCBNKwZ0",
-            "title": "The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁",
-            "channel": "RealCartoonGPT",
-            "thumbnail": "https://i.ytimg.com/vi/PRpQCBNKwZ0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=PRpQCBNKwZ0",
-            "views": 75451014,
-            "age_hours": 46.4
+            "id": "NJI21Rwx64Y",
+            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
+            "channel": "Christmas Songs and Carols - Love to Sing",
+            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
+            "views": 5465364,
+            "age_hours": 133.7
           },
           {
-            "id": "dfVCtQIXRnM",
-            "title": "Merry Christmas 🎄🎁",
-            "channel": "Amyah Bennett",
-            "thumbnail": "https://i.ytimg.com/vi/dfVCtQIXRnM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=dfVCtQIXRnM",
-            "views": 21634686,
-            "age_hours": 48.5
+            "id": "Ftf73fWgL2o",
+            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+            "channel": "Christmas Winter Melodies",
+            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
+            "views": 3277871,
+            "age_hours": 89.0
           },
           {
-            "id": "hhsQczOyZPY",
-            "title": "We Wrapped Grandma's Own Stuff as Christmas Gifts 😭🎁",
-            "channel": "Mae Bloom",
-            "thumbnail": "https://i.ytimg.com/vi/hhsQczOyZPY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=hhsQczOyZPY",
-            "views": 24775069,
-            "age_hours": 100.0
+            "id": "_YAo0Ug1O9A",
+            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
+            "channel": "Timeless Music",
+            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
+            "views": 1151604,
+            "age_hours": 133.4
           }
         ]
       },
       {
-        "phrase": "natal",
-        "video_count": 10,
-        "momentum": 46.26,
+        "phrase": "christmas songs time",
+        "video_count": 3,
+        "momentum": 19.74,
         "regions": [
-          "BR"
+          "AU"
         ],
-        "lang": "pt",
+        "lang": "en",
         "example_videos": [
           {
-            "id": "Ap9xmuh5kTg",
-            "title": "É hoje! Feliz Natal amamos vocês ❤️",
-            "channel": "Yara e Lauren ",
-            "thumbnail": "https://i.ytimg.com/vi/Ap9xmuh5kTg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ap9xmuh5kTg",
-            "views": 9255086,
-            "age_hours": 76.7
+            "id": "NJI21Rwx64Y",
+            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
+            "channel": "Christmas Songs and Carols - Love to Sing",
+            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
+            "views": 5465364,
+            "age_hours": 133.7
           },
           {
-            "id": "4ltJf8OTOLc",
-            "title": "UVA PASSA NO NATAL!!",
-            "channel": "Galipex",
-            "thumbnail": "https://i.ytimg.com/vi/4ltJf8OTOLc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=4ltJf8OTOLc",
-            "views": 8602120,
-            "age_hours": 72.2
+            "id": "Ftf73fWgL2o",
+            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+            "channel": "Christmas Winter Melodies",
+            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
+            "views": 3277871,
+            "age_hours": 89.0
           },
           {
-            "id": "Luz-o2_3W18",
-            "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
-            "channel": "Karol Babadeira",
-            "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
-            "views": 5514357,
-            "age_hours": 47.1
+            "id": "_YAo0Ug1O9A",
+            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
+            "channel": "Timeless Music",
+            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
+            "views": 1151604,
+            "age_hours": 133.4
           }
         ]
       },
       {
-        "phrase": "humor",
-        "video_count": 6,
-        "momentum": 29.4,
+        "phrase": "best christmas music",
+        "video_count": 3,
+        "momentum": 19.74,
         "regions": [
-          "BR"
+          "AU"
         ],
-        "lang": "pt",
+        "lang": "en",
         "example_videos": [
           {
-            "id": "IGRJumkArbs",
-            "title": "Panettone #humor #comedia #brincadeira #meme #foryou",
-            "channel": "Memes Brasil",
-            "thumbnail": "https://i.ytimg.com/vi/IGRJumkArbs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=IGRJumkArbs",
-            "views": 7869081,
-            "age_hours": 51.4
+            "id": "NJI21Rwx64Y",
+            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
+            "channel": "Christmas Songs and Carols - Love to Sing",
+            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
+            "views": 5465364,
+            "age_hours": 133.7
           },
           {
-            "id": "Qr9on96rHBE",
-            "title": "sexta feira esse horário é complicado😂#humor #shorts #memes",
-            "channel": "PHSHORTS",
-            "thumbnail": "https://i.ytimg.com/vi/Qr9on96rHBE/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Qr9on96rHBE",
-            "views": 12734442,
-            "age_hours": 119.7
+            "id": "Ftf73fWgL2o",
+            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+            "channel": "Christmas Winter Melodies",
+            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
+            "views": 3277871,
+            "age_hours": 89.0
           },
           {
-            "id": "Luz-o2_3W18",
-            "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
-            "channel": "Karol Babadeira",
-            "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
-            "views": 5514357,
-            "age_hours": 47.1
+            "id": "_YAo0Ug1O9A",
+            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
+            "channel": "Timeless Music",
+            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
+            "views": 1151604,
+            "age_hours": 133.4
           }
         ]
       },
+      {
+        "phrase": "christmas songs playlist",
+        "video_count": 2,
+        "momentum": 12.88,
+        "regions": [
+          "AU"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "NJI21Rwx64Y",
+            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
+            "channel": "Christmas Songs and Carols - Love to Sing",
+            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
+            "views": 5465364,
+            "age_hours": 133.7
+          },
+          {
+            "id": "_YAo0Ug1O9A",
+            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
+            "channel": "Timeless Music",
+            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
+            "views": 1151604,
+            "age_hours": 133.4
+          }
+        ]
+      },
+      {
+        "phrase": "songs time best",
+        "video_count": 2,
+        "momentum": 12.78,
+        "regions": [
+          "AU"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "Ftf73fWgL2o",
+            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+            "channel": "Christmas Winter Melodies",
+            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
+            "views": 3277871,
+            "age_hours": 89.0
+          },
+          {
+            "id": "_YAo0Ug1O9A",
+            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
+            "channel": "Timeless Music",
+            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
+            "views": 1151604,
+            "age_hours": 133.4
+          }
+        ]
+      },
+      {
+        "phrase": "time best christmas",
+        "video_count": 2,
+        "momentum": 12.78,
+        "regions": [
+          "AU"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "Ftf73fWgL2o",
+            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+            "channel": "Christmas Winter Melodies",
+            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
+            "views": 3277871,
+            "age_hours": 89.0
+          },
+          {
+            "id": "_YAo0Ug1O9A",
+            "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎄 Christmas Songs Playlist",
+            "channel": "Timeless Music",
+            "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
+            "views": 1151604,
+            "age_hours": 133.4
+          }
+        ]
+      }
+    ],
+    "GB": [
+      {
+        "phrase": "christmas vlog",
+        "video_count": 2,
+        "momentum": 9.71,
+        "regions": [
+          "GB"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "3nJyVHb3yJY",
+            "title": "Spend Christmas Day with us #vlog",
+            "channel": "Kat Clark",
+            "thumbnail": "https://i.ytimg.com/vi/3nJyVHb3yJY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=3nJyVHb3yJY",
+            "views": 335236,
+            "age_hours": 47.0
+          },
+          {
+            "id": "bRcurrvvL5Q",
+            "title": "Christmas day vlog🥹❤️",
+            "channel": "Chloe Rose",
+            "thumbnail": "https://i.ytimg.com/vi/bRcurrvvL5Q/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=bRcurrvvL5Q",
+            "views": 30617,
+            "age_hours": 17.3
+          }
+        ]
+      },
+      {
+        "phrase": "christmas eve",
+        "video_count": 2,
+        "momentum": 8.89,
+        "regions": [
+          "GB"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "fg8X8RuZdeI",
+            "title": "CHRISTMAS DAY AT HOME | CHRISTMAS EVE EXTRAVAGANZA | HOSTING AT HOME | WHAT WE ATE, DID & GOT GIFTED",
+            "channel": "LeonoraSmee",
+            "thumbnail": "https://i.ytimg.com/vi/fg8X8RuZdeI/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=fg8X8RuZdeI",
+            "views": 69623,
+            "age_hours": 32.5
+          },
+          {
+            "id": "RybOLv7SQq8",
+            "title": "vlogmas day 13: making a christmas cake & christmas eve 🎁",
+            "channel": "livvy dimartino",
+            "thumbnail": "https://i.ytimg.com/vi/RybOLv7SQq8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=RybOLv7SQq8",
+            "views": 90460,
+            "age_hours": 80.9
+          }
+        ]
+      }
+    ],
+    "DE": [
       {
         "phrase": "helene fischer show",
         "video_count": 5,
-        "momentum": 29.33,
+        "momentum": 29.05,
         "regions": [
           "DE"
         ],
@@ -2729,8 +2459,8 @@
             "channel": "Wincent Weiss",
             "thumbnail": "https://i.ytimg.com/vi/KhDNDe35DZk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KhDNDe35DZk",
-            "views": 579818,
-            "age_hours": 47.3
+            "views": 608088,
+            "age_hours": 53.5
           },
           {
             "id": "EIDWrve6OiM",
@@ -2738,8 +2468,8 @@
             "channel": "Unheilig",
             "thumbnail": "https://i.ytimg.com/vi/EIDWrve6OiM/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=EIDWrve6OiM",
-            "views": 433718,
-            "age_hours": 47.3
+            "views": 458934,
+            "age_hours": 53.5
           },
           {
             "id": "sykOcvNS-Q8",
@@ -2747,53 +2477,15 @@
             "channel": "Melissa Naschenweng",
             "thumbnail": "https://i.ytimg.com/vi/sykOcvNS-Q8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=sykOcvNS-Q8",
-            "views": 424853,
-            "age_hours": 49.7
-          }
-        ]
-      },
-      {
-        "phrase": "iphone",
-        "video_count": 6,
-        "momentum": 26.77,
-        "regions": [
-          "BR"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "30ipbqIbB4s",
-            "title": "o IPHONE tem um BOTÃO SECRETO???",
-            "channel": "Giuliana Mafra",
-            "thumbnail": "https://i.ytimg.com/vi/30ipbqIbB4s/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=30ipbqIbB4s",
-            "views": 3150711,
-            "age_hours": 102.7
-          },
-          {
-            "id": "y8EYSYwMHWs",
-            "title": "Recebi este celular quebrado para arrumar e tinha uma cartinha para o Papai Noel   #iphone",
-            "channel": "Oficina Do celular",
-            "thumbnail": "https://i.ytimg.com/vi/y8EYSYwMHWs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=y8EYSYwMHWs",
-            "views": 946941,
-            "age_hours": 57.9
-          },
-          {
-            "id": "m2LMwpoms3U",
-            "title": "Ele achou um iPhone 18 Pro Max LACRADO no lixo e vários outros celulares 🤯 #iphone #shorts",
-            "channel": "E Agora?",
-            "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
-            "views": 5097183,
-            "age_hours": 217.7
+            "views": 447168,
+            "age_hours": 55.9
           }
         ]
       },
       {
         "phrase": "weihnachten",
-        "video_count": 5,
-        "momentum": 23.64,
+        "video_count": 6,
+        "momentum": 27.42,
         "regions": [
           "DE"
         ],
@@ -2805,8 +2497,8 @@
             "channel": "KevinWhoYT",
             "thumbnail": "https://i.ytimg.com/vi/WKdS2sq2dgY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=WKdS2sq2dgY",
-            "views": 4585968,
-            "age_hours": 76.7
+            "views": 4656214,
+            "age_hours": 82.9
           },
           {
             "id": "iPv0VvajJJg",
@@ -2814,8 +2506,8 @@
             "channel": "KevinWhoYT",
             "thumbnail": "https://i.ytimg.com/vi/iPv0VvajJJg/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=iPv0VvajJJg",
-            "views": 1513938,
-            "age_hours": 28.3
+            "views": 1578762,
+            "age_hours": 34.5
           },
           {
             "id": "CZ77ZrbUjhY",
@@ -2823,15 +2515,84 @@
             "channel": "Lukas 712",
             "thumbnail": "https://i.ytimg.com/vi/CZ77ZrbUjhY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=CZ77ZrbUjhY",
-            "views": 2909903,
-            "age_hours": 78.1
+            "views": 2958984,
+            "age_hours": 84.3
           }
         ]
       },
       {
-        "phrase": "christmas shorts",
-        "video_count": 3,
-        "momentum": 22.74,
+        "phrase": "kerstin ott",
+        "video_count": 2,
+        "momentum": 9.21,
+        "regions": [
+          "DE"
+        ],
+        "lang": "de",
+        "example_videos": [
+          {
+            "id": "7WmrPw00lM4",
+            "title": "Helene Fischer, Kerstin Ott - Regenbogenfarben (Die Helene Fischer Show 2026)",
+            "channel": "Helene Fischer (Official)",
+            "thumbnail": "https://i.ytimg.com/vi/7WmrPw00lM4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=7WmrPw00lM4",
+            "views": 293321,
+            "age_hours": 54.2
+          },
+          {
+            "id": "7wUHqFcasnw",
+            "title": "Kerstin Ott - Hit Medley (Die Helene Fischer Show 2026)",
+            "channel": "ICH FIND SCHLAGER TOLL",
+            "thumbnail": "https://i.ytimg.com/vi/7wUHqFcasnw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=7wUHqFcasnw",
+            "views": 154350,
+            "age_hours": 40.9
+          }
+        ]
+      }
+    ],
+    "ALL": [
+      {
+        "phrase": "natal",
+        "video_count": 9,
+        "momentum": 42.4,
+        "regions": [
+          "BR"
+        ],
+        "lang": "pt",
+        "example_videos": [
+          {
+            "id": "Ap9xmuh5kTg",
+            "title": "É hoje! Feliz Natal amamos vocês ❤️",
+            "channel": "Yara e Lauren ",
+            "thumbnail": "https://i.ytimg.com/vi/Ap9xmuh5kTg/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ap9xmuh5kTg",
+            "views": 9580439,
+            "age_hours": 83.0
+          },
+          {
+            "id": "4ltJf8OTOLc",
+            "title": "UVA PASSA NO NATAL!!",
+            "channel": "Galipex",
+            "thumbnail": "https://i.ytimg.com/vi/4ltJf8OTOLc/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=4ltJf8OTOLc",
+            "views": 8774207,
+            "age_hours": 78.4
+          },
+          {
+            "id": "_xk7eNhjVVA",
+            "title": "COMO É O NATAL DO BRASIL X EM OUTROS PAÍSES",
+            "channel": "Rick Santina",
+            "thumbnail": "https://i.ytimg.com/vi/_xk7eNhjVVA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=_xk7eNhjVVA",
+            "views": 10398007,
+            "age_hours": 101.9
+          }
+        ]
+      },
+      {
+        "phrase": "christmas",
+        "video_count": 7,
+        "momentum": 39.6,
         "regions": [
           "IN"
         ],
@@ -2843,8 +2604,8 @@
             "channel": "WrongTimelineTV",
             "thumbnail": "https://i.ytimg.com/vi/uqs7iCA2Aho/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=uqs7iCA2Aho",
-            "views": 86758947,
-            "age_hours": 54.7
+            "views": 88501802,
+            "age_hours": 60.9
           },
           {
             "id": "9W8am7uckzY",
@@ -2852,8 +2613,198 @@
             "channel": "Dean prin",
             "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
-            "views": 101086925,
-            "age_hours": 125.6
+            "views": 101157285,
+            "age_hours": 131.9
+          },
+          {
+            "id": "dOYHKgfk6T8",
+            "title": "Kya SANTA gift dega?🎄#shorts #christmas #trending",
+            "channel": "Aadi & Diu World",
+            "thumbnail": "https://i.ytimg.com/vi/dOYHKgfk6T8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=dOYHKgfk6T8",
+            "views": 22216857,
+            "age_hours": 66.7
+          }
+        ]
+      },
+      {
+        "phrase": "humor",
+        "video_count": 6,
+        "momentum": 29.36,
+        "regions": [
+          "BR"
+        ],
+        "lang": "pt",
+        "example_videos": [
+          {
+            "id": "IGRJumkArbs",
+            "title": "Panettone #humor #comedia #brincadeira #meme #foryou",
+            "channel": "Memes Brasil",
+            "thumbnail": "https://i.ytimg.com/vi/IGRJumkArbs/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=IGRJumkArbs",
+            "views": 9272100,
+            "age_hours": 57.6
+          },
+          {
+            "id": "Qr9on96rHBE",
+            "title": "sexta feira esse horário é complicado😂#humor #shorts #memes",
+            "channel": "PHSHORTS",
+            "thumbnail": "https://i.ytimg.com/vi/Qr9on96rHBE/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Qr9on96rHBE",
+            "views": 13040409,
+            "age_hours": 125.9
+          },
+          {
+            "id": "Luz-o2_3W18",
+            "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
+            "channel": "Karol Babadeira",
+            "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
+            "views": 5671876,
+            "age_hours": 53.3
+          }
+        ]
+      },
+      {
+        "phrase": "helene fischer show",
+        "video_count": 5,
+        "momentum": 29.05,
+        "regions": [
+          "DE"
+        ],
+        "lang": "de",
+        "example_videos": [
+          {
+            "id": "KhDNDe35DZk",
+            "title": "Wincent Weiss & Helene Fischer – Wer wenn nicht wir (Helene Fischer Show 2026)",
+            "channel": "Wincent Weiss",
+            "thumbnail": "https://i.ytimg.com/vi/KhDNDe35DZk/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=KhDNDe35DZk",
+            "views": 608088,
+            "age_hours": 53.5
+          },
+          {
+            "id": "EIDWrve6OiM",
+            "title": "Unheilig & Helene Fischer – Wunderschön (Helene Fischer Show 2026)",
+            "channel": "Unheilig",
+            "thumbnail": "https://i.ytimg.com/vi/EIDWrve6OiM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=EIDWrve6OiM",
+            "views": 458934,
+            "age_hours": 53.5
+          },
+          {
+            "id": "sykOcvNS-Q8",
+            "title": "Melissa Naschenweng, Helene Fischer - Ein Kompliment (Helene Fischer Show 2026)",
+            "channel": "Melissa Naschenweng",
+            "thumbnail": "https://i.ytimg.com/vi/sykOcvNS-Q8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=sykOcvNS-Q8",
+            "views": 447168,
+            "age_hours": 55.9
+          }
+        ]
+      },
+      {
+        "phrase": "weihnachten",
+        "video_count": 6,
+        "momentum": 27.42,
+        "regions": [
+          "DE"
+        ],
+        "lang": "de",
+        "example_videos": [
+          {
+            "id": "WKdS2sq2dgY",
+            "title": "Pov: Alle Cousins und Cousinen sind an Weihnachten beisammen🧑‍🎄😂#weihnachten #familie #lustig #fy",
+            "channel": "KevinWhoYT",
+            "thumbnail": "https://i.ytimg.com/vi/WKdS2sq2dgY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=WKdS2sq2dgY",
+            "views": 4656214,
+            "age_hours": 82.9
+          },
+          {
+            "id": "iPv0VvajJJg",
+            "title": "Gibt es den Weihnachtsmann?🥶 #fy #weihnachten #weihnachtsmann #tannitanniboom #geschwister #spiel",
+            "channel": "KevinWhoYT",
+            "thumbnail": "https://i.ytimg.com/vi/iPv0VvajJJg/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=iPv0VvajJJg",
+            "views": 1578762,
+            "age_hours": 34.5
+          },
+          {
+            "id": "CZ77ZrbUjhY",
+            "title": "JEDER Vater an Weihnachten! 😂🎁 #xmas #shorts",
+            "channel": "Lukas 712",
+            "thumbnail": "https://i.ytimg.com/vi/CZ77ZrbUjhY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=CZ77ZrbUjhY",
+            "views": 2958984,
+            "age_hours": 84.3
+          }
+        ]
+      },
+      {
+        "phrase": "iphone",
+        "video_count": 6,
+        "momentum": 26.71,
+        "regions": [
+          "BR"
+        ],
+        "lang": "pt",
+        "example_videos": [
+          {
+            "id": "30ipbqIbB4s",
+            "title": "o IPHONE tem um BOTÃO SECRETO???",
+            "channel": "Giuliana Mafra",
+            "thumbnail": "https://i.ytimg.com/vi/30ipbqIbB4s/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=30ipbqIbB4s",
+            "views": 3160791,
+            "age_hours": 108.9
+          },
+          {
+            "id": "y8EYSYwMHWs",
+            "title": "Recebi este celular quebrado para arrumar e tinha uma cartinha para o Papai Noel   #iphone",
+            "channel": "Oficina Do celular",
+            "thumbnail": "https://i.ytimg.com/vi/y8EYSYwMHWs/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=y8EYSYwMHWs",
+            "views": 1054586,
+            "age_hours": 64.2
+          },
+          {
+            "id": "m2LMwpoms3U",
+            "title": "Ele achou um iPhone 18 Pro Max LACRADO no lixo e vários outros celulares 🤯 #iphone #shorts",
+            "channel": "E Agora?",
+            "thumbnail": "https://i.ytimg.com/vi/m2LMwpoms3U/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=m2LMwpoms3U",
+            "views": 5172346,
+            "age_hours": 223.9
+          }
+        ]
+      },
+      {
+        "phrase": "christmas shorts",
+        "video_count": 3,
+        "momentum": 22.63,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "uqs7iCA2Aho",
+            "title": "This is what happens when you steal Christmas #Grinch #Christmas #Shorts",
+            "channel": "WrongTimelineTV",
+            "thumbnail": "https://i.ytimg.com/vi/uqs7iCA2Aho/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=uqs7iCA2Aho",
+            "views": 88501802,
+            "age_hours": 60.9
+          },
+          {
+            "id": "9W8am7uckzY",
+            "title": "Merry Christmas 🎁 #shorts #funny #christmas",
+            "channel": "Dean prin",
+            "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
+            "views": 101157285,
+            "age_hours": 131.9
           },
           {
             "id": "YFz8GRLBK4A",
@@ -2861,15 +2812,15 @@
             "channel": "Koushal Monga",
             "thumbnail": "https://i.ytimg.com/vi/YFz8GRLBK4A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=YFz8GRLBK4A",
-            "views": 42373739,
-            "age_hours": 80.1
+            "views": 42519848,
+            "age_hours": 86.3
           }
         ]
       },
       {
         "phrase": "merry christmas",
         "video_count": 3,
-        "momentum": 21.96,
+        "momentum": 21.85,
         "regions": [
           "IN"
         ],
@@ -2881,8 +2832,8 @@
             "channel": "Dean prin",
             "thumbnail": "https://i.ytimg.com/vi/9W8am7uckzY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=9W8am7uckzY",
-            "views": 101086925,
-            "age_hours": 125.6
+            "views": 101157285,
+            "age_hours": 131.9
           },
           {
             "id": "YFz8GRLBK4A",
@@ -2890,8 +2841,8 @@
             "channel": "Koushal Monga",
             "thumbnail": "https://i.ytimg.com/vi/YFz8GRLBK4A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=YFz8GRLBK4A",
-            "views": 42373739,
-            "age_hours": 80.1
+            "views": 42519848,
+            "age_hours": 86.3
           },
           {
             "id": "EhlHZ4Bq1JE",
@@ -2899,15 +2850,15 @@
             "channel": "Apachho Singh",
             "thumbnail": "https://i.ytimg.com/vi/EhlHZ4Bq1JE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=EhlHZ4Bq1JE",
-            "views": 26068587,
-            "age_hours": 63.4
+            "views": 26311824,
+            "age_hours": 69.6
           }
         ]
       },
       {
         "phrase": "top christmas songs",
         "video_count": 3,
-        "momentum": 19.84,
+        "momentum": 19.74,
         "regions": [
           "AU"
         ],
@@ -2919,8 +2870,8 @@
             "channel": "Christmas Songs and Carols - Love to Sing",
             "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
+            "views": 5465364,
+            "age_hours": 133.7
           },
           {
             "id": "Ftf73fWgL2o",
@@ -2928,8 +2879,8 @@
             "channel": "Christmas Winter Melodies",
             "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
+            "views": 3277871,
+            "age_hours": 89.0
           },
           {
             "id": "_YAo0Ug1O9A",
@@ -2937,15 +2888,15 @@
             "channel": "Timeless Music",
             "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
+            "views": 1151604,
+            "age_hours": 133.4
           }
         ]
       },
       {
         "phrase": "christmas songs time",
         "video_count": 3,
-        "momentum": 19.84,
+        "momentum": 19.74,
         "regions": [
           "AU"
         ],
@@ -2957,8 +2908,8 @@
             "channel": "Christmas Songs and Carols - Love to Sing",
             "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
+            "views": 5465364,
+            "age_hours": 133.7
           },
           {
             "id": "Ftf73fWgL2o",
@@ -2966,8 +2917,8 @@
             "channel": "Christmas Winter Melodies",
             "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
+            "views": 3277871,
+            "age_hours": 89.0
           },
           {
             "id": "_YAo0Ug1O9A",
@@ -2975,15 +2926,15 @@
             "channel": "Timeless Music",
             "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
+            "views": 1151604,
+            "age_hours": 133.4
           }
         ]
       },
       {
         "phrase": "best christmas music",
         "video_count": 3,
-        "momentum": 19.84,
+        "momentum": 19.74,
         "regions": [
           "AU"
         ],
@@ -2995,8 +2946,8 @@
             "channel": "Christmas Songs and Carols - Love to Sing",
             "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
+            "views": 5465364,
+            "age_hours": 133.7
           },
           {
             "id": "Ftf73fWgL2o",
@@ -3004,8 +2955,8 @@
             "channel": "Christmas Winter Melodies",
             "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
+            "views": 3277871,
+            "age_hours": 89.0
           },
           {
             "id": "_YAo0Ug1O9A",
@@ -3013,53 +2964,91 @@
             "channel": "Timeless Music",
             "thumbnail": "https://i.ytimg.com/vi/_YAo0Ug1O9A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=_YAo0Ug1O9A",
-            "views": 1135389,
-            "age_hours": 127.2
+            "views": 1151604,
+            "age_hours": 133.4
           }
         ]
       },
       {
-        "phrase": "time",
+        "phrase": "pais",
         "video_count": 4,
-        "momentum": 18.23,
+        "momentum": 19.05,
         "regions": [
-          "AU"
+          "BR"
         ],
-        "lang": "en",
+        "lang": "pt",
         "example_videos": [
           {
-            "id": "MjadgkqoWzs",
-            "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
-            "channel": "GothamChess",
-            "thumbnail": "https://i.ytimg.com/vi/MjadgkqoWzs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=MjadgkqoWzs",
-            "views": 3599799,
-            "age_hours": 75.0
+            "id": "BY6D2mZzlyM",
+            "title": "Os pais lisos kkk",
+            "channel": "Andressa Marcii",
+            "thumbnail": "https://i.ytimg.com/vi/BY6D2mZzlyM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=BY6D2mZzlyM",
+            "views": 34720304,
+            "age_hours": 161.4
           },
           {
-            "id": "NJI21Rwx64Y",
-            "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-            "channel": "Christmas Songs and Carols - Love to Sing",
-            "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y",
-            "views": 5412965,
-            "age_hours": 127.4
+            "id": "RDmxTHlddws",
+            "title": "Os pais contando como estudavam antigamente",
+            "channel": "Suênio Acessórios ",
+            "thumbnail": "https://i.ytimg.com/vi/RDmxTHlddws/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=RDmxTHlddws",
+            "views": 2409866,
+            "age_hours": 30.8
           },
           {
-            "id": "Ftf73fWgL2o",
-            "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-            "channel": "Christmas Winter Melodies",
-            "thumbnail": "https://i.ytimg.com/vi/Ftf73fWgL2o/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ftf73fWgL2o",
-            "views": 3270766,
-            "age_hours": 82.8
+            "id": "Jauqt9pHmDA",
+            "title": "Os Filhos Aprendem Com as Atitudes dos Pais!👱‍♂️👼#curiosidades",
+            "channel": "Big Z Guys",
+            "thumbnail": "https://i.ytimg.com/vi/Jauqt9pHmDA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Jauqt9pHmDA",
+            "views": 4817622,
+            "age_hours": 60.9
+          }
+        ]
+      },
+      {
+        "phrase": "viral",
+        "video_count": 4,
+        "momentum": 18.9,
+        "regions": [
+          "BR"
+        ],
+        "lang": "pt",
+        "example_videos": [
+          {
+            "id": "2593JzPEdZc",
+            "title": "por isso PS5 tava esquentando no gta6 #shorts #short #ytshorts #apple #ps5 #viral #fy #gta6 #fyp #yt",
+            "channel": "Pedro Ribeiro",
+            "thumbnail": "https://i.ytimg.com/vi/2593JzPEdZc/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=2593JzPEdZc",
+            "views": 592361,
+            "age_hours": 6.6
+          },
+          {
+            "id": "znH9f7HvmMk",
+            "title": "Agora tem salto no show 🤡 #viral #shorts",
+            "channel": "Rafael Garcez",
+            "thumbnail": "https://i.ytimg.com/vi/znH9f7HvmMk/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=znH9f7HvmMk",
+            "views": 12125980,
+            "age_hours": 101.2
+          },
+          {
+            "id": "Luz-o2_3W18",
+            "title": "Toda vez que acontece algo com Jesus, eu engordo 5kg! 🤣🙄 #natal #meme #humor #viral",
+            "channel": "Karol Babadeira",
+            "thumbnail": "https://i.ytimg.com/vi/Luz-o2_3W18/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Luz-o2_3W18",
+            "views": 5671876,
+            "age_hours": 53.3
           }
         ]
       },
       {
         "phrase": "originally priced around",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -3071,8 +3060,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -3080,15 +3069,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "priced around million",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -3100,8 +3089,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -3109,15 +3098,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "around million mercedes",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -3129,8 +3118,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -3138,15 +3127,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "million mercedes clr",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -3158,8 +3147,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -3167,15 +3156,15 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       },
       {
         "phrase": "mercedes clr gtr",
         "video_count": 2,
-        "momentum": 16.77,
+        "momentum": 16.64,
         "regions": [
           "IN"
         ],
@@ -3187,8 +3176,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
+            "views": 18315900,
+            "age_hours": 47.1
           },
           {
             "id": "KTzFXt0IMM8",
@@ -3196,37 +3185,8 @@
             "channel": "Movie Shot 01",
             "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
-          }
-        ]
-      },
-      {
-        "phrase": "clr gtr considered",
-        "video_count": 2,
-        "momentum": 16.77,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "jyTgouDUfdE",
-            "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive",
-            "channel": "Movie Shot 01",
-            "thumbnail": "https://i.ytimg.com/vi/jyTgouDUfdE/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=jyTgouDUfdE",
-            "views": 18228861,
-            "age_hours": 40.9
-          },
-          {
-            "id": "KTzFXt0IMM8",
-            "title": "Originally priced around $1.5 million, the Mercedes CLR GTR is considered oneof the most exclusive",
-            "channel": "Movie Shot 01",
-            "thumbnail": "https://i.ytimg.com/vi/KTzFXt0IMM8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=KTzFXt0IMM8",
-            "views": 25732644,
-            "age_hours": 75.7
+            "views": 25821976,
+            "age_hours": 81.9
           }
         ]
       }
@@ -3234,87 +3194,87 @@
   },
   "trending_searches": [
     {
-      "phrase": "how to tie a tie",
-      "prefix": "how to",
-      "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "how do i say goodbye dean lewis",
-      "prefix": "how do",
-      "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "how does ai work",
+      "phrase": "how does it feel d'angelo",
       "prefix": "how does",
       "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
       "is_new": true
     },
     {
-      "phrase": "why does the sun go on shining",
-      "prefix": "why does",
+      "phrase": "why is it spicy",
+      "prefix": "why is",
       "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
       "is_new": true
     },
     {
-      "phrase": "what is love",
+      "phrase": "why do you keep remembering",
+      "prefix": "why do",
+      "rank": 1,
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "what happened to megan katseye",
+      "prefix": "what happened",
+      "rank": 1,
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "worst way riley green",
+      "prefix": "worst",
+      "rank": 1,
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "should i stay or should i go",
+      "prefix": "should i",
+      "rank": 1,
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "how to draw",
+      "prefix": "how to",
+      "rank": 2,
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "why is the us attacking cuba",
+      "prefix": "why is",
+      "rank": 2,
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "why don't we",
+      "prefix": "why do",
+      "rank": 2,
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "what is love baby dont hurt me no",
       "prefix": "what is",
-      "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
+      "rank": 2,
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
       "is_new": true
     },
     {
-      "phrase": "what are you doing new year's eve",
+      "phrase": "what are those",
       "prefix": "what are",
-      "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "besties",
-      "prefix": "best",
-      "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "topper guild",
-      "prefix": "top",
-      "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "is it a crime mariah the scientist",
-      "prefix": "is it",
-      "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "can you feel my heart",
-      "prefix": "can you",
-      "rank": 1,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "how do i live without you",
-      "prefix": "how do",
       "rank": 2,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
       "is_new": true
     },
     {
-      "phrase": "why does doom look like tony stark",
-      "prefix": "why does",
+      "phrase": "what happened to virgil",
+      "prefix": "what happened",
       "rank": 2,
-      "first_seen_at": "2026-12-27T21:41:36.949568+00:00",
+      "first_seen_at": "2026-12-28T03:55:04.312615+00:00",
       "is_new": true
     }
   ],
@@ -3327,34 +3287,15 @@
       "thumbnail": "https://i.ytimg.com/vi/AOW50k6qhkc/mqdefault.jpg",
       "published_at": "2026-12-25T20:30:05Z",
       "category_id": "22",
-      "views": 160370149,
-      "likes": 1392209,
-      "comments": 2272,
-      "age_hours": 49.2,
-      "views_per_hour": 3260255,
-      "momentum": 6.627,
+      "views": 162927121,
+      "likes": 1410409,
+      "comments": 2310,
+      "age_hours": 55.4,
+      "views_per_hour": 2940166,
+      "momentum": 6.581,
       "url": "https://www.youtube.com/watch?v=AOW50k6qhkc",
       "region": "US",
       "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "Cpu37OcZkDs",
-      "title": "Rock Paper Scissors Trapdoors",
-      "channel": "MrBeast",
-      "channel_id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
-      "thumbnail": "https://i.ytimg.com/vi/Cpu37OcZkDs/mqdefault.jpg",
-      "published_at": "2026-12-26T17:00:02Z",
-      "category_id": "24",
-      "views": 85016091,
-      "likes": 759405,
-      "comments": 8816,
-      "age_hours": 28.7,
-      "views_per_hour": 2963177,
-      "momentum": 6.594,
-      "url": "https://www.youtube.com/watch?v=Cpu37OcZkDs",
-      "region": "CA",
-      "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
@@ -3365,33 +3306,71 @@
       "thumbnail": "https://i.ytimg.com/vi/17EKpJXBa6U/mqdefault.jpg",
       "published_at": "2026-12-24T02:30:34Z",
       "category_id": "28",
-      "views": 3333677,
-      "likes": 60837,
-      "comments": 133810,
-      "age_hours": 91.2,
-      "views_per_hour": 36560,
-      "momentum": 6.561,
+      "views": 3348458,
+      "likes": 61682,
+      "comments": 135203,
+      "age_hours": 97.4,
+      "views_per_hour": 34376,
+      "momentum": 6.535,
       "url": "https://www.youtube.com/watch?v=17EKpJXBa6U",
       "region": "IN",
       "category": "Science & Tech",
       "_detected_lang": "en"
     },
     {
-      "id": "S-xmONWifSs",
-      "title": "Pretty Girl Stole Her Best Friend’s Entire Food Train! 😂🐶",
-      "channel": "nhã vũ",
-      "channel_id": "UC_azI9IUkgNDRSBOyJ5bNUQ",
-      "thumbnail": "https://i.ytimg.com/vi/S-xmONWifSs/mqdefault.jpg",
-      "published_at": "2026-12-27T11:30:33Z",
+      "id": "Cpu37OcZkDs",
+      "title": "Rock Paper Scissors Trapdoors",
+      "channel": "MrBeast",
+      "channel_id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+      "thumbnail": "https://i.ytimg.com/vi/Cpu37OcZkDs/mqdefault.jpg",
+      "published_at": "2026-12-26T17:00:02Z",
+      "category_id": "24",
+      "views": 87473618,
+      "likes": 789311,
+      "comments": 9194,
+      "age_hours": 34.9,
+      "views_per_hour": 2505297,
+      "momentum": 6.521,
+      "url": "https://www.youtube.com/watch?v=Cpu37OcZkDs",
+      "region": "CA",
+      "category": "Entertainment",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "do1lYQUyTEU",
+      "title": "1 vs 1000 Chacoalhadas☕️ #shorts",
+      "channel": "Lucan Pevidor",
+      "channel_id": "UCuz_0MPcY5O0vsIfFPKFpGg",
+      "thumbnail": "https://i.ytimg.com/vi/do1lYQUyTEU/mqdefault.jpg",
+      "published_at": "2026-12-27T15:00:16Z",
+      "category_id": "24",
+      "views": 13555475,
+      "likes": 418029,
+      "comments": 1261,
+      "age_hours": 12.9,
+      "views_per_hour": 1049809,
+      "momentum": 6.398,
+      "url": "https://www.youtube.com/watch?v=do1lYQUyTEU",
+      "region": "BR",
+      "category": "Entertainment",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "9i-NuT5DXh8",
+      "title": "#filtergame",
+      "channel": "Emily Brown",
+      "channel_id": "UCv4OQ5LnRgzFLCchtxlMkMQ",
+      "thumbnail": "https://i.ytimg.com/vi/9i-NuT5DXh8/mqdefault.jpg",
+      "published_at": "2026-12-25T11:32:02Z",
       "category_id": "22",
-      "views": 25791675,
-      "likes": 126794,
-      "comments": 51,
-      "age_hours": 10.2,
-      "views_per_hour": 2532872,
-      "momentum": 6.467,
-      "url": "https://www.youtube.com/watch?v=S-xmONWifSs",
-      "region": "IN",
+      "views": 117961266,
+      "likes": 1233651,
+      "comments": 4509,
+      "age_hours": 64.4,
+      "views_per_hour": 1832200,
+      "momentum": 6.396,
+      "url": "https://www.youtube.com/watch?v=9i-NuT5DXh8",
+      "region": "AU",
       "category": "People & Blogs",
       "_detected_lang": "en"
     },
@@ -3403,33 +3382,14 @@
       "thumbnail": "https://i.ytimg.com/vi/H1PK_Ey6mjQ/mqdefault.jpg",
       "published_at": "2026-12-26T07:44:57Z",
       "category_id": "22",
-      "views": 75649984,
-      "likes": 863514,
-      "comments": 8970,
-      "age_hours": 37.9,
-      "views_per_hour": 1993791,
-      "momentum": 6.451,
+      "views": 76473608,
+      "likes": 877751,
+      "comments": 9126,
+      "age_hours": 44.2,
+      "views_per_hour": 1731456,
+      "momentum": 6.389,
       "url": "https://www.youtube.com/watch?v=H1PK_Ey6mjQ",
       "region": "IN",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "9i-NuT5DXh8",
-      "title": "#filtergame",
-      "channel": "Emily Brown",
-      "channel_id": "UCv4OQ5LnRgzFLCchtxlMkMQ",
-      "thumbnail": "https://i.ytimg.com/vi/9i-NuT5DXh8/mqdefault.jpg",
-      "published_at": "2026-12-25T11:32:02Z",
-      "category_id": "22",
-      "views": 116276714,
-      "likes": 1208633,
-      "comments": 4443,
-      "age_hours": 58.2,
-      "views_per_hour": 1999332,
-      "momentum": 6.434,
-      "url": "https://www.youtube.com/watch?v=9i-NuT5DXh8",
-      "region": "AU",
       "category": "People & Blogs",
       "_detected_lang": "en"
     },
@@ -3441,70 +3401,13 @@
       "thumbnail": "https://i.ytimg.com/vi/PlgCUgGKKb0/mqdefault.jpg",
       "published_at": "2026-12-24T13:14:33Z",
       "category_id": "24",
-      "views": 147440683,
-      "likes": 1654987,
-      "comments": 4555,
-      "age_hours": 80.4,
-      "views_per_hour": 1832712,
-      "momentum": 6.406,
+      "views": 149357831,
+      "likes": 1674236,
+      "comments": 4598,
+      "age_hours": 86.7,
+      "views_per_hour": 1723216,
+      "momentum": 6.378,
       "url": "https://www.youtube.com/watch?v=PlgCUgGKKb0",
-      "region": "IN",
-      "category": "Entertainment",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "GYgYqnsIUnU",
-      "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
-      "channel": "Dil Raju",
-      "channel_id": "UCR-uD130PlXKww_J2Q63CMg",
-      "thumbnail": "https://i.ytimg.com/vi/GYgYqnsIUnU/mqdefault.jpg",
-      "published_at": "2026-12-27T08:05:01Z",
-      "category_id": "24",
-      "views": 15378050,
-      "likes": 263896,
-      "comments": 26683,
-      "age_hours": 13.6,
-      "views_per_hour": 1130147,
-      "momentum": 6.366,
-      "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
-      "region": "US",
-      "category": "Entertainment",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "3e9czYdEU8k",
-      "title": "unstoppable aura 🫡",
-      "channel": "CRZ FF",
-      "channel_id": "UCL5W06RSKTZ1hQ1ODsvGNFg",
-      "thumbnail": "https://i.ytimg.com/vi/3e9czYdEU8k/mqdefault.jpg",
-      "published_at": "2026-12-26T09:29:11Z",
-      "category_id": "22",
-      "views": 62369101,
-      "likes": 564997,
-      "comments": 1708,
-      "age_hours": 36.2,
-      "views_per_hour": 1722637,
-      "momentum": 6.351,
-      "url": "https://www.youtube.com/watch?v=3e9czYdEU8k",
-      "region": "IN",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "uqs7iCA2Aho",
-      "title": "This is what happens when you steal Christmas #Grinch #Christmas #Shorts",
-      "channel": "WrongTimelineTV",
-      "channel_id": "UCDEreJsL2w_dBOQXA1HNsUQ",
-      "thumbnail": "https://i.ytimg.com/vi/uqs7iCA2Aho/mqdefault.jpg",
-      "published_at": "2026-12-25T15:00:07Z",
-      "category_id": "24",
-      "views": 86758947,
-      "likes": 802523,
-      "comments": 10382,
-      "age_hours": 54.7,
-      "views_per_hour": 1586378,
-      "momentum": 6.323,
-      "url": "https://www.youtube.com/watch?v=uqs7iCA2Aho",
       "region": "IN",
       "category": "Entertainment",
       "_detected_lang": "en"
@@ -3517,15 +3420,34 @@
       "thumbnail": "https://i.ytimg.com/vi/xdH8aV60Hlw/mqdefault.jpg",
       "published_at": "2026-12-22T20:00:14Z",
       "category_id": "22",
-      "views": 222029234,
-      "likes": 981046,
-      "comments": 5070,
-      "age_hours": 121.7,
-      "views_per_hour": 1824589,
-      "momentum": 6.318,
+      "views": 222059495,
+      "likes": 981316,
+      "comments": 5076,
+      "age_hours": 127.9,
+      "views_per_hour": 1736034,
+      "momentum": 6.296,
       "url": "https://www.youtube.com/watch?v=xdH8aV60Hlw",
       "region": "GB",
       "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "uqs7iCA2Aho",
+      "title": "This is what happens when you steal Christmas #Grinch #Christmas #Shorts",
+      "channel": "WrongTimelineTV",
+      "channel_id": "UCDEreJsL2w_dBOQXA1HNsUQ",
+      "thumbnail": "https://i.ytimg.com/vi/uqs7iCA2Aho/mqdefault.jpg",
+      "published_at": "2026-12-25T15:00:07Z",
+      "category_id": "24",
+      "views": 88501802,
+      "likes": 821160,
+      "comments": 10502,
+      "age_hours": 60.9,
+      "views_per_hour": 1452887,
+      "momentum": 6.284,
+      "url": "https://www.youtube.com/watch?v=uqs7iCA2Aho",
+      "region": "IN",
+      "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
@@ -3536,15 +3458,53 @@
       "thumbnail": "https://i.ytimg.com/vi/8i94ua2oGpw/mqdefault.jpg",
       "published_at": "2026-12-25T16:52:43Z",
       "category_id": "1",
-      "views": 36812559,
-      "likes": 1344164,
-      "comments": 26793,
-      "age_hours": 52.8,
-      "views_per_hour": 697046,
-      "momentum": 6.313,
+      "views": 38684180,
+      "likes": 1409572,
+      "comments": 27621,
+      "age_hours": 59.0,
+      "views_per_hour": 655253,
+      "momentum": 6.282,
       "url": "https://www.youtube.com/watch?v=8i94ua2oGpw",
       "region": "US",
       "category": "Other",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "3e9czYdEU8k",
+      "title": "unstoppable aura 🫡",
+      "channel": "CRZ FF",
+      "channel_id": "UCL5W06RSKTZ1hQ1ODsvGNFg",
+      "thumbnail": "https://i.ytimg.com/vi/3e9czYdEU8k/mqdefault.jpg",
+      "published_at": "2026-12-26T09:29:11Z",
+      "category_id": "22",
+      "views": 62427088,
+      "likes": 566244,
+      "comments": 1715,
+      "age_hours": 42.4,
+      "views_per_hour": 1471294,
+      "momentum": 6.281,
+      "url": "https://www.youtube.com/watch?v=3e9czYdEU8k",
+      "region": "IN",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "S-xmONWifSs",
+      "title": "Pretty Girl Stole Her Best Friend’s Entire Food Train! 😂🐶",
+      "channel": "nhã vũ",
+      "channel_id": "UC_azI9IUkgNDRSBOyJ5bNUQ",
+      "thumbnail": "https://i.ytimg.com/vi/S-xmONWifSs/mqdefault.jpg",
+      "published_at": "2026-12-27T11:30:33Z",
+      "category_id": "22",
+      "views": 26684875,
+      "likes": 132023,
+      "comments": 54,
+      "age_hours": 16.4,
+      "views_per_hour": 1626409,
+      "momentum": 6.273,
+      "url": "https://www.youtube.com/watch?v=S-xmONWifSs",
+      "region": "IN",
+      "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
@@ -3555,12 +3515,12 @@
       "thumbnail": "https://i.ytimg.com/vi/PRpQCBNKwZ0/mqdefault.jpg",
       "published_at": "2026-12-25T23:17:54Z",
       "category_id": "24",
-      "views": 75451014,
-      "likes": 432811,
-      "comments": 1283,
-      "age_hours": 46.4,
-      "views_per_hour": 1626361,
-      "momentum": 6.284,
+      "views": 78625153,
+      "likes": 449086,
+      "comments": 1338,
+      "age_hours": 52.6,
+      "views_per_hour": 1494282,
+      "momentum": 6.246,
       "url": "https://www.youtube.com/watch?v=PRpQCBNKwZ0",
       "region": "US",
       "category": "Entertainment",
@@ -3574,53 +3534,53 @@
       "thumbnail": "https://i.ytimg.com/vi/8nBt2YVMRr0/mqdefault.jpg",
       "published_at": "2026-12-20T12:35:05Z",
       "category_id": "22",
-      "views": 261504253,
-      "likes": 1743597,
+      "views": 261507968,
+      "likes": 1743572,
       "comments": 7471,
-      "age_hours": 177.1,
-      "views_per_hour": 1476531,
-      "momentum": 6.253,
+      "age_hours": 183.3,
+      "views_per_hour": 1426420,
+      "momentum": 6.238,
       "url": "https://www.youtube.com/watch?v=8nBt2YVMRr0",
       "region": "IN",
       "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
-      "id": "JUGENldbyPA",
-      "title": "Gilla VR with VIEWERS!",
-      "channel": "brdy",
-      "channel_id": "UCARVK2bz08RLTlVTyD9bu4Q",
-      "thumbnail": "https://i.ytimg.com/vi/JUGENldbyPA/mqdefault.jpg",
-      "published_at": "2026-12-27T19:38:48Z",
-      "category_id": "20",
-      "views": 3264522,
-      "likes": 8965,
-      "comments": 28,
-      "age_hours": 2.0,
-      "views_per_hour": 1597068,
-      "momentum": 6.238,
-      "url": "https://www.youtube.com/watch?v=JUGENldbyPA",
+      "id": "GYgYqnsIUnU",
+      "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
+      "channel": "Dil Raju",
+      "channel_id": "UCR-uD130PlXKww_J2Q63CMg",
+      "thumbnail": "https://i.ytimg.com/vi/GYgYqnsIUnU/mqdefault.jpg",
+      "published_at": "2026-12-27T08:05:01Z",
+      "category_id": "24",
+      "views": 15766587,
+      "likes": 273558,
+      "comments": 27267,
+      "age_hours": 19.8,
+      "views_per_hour": 795010,
+      "momentum": 6.207,
+      "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
       "region": "US",
-      "category": "Gaming",
+      "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
-      "id": "PtR9lSJ633U",
-      "title": "Два типа владельцев ноутбуков:",
-      "channel": "i11ushenka",
-      "channel_id": "UCDDZOBAdDlPbUA4z42r_wvw",
-      "thumbnail": "https://i.ytimg.com/vi/PtR9lSJ633U/mqdefault.jpg",
-      "published_at": "2026-12-27T09:02:42Z",
-      "category_id": "22",
-      "views": 2453462,
-      "likes": 199150,
-      "comments": 2085,
-      "age_hours": 12.6,
-      "views_per_hour": 193991,
-      "momentum": 6.191,
-      "url": "https://www.youtube.com/watch?v=PtR9lSJ633U",
-      "region": "DE",
-      "category": "People & Blogs",
+      "id": "TAgZn_zQCq0",
+      "title": "Holy Comeback 🥶🥶",
+      "channel": "Speededitshorts",
+      "channel_id": "UCNx3YwJ63XQljP6KgJ_94jw",
+      "thumbnail": "https://i.ytimg.com/vi/TAgZn_zQCq0/mqdefault.jpg",
+      "published_at": "2026-12-25T17:17:58Z",
+      "category_id": "24",
+      "views": 36878191,
+      "likes": 1000049,
+      "comments": 3452,
+      "age_hours": 58.6,
+      "views_per_hour": 629147,
+      "momentum": 6.119,
+      "url": "https://www.youtube.com/watch?v=TAgZn_zQCq0",
+      "region": "US",
+      "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
@@ -3631,14 +3591,14 @@
       "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/mqdefault.jpg",
       "published_at": "2026-12-26T07:59:20Z",
       "category_id": "20",
-      "views": 10303876,
-      "likes": 290800,
-      "comments": 84387,
-      "age_hours": 37.7,
-      "views_per_hour": 273299,
-      "momentum": 6.189,
+      "views": 10669020,
+      "likes": 295569,
+      "comments": 85647,
+      "age_hours": 43.9,
+      "views_per_hour": 242880,
+      "momentum": 6.116,
       "url": "https://www.youtube.com/watch?v=7xflJplL4No",
-      "region": "US",
+      "region": "CA",
       "category": "Gaming",
       "_detected_lang": "en"
     },
@@ -3650,53 +3610,15 @@
       "thumbnail": "https://i.ytimg.com/vi/ZUmMU4XMf58/mqdefault.jpg",
       "published_at": "2026-12-25T16:35:35Z",
       "category_id": "23",
-      "views": 66771080,
-      "likes": 277668,
-      "comments": 2458,
-      "age_hours": 53.1,
-      "views_per_hour": 1257511,
-      "momentum": 6.152,
+      "views": 67978055,
+      "likes": 281218,
+      "comments": 2492,
+      "age_hours": 59.3,
+      "views_per_hour": 1145905,
+      "momentum": 6.112,
       "url": "https://www.youtube.com/watch?v=ZUmMU4XMf58",
       "region": "US",
       "category": "Comedy",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "TAgZn_zQCq0",
-      "title": "Holy Comeback 🥶🥶",
-      "channel": "Speededitshorts",
-      "channel_id": "UCNx3YwJ63XQljP6KgJ_94jw",
-      "thumbnail": "https://i.ytimg.com/vi/TAgZn_zQCq0/mqdefault.jpg",
-      "published_at": "2026-12-25T17:17:58Z",
-      "category_id": "24",
-      "views": 35101414,
-      "likes": 946045,
-      "comments": 3262,
-      "age_hours": 52.4,
-      "views_per_hour": 669984,
-      "momentum": 6.146,
-      "url": "https://www.youtube.com/watch?v=TAgZn_zQCq0",
-      "region": "US",
-      "category": "Entertainment",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "2Imr0YUDJWs",
-      "title": "Building a Unique Modern Wooden Chair | Creative Woodworking DIY Project (68)",
-      "channel": "M&M ASMR ",
-      "channel_id": "UCtsWiooZE1ENiYE0tBsQo2w",
-      "thumbnail": "https://i.ytimg.com/vi/2Imr0YUDJWs/mqdefault.jpg",
-      "published_at": "2026-12-26T09:10:42Z",
-      "category_id": "24",
-      "views": 45174600,
-      "likes": 148480,
-      "comments": 201,
-      "age_hours": 36.5,
-      "views_per_hour": 1237198,
-      "momentum": 6.133,
-      "url": "https://www.youtube.com/watch?v=2Imr0YUDJWs",
-      "region": "IN",
-      "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
@@ -3707,15 +3629,34 @@
       "thumbnail": "https://i.ytimg.com/vi/P3YSgdR23hc/mqdefault.jpg",
       "published_at": "2026-12-23T17:06:29Z",
       "category_id": "22",
-      "views": 117182925,
-      "likes": 461818,
-      "comments": 725,
-      "age_hours": 100.6,
-      "views_per_hour": 1165021,
-      "momentum": 6.115,
+      "views": 117668766,
+      "likes": 463706,
+      "comments": 727,
+      "age_hours": 106.8,
+      "views_per_hour": 1101678,
+      "momentum": 6.09,
       "url": "https://www.youtube.com/watch?v=P3YSgdR23hc",
       "region": "BR",
       "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "2Imr0YUDJWs",
+      "title": "Building a Unique Modern Wooden Chair | Creative Woodworking DIY Project (68)",
+      "channel": "M&M ASMR ",
+      "channel_id": "UCtsWiooZE1ENiYE0tBsQo2w",
+      "thumbnail": "https://i.ytimg.com/vi/2Imr0YUDJWs/mqdefault.jpg",
+      "published_at": "2026-12-26T09:10:42Z",
+      "category_id": "24",
+      "views": 45192222,
+      "likes": 148581,
+      "comments": 201,
+      "age_hours": 42.7,
+      "views_per_hour": 1057422,
+      "momentum": 6.064,
+      "url": "https://www.youtube.com/watch?v=2Imr0YUDJWs",
+      "region": "IN",
+      "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
@@ -3726,53 +3667,72 @@
       "thumbnail": "https://i.ytimg.com/vi/JIdraoUlG38/mqdefault.jpg",
       "published_at": "2026-12-25T22:56:05Z",
       "category_id": "22",
-      "views": 38678751,
-      "likes": 523668,
-      "comments": 7054,
-      "age_hours": 46.8,
-      "views_per_hour": 827244,
-      "momentum": 6.089,
+      "views": 39186157,
+      "likes": 530890,
+      "comments": 7139,
+      "age_hours": 53.0,
+      "views_per_hour": 739627,
+      "momentum": 6.039,
       "url": "https://www.youtube.com/watch?v=JIdraoUlG38",
       "region": "US",
       "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
-      "id": "ELAJwRwY7G0",
-      "title": "PANCAKE!!",
-      "channel": "THE VRISM A FUN",
-      "channel_id": "UCd6Sn9ifqiPdzKP_bGEkCig",
-      "thumbnail": "https://i.ytimg.com/vi/ELAJwRwY7G0/mqdefault.jpg",
-      "published_at": "2026-12-26T05:04:37Z",
+      "id": "PtR9lSJ633U",
+      "title": "Два типа владельцев ноутбуков:",
+      "channel": "i11ushenka",
+      "channel_id": "UCDDZOBAdDlPbUA4z42r_wvw",
+      "thumbnail": "https://i.ytimg.com/vi/PtR9lSJ633U/mqdefault.jpg",
+      "published_at": "2026-12-27T09:02:42Z",
       "category_id": "22",
-      "views": 44663475,
-      "likes": 128544,
-      "comments": 146,
-      "age_hours": 40.6,
-      "views_per_hour": 1099678,
-      "momentum": 6.076,
-      "url": "https://www.youtube.com/watch?v=ELAJwRwY7G0",
-      "region": "IN",
+      "views": 2832717,
+      "likes": 222283,
+      "comments": 2279,
+      "age_hours": 18.9,
+      "views_per_hour": 150104,
+      "momentum": 6.03,
+      "url": "https://www.youtube.com/watch?v=PtR9lSJ633U",
+      "region": "DE",
       "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
-      "id": "xPqcr99QWmg",
-      "title": "😱Wait for the Look🤌🏻❤️#haircut #haircolor #shorts #trending  #hairstyle #hair #viral #reels #yt",
-      "channel": "Abhishek Harswal ",
-      "channel_id": "UCQCIlPPBEW9xUQMQwjpCOwA",
-      "thumbnail": "https://i.ytimg.com/vi/xPqcr99QWmg/mqdefault.jpg",
-      "published_at": "2026-12-27T04:51:48Z",
-      "category_id": "27",
-      "views": 16964803,
-      "likes": 100006,
-      "comments": 555,
-      "age_hours": 16.8,
-      "views_per_hour": 1008091,
-      "momentum": 6.076,
-      "url": "https://www.youtube.com/watch?v=xPqcr99QWmg",
+      "id": "O7pX3qPqk6E",
+      "title": "Asking Thor for a picture be like..",
+      "channel": "MrBeast Clips",
+      "channel_id": "UCMSRW6Op77nGtl8pVZI12DQ",
+      "thumbnail": "https://i.ytimg.com/vi/O7pX3qPqk6E/mqdefault.jpg",
+      "published_at": "2026-12-25T13:00:04Z",
+      "category_id": "22",
+      "views": 35304408,
+      "likes": 815649,
+      "comments": 7819,
+      "age_hours": 62.9,
+      "views_per_hour": 561149,
+      "momentum": 6.027,
+      "url": "https://www.youtube.com/watch?v=O7pX3qPqk6E",
+      "region": "US",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "nHggrW184aM",
+      "title": "The pup had to swim back twice — baby elephant dunked him, and mama elephant did it again😂#funny",
+      "channel": "Laughter YMH",
+      "channel_id": "UCwEAR05IkSxap0O7kft1Kog",
+      "thumbnail": "https://i.ytimg.com/vi/nHggrW184aM/mqdefault.jpg",
+      "published_at": "2026-12-26T02:10:21Z",
+      "category_id": "22",
+      "views": 40766216,
+      "likes": 377889,
+      "comments": 1556,
+      "age_hours": 49.7,
+      "views_per_hour": 819522,
+      "momentum": 6.025,
+      "url": "https://www.youtube.com/watch?v=nHggrW184aM",
       "region": "IN",
-      "category": "Education",
+      "category": "People & Blogs",
       "_detected_lang": "en"
     }
   ]
