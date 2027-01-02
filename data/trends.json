@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:04:29.913372+00:00",
+  "generated_at": "2027-01-02T12:48:10.723354+00:00",
   "regions": [
     "US",
     "GB",
@@ -40,236 +40,274 @@
     }
   ],
   "stats": {
-    "total_videos": 453,
+    "total_videos": 447,
     "total_topics": 18,
     "total_themes": 4,
     "total_searches": 12,
     "by_category": {
-      "Entertainment": 117,
-      "People & Blogs": 152,
-      "Other": 53,
-      "Comedy": 17,
-      "Education": 12,
+      "Entertainment": 114,
+      "People & Blogs": 156,
+      "Other": 49,
+      "Comedy": 14,
       "Science & Tech": 16,
-      "Gaming": 76,
-      "Howto & Style": 10
+      "Education": 12,
+      "Gaming": 77,
+      "Howto & Style": 9
     }
   },
   "emerging_themes": [
     {
       "phrase": "happy year",
-      "video_count": 29,
-      "channel_count": 29,
+      "video_count": 30,
+      "channel_count": 30,
       "total_channels_seen": 30,
-      "uploads_per_hour": 2.42,
+      "uploads_per_hour": 2.5,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "9oqUdq3NgCc",
-          "title": "💫Happy year💜 dear🫵🏻 Army 👀",
-          "channel": "@Annie-k3k💫💫",
-          "channel_id": "UCjV-37BCvCsaAmx0RS9jJ6Q",
-          "subscribers": 432,
-          "thumbnail": "https://i.ytimg.com/vi/9oqUdq3NgCc/mqdefault.jpg",
-          "published_at": "2027-01-02T04:03:45Z",
-          "url": "https://www.youtube.com/watch?v=9oqUdq3NgCc"
+          "id": "djBz0vCry3Q",
+          "title": "Dil debo naya sal me #happy #New #year #trending #khortha #song",
+          "channel": "Sanjay Mehta vlog",
+          "channel_id": "UCqCQMR7-ZqplRcCK6HliLww",
+          "subscribers": 489,
+          "thumbnail": "https://i.ytimg.com/vi/djBz0vCry3Q/mqdefault.jpg",
+          "published_at": "2027-01-02T12:46:29Z",
+          "url": "https://www.youtube.com/watch?v=djBz0vCry3Q"
         },
         {
-          "id": "HA4IBanIJk4",
-          "title": "happy year 🌻🎈🎈😁😊💐🌷🌹🌺🌼",
-          "channel": "Saurabh Sonkar",
-          "channel_id": "UCr9UvXqh7J7VfVBtLunZuGg",
-          "subscribers": 25,
-          "thumbnail": "https://i.ytimg.com/vi/HA4IBanIJk4/mqdefault.jpg",
-          "published_at": "2027-01-02T04:03:41Z",
-          "url": "https://www.youtube.com/watch?v=HA4IBanIJk4"
+          "id": "i9VnxaQS94Q",
+          "title": "#happy #new #year 2027 🎇🎊💥😅😎 #1million #views #viralvideo ...",
+          "channel": "sonu india vloger 02",
+          "channel_id": "UCyZ8MWmyGRdAkJlWnpDlN6w",
+          "subscribers": 34,
+          "thumbnail": "https://i.ytimg.com/vi/i9VnxaQS94Q/mqdefault.jpg",
+          "published_at": "2027-01-02T12:44:44Z",
+          "url": "https://www.youtube.com/watch?v=i9VnxaQS94Q"
         },
         {
-          "id": "GtXO4QqwEoc",
-          "title": "Happy New Happy year",
-          "channel": "Tumpa mondal",
-          "channel_id": "UCCIaEpXC1QWJev04lQpSfqw",
-          "subscribers": 23,
-          "thumbnail": "https://i.ytimg.com/vi/GtXO4QqwEoc/mqdefault.jpg",
-          "published_at": "2027-01-02T04:01:50Z",
-          "url": "https://www.youtube.com/watch?v=GtXO4QqwEoc"
+          "id": "mf16thwFVOc",
+          "title": "happy happy year...🎉🎉",
+          "channel": "Nusaiba's World ",
+          "channel_id": "UCNfNC2E67OrmXEuYfdHP0ZQ",
+          "subscribers": 768,
+          "thumbnail": "https://i.ytimg.com/vi/mf16thwFVOc/mqdefault.jpg",
+          "published_at": "2027-01-02T12:43:57Z",
+          "url": "https://www.youtube.com/watch?v=mf16thwFVOc"
         },
         {
-          "id": "Z2oSzNXka6I",
-          "title": "#Happy #New #year ✨#shortvideosshortvideos",
-          "channel": "Tinkal Suryawanshi ",
-          "channel_id": "UCyvkIldyTIJYSA8I-Ee71pQ",
-          "subscribers": 13,
-          "thumbnail": "https://i.ytimg.com/vi/Z2oSzNXka6I/mqdefault.jpg",
-          "published_at": "2027-01-02T04:00:24Z",
-          "url": "https://www.youtube.com/watch?v=Z2oSzNXka6I"
+          "id": "JEa7SThdIMw",
+          "title": "happy happy year😉🙂🙂😙🙂😙😎😆😎😎😆",
+          "channel": "Gourav Mukherjee",
+          "channel_id": "UCrtvGyE6WO4jCJSRqwukpDw",
+          "subscribers": 9,
+          "thumbnail": "https://i.ytimg.com/vi/JEa7SThdIMw/mqdefault.jpg",
+          "published_at": "2027-01-02T12:42:09Z",
+          "url": "https://www.youtube.com/watch?v=JEa7SThdIMw"
         }
       ],
       "first_detected_at": "2027-01-01T22:59:57.050632+00:00",
-      "last_seen_at": "2027-01-02T04:04:29.913372+00:00"
+      "last_seen_at": "2027-01-02T12:48:10.723354+00:00"
     },
     {
       "phrase": "ahsoka season",
-      "video_count": 29,
-      "channel_count": 25,
-      "total_channels_seen": 26,
-      "uploads_per_hour": 2.08,
+      "video_count": 30,
+      "channel_count": 30,
+      "total_channels_seen": 30,
+      "uploads_per_hour": 2.5,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "qaQ3Pbo1TgE",
-          "title": "Ahsoka Season 1 Recap | The Long Way Home",
-          "channel": "The Recap Crow",
-          "channel_id": "UCz__vGwLAIiuaT9KBj89AaA",
-          "subscribers": 1,
-          "thumbnail": "https://i.ytimg.com/vi/qaQ3Pbo1TgE/mqdefault.jpg",
-          "published_at": "2027-01-02T04:00:32Z",
-          "url": "https://www.youtube.com/watch?v=qaQ3Pbo1TgE"
+          "id": "dYmF0Tf-xLY",
+          "title": "Is Ahsoka Really Rebels Season 5? Dave Filoni Says No",
+          "channel": "Bill ASMR",
+          "channel_id": "UCL_7uTq9_DNxVnjjHJzGg4w",
+          "subscribers": 6490,
+          "thumbnail": "https://i.ytimg.com/vi/dYmF0Tf-xLY/mqdefault.jpg",
+          "published_at": "2027-01-02T12:40:11Z",
+          "url": "https://www.youtube.com/watch?v=dYmF0Tf-xLY"
         },
         {
-          "id": "TXqU8GKKmjk",
-          "title": "AHSOKA SEASON 2 TRAILER REACTION! 🤯",
-          "channel": "Geekly Goods",
-          "channel_id": "UClrR_Wi38yRBucYJYe8tb1g",
-          "subscribers": 49200,
-          "thumbnail": "https://i.ytimg.com/vi/TXqU8GKKmjk/mqdefault.jpg",
-          "published_at": "2027-01-02T03:45:37Z",
-          "url": "https://www.youtube.com/watch?v=TXqU8GKKmjk"
+          "id": "GjaydoG8AhU",
+          "title": "5 Things You Missed in the Ahsoka Season 2 Trailer! 👀 #StarWars",
+          "channel": "The Geek Outpost",
+          "channel_id": "UCoFMNSbC3PeTbq445rskpxA",
+          "subscribers": 188,
+          "thumbnail": "https://i.ytimg.com/vi/GjaydoG8AhU/mqdefault.jpg",
+          "published_at": "2027-01-02T12:35:06Z",
+          "url": "https://www.youtube.com/watch?v=GjaydoG8AhU"
         },
         {
-          "id": "dGfNfbFKwKY",
-          "title": "Ahsoka Season 2 OFFICIAL TRAILER REACTION",
-          "channel": "John Michael",
-          "channel_id": "UC4CzvU6UBOOpIf1h6PKv1rQ",
-          "subscribers": 2,
-          "thumbnail": "https://i.ytimg.com/vi/dGfNfbFKwKY/mqdefault.jpg",
-          "published_at": "2027-01-02T03:39:25Z",
-          "url": "https://www.youtube.com/watch?v=dGfNfbFKwKY"
+          "id": "9SGcUUQRQAc",
+          "title": "☠️ Ahsoka Season 2 Trailer Explained – Mortis Gods, Thrawn&#39;s New Weapon &amp; All Hidden Details!",
+          "channel": "RanaJi REVIEW",
+          "channel_id": "UCWgntAc_qoBCsKPM9Fu7KCg",
+          "subscribers": 26500,
+          "thumbnail": "https://i.ytimg.com/vi/9SGcUUQRQAc/mqdefault.jpg",
+          "published_at": "2027-01-02T12:32:33Z",
+          "url": "https://www.youtube.com/watch?v=9SGcUUQRQAc"
         },
         {
-          "id": "GKyQWOcmvSk",
-          "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN #shorts",
-          "channel": "Clips4you",
-          "channel_id": "UCa9Zai9cYvSUGfcxBwVJgRg",
-          "subscribers": 1,
-          "thumbnail": "https://i.ytimg.com/vi/GKyQWOcmvSk/mqdefault.jpg",
-          "published_at": "2027-01-02T03:17:37Z",
-          "url": "https://www.youtube.com/watch?v=GKyQWOcmvSk"
+          "id": "o6znUYEucvE",
+          "title": "Ahsoka Season 2 Trailer sieht fantastisch aus, aber... I Tombie Reaction",
+          "channel": "Tombie Reacts",
+          "channel_id": "UCYG7QY0os9L7XqNKQdsNkmQ",
+          "subscribers": 5150,
+          "thumbnail": "https://i.ytimg.com/vi/o6znUYEucvE/mqdefault.jpg",
+          "published_at": "2027-01-02T12:30:15Z",
+          "url": "https://www.youtube.com/watch?v=o6znUYEucvE"
         }
       ],
       "first_detected_at": "2027-01-01T22:59:57.050632+00:00",
-      "last_seen_at": "2027-01-02T04:04:29.913372+00:00"
+      "last_seen_at": "2027-01-02T12:48:10.723354+00:00"
     },
     {
       "phrase": "iphone pro max",
-      "video_count": 26,
-      "channel_count": 25,
-      "total_channels_seen": 27,
-      "uploads_per_hour": 2.08,
+      "video_count": 29,
+      "channel_count": 28,
+      "total_channels_seen": 29,
+      "uploads_per_hour": 2.33,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "rNtTaiB1LbA",
-          "title": "iPhone 16 Pro Max Black: плёнка, стекло и защита камер #Shorts",
-          "channel": "zetzet_ru",
-          "channel_id": "UCnz8B8m3wuVDcZWZhjye7fg",
-          "subscribers": 63400,
-          "thumbnail": "https://i.ytimg.com/vi/rNtTaiB1LbA/mqdefault.jpg",
-          "published_at": "2027-01-02T03:57:58Z",
-          "url": "https://www.youtube.com/watch?v=rNtTaiB1LbA"
+          "id": "ZOkgzrktFwA",
+          "title": "iPhone 15 Pro Max के 5 ऐसे फैक्ट्स जो आपको हैरान कर देंगे! 😱📱 #iphone",
+          "channel": "𝗙𝝙𝗖𝝩𝝝𝝛𝝞𝗟𝗟𝝙0",
+          "channel_id": "UCG33inXmuaBbPPRvnCgEW0w",
+          "subscribers": 31,
+          "thumbnail": "https://i.ytimg.com/vi/ZOkgzrktFwA/mqdefault.jpg",
+          "published_at": "2027-01-02T12:30:31Z",
+          "url": "https://www.youtube.com/watch?v=ZOkgzrktFwA"
         },
         {
-          "id": "v_rKAiC-Evg",
-          "title": "iPhone 17 Pro Max: матовая антигравийная защита #Shorts",
-          "channel": "zetzet_ru",
-          "channel_id": "UCnz8B8m3wuVDcZWZhjye7fg",
-          "subscribers": 63400,
-          "thumbnail": "https://i.ytimg.com/vi/v_rKAiC-Evg/mqdefault.jpg",
-          "published_at": "2027-01-02T03:57:26Z",
-          "url": "https://www.youtube.com/watch?v=v_rKAiC-Evg"
+          "id": "vSJbXwBwaUQ",
+          "title": "Poco x8 pro max vs iphone16 pro #smartphone",
+          "channel": "Asif Techgyan",
+          "channel_id": "UCwoRn0L6GNpyn928JhVk_9Q",
+          "subscribers": 179,
+          "thumbnail": "https://i.ytimg.com/vi/vSJbXwBwaUQ/mqdefault.jpg",
+          "published_at": "2027-01-02T12:28:36Z",
+          "url": "https://www.youtube.com/watch?v=vSJbXwBwaUQ"
         },
         {
-          "id": "1LZNisPq6cs",
-          "title": "Apple iPhone 18 Pro Max Unboxing…",
-          "channel": "Tech Kid Madhu",
-          "channel_id": "UClc3XAfml0UstzTCWaigD2Q",
-          "subscribers": 37,
-          "thumbnail": "https://i.ytimg.com/vi/1LZNisPq6cs/mqdefault.jpg",
-          "published_at": "2027-01-02T03:49:06Z",
-          "url": "https://www.youtube.com/watch?v=1LZNisPq6cs"
+          "id": "0iDAGIlrup8",
+          "title": "iPhone 18 Pro Max Ringtone  Original |  iPhone 18 Pro Max Ringtone Official | #ringtone #shorts",
+          "channel": "RINZ RINGTONE ",
+          "channel_id": "UCiQBHxnj83kajn2EvO0zwFA",
+          "subscribers": 1730,
+          "thumbnail": "https://i.ytimg.com/vi/0iDAGIlrup8/mqdefault.jpg",
+          "published_at": "2027-01-02T12:25:01Z",
+          "url": "https://www.youtube.com/watch?v=0iDAGIlrup8"
         },
         {
-          "id": "F26YF2mWMHc",
-          "title": "iPhone 18 Pro Max unboxing,worth the hype or not? #iphone #unboxing #instagram #viral #trending #fy",
-          "channel": "Shinoy Bansal",
-          "channel_id": "UCEBg6P_0wKscgK0Lpvx2vNQ",
-          "subscribers": 98,
-          "thumbnail": "https://i.ytimg.com/vi/F26YF2mWMHc/mqdefault.jpg",
-          "published_at": "2027-01-02T03:45:50Z",
-          "url": "https://www.youtube.com/watch?v=F26YF2mWMHc"
+          "id": "ClpS093orkA",
+          "title": "⚡🚀 POCO F9 ULTRA vs IPHONE 17 PRO MAX BATTERY TEST!!",
+          "channel": "TECH CNR",
+          "channel_id": "UCsriea-XLVQd9hOGNQFIcjQ",
+          "subscribers": 127000,
+          "thumbnail": "https://i.ytimg.com/vi/ClpS093orkA/mqdefault.jpg",
+          "published_at": "2027-01-02T12:23:45Z",
+          "url": "https://www.youtube.com/watch?v=ClpS093orkA"
         }
       ],
       "first_detected_at": "2026-12-31T22:57:31.197384+00:00",
-      "last_seen_at": "2027-01-02T04:04:29.913372+00:00"
+      "last_seen_at": "2027-01-02T12:48:10.723354+00:00"
     },
     {
-      "phrase": "brasileirão smartphone shorts",
-      "video_count": 10,
-      "channel_count": 6,
-      "total_channels_seen": 6,
-      "uploads_per_hour": 0.5,
+      "phrase": "year gift",
+      "video_count": 27,
+      "channel_count": 27,
+      "total_channels_seen": 30,
+      "uploads_per_hour": 2.25,
       "window_hours": 12,
       "example_videos": [
         {
-          "id": "528nYsjJv1o",
-          "title": "New Iphone 18 pro max chekthis out🔥#brazilian #brasileirão #smartphone#shorts #shortsfeed #short",
-          "channel": "Shivam_DailySuprize ",
-          "channel_id": "UCxQKdQa_JtOh3M8ePXFV5XQ",
-          "subscribers": 5540,
-          "thumbnail": "https://i.ytimg.com/vi/528nYsjJv1o/mqdefault.jpg",
-          "published_at": "2027-01-02T02:16:33Z",
-          "url": "https://www.youtube.com/watch?v=528nYsjJv1o"
+          "id": "gK5WZsft0Iw",
+          "title": "Gullu Ka New Year Gift 🎁😸 #shorts #minivlog #trending #funny #vlog #cat #cats",
+          "channel": "PRO ADVENTURE",
+          "channel_id": "UC1Qs5A_1GYvAnTglWYzU9eg",
+          "subscribers": 6390,
+          "thumbnail": "https://i.ytimg.com/vi/gK5WZsft0Iw/mqdefault.jpg",
+          "published_at": "2027-01-02T12:30:40Z",
+          "url": "https://www.youtube.com/watch?v=gK5WZsft0Iw"
         },
         {
-          "id": "AhH5F2oFu3A",
-          "title": "E se todo brasileiro desligasse o celular por um dia? #shorts",
-          "channel": "E Se Todo Mundo",
-          "channel_id": "UCZlRIXtWmd-LlZXN3gpyinQ",
-          "subscribers": 19,
-          "thumbnail": "https://i.ytimg.com/vi/AhH5F2oFu3A/mqdefault.jpg",
-          "published_at": "2027-01-01T22:00:12Z",
-          "url": "https://www.youtube.com/watch?v=AhH5F2oFu3A"
+          "id": "WKMai2rkwoM",
+          "title": "3 Creative New Year Gift Ideas Your Friends Will Love #shorts #viralshorts #diy #papercraft #viral",
+          "channel": "MT shorts ",
+          "channel_id": "UCNivqUunsSxY2pyrKyA-PNg",
+          "subscribers": 92100,
+          "thumbnail": "https://i.ytimg.com/vi/WKMai2rkwoM/mqdefault.jpg",
+          "published_at": "2027-01-02T12:30:14Z",
+          "url": "https://www.youtube.com/watch?v=WKMai2rkwoM"
         },
         {
-          "id": "lNTnFinisGQ",
-          "title": "new video iphone 17pro checkout this 🔥#brasileirao #brazilian #shorts #smartphone #shortsfeed",
-          "channel": "Brazilian_gril_315",
-          "channel_id": "UCLC0C0fL9ebIg_LVxq4hZkw",
-          "subscribers": 22200,
-          "thumbnail": "https://i.ytimg.com/vi/lNTnFinisGQ/mqdefault.jpg",
-          "published_at": "2027-01-01T21:30:37Z",
-          "url": "https://www.youtube.com/watch?v=lNTnFinisGQ"
+          "id": "FOTQrWwQUS0",
+          "title": "Siddharth Bhai ने दिया New Year Gift लेकिन भड़क गए | 😂😂 || SKY VLOGS ||",
+          "channel": "SKY Vlogs",
+          "channel_id": "UCakgC2wzlVATOcEpgHyC2OQ",
+          "subscribers": 1310,
+          "thumbnail": "https://i.ytimg.com/vi/FOTQrWwQUS0/mqdefault.jpg",
+          "published_at": "2027-01-02T12:30:10Z",
+          "url": "https://www.youtube.com/watch?v=FOTQrWwQUS0"
         },
         {
-          "id": "tHqVyuED1eU",
-          "title": "new video iphone 17pro checkout this 🔥#brasileirão #brazilian #shorts #smartphone #shortsfeed",
-          "channel": "Brazilian_gril_315",
-          "channel_id": "UCLC0C0fL9ebIg_LVxq4hZkw",
-          "subscribers": 22200,
-          "thumbnail": "https://i.ytimg.com/vi/tHqVyuED1eU/mqdefault.jpg",
-          "published_at": "2027-01-01T19:21:38Z",
-          "url": "https://www.youtube.com/watch?v=tHqVyuED1eU"
+          "id": "Ik5MNrs8IWg",
+          "title": "New Year gift mein puppy mil gaya🐶✨Meesho unboxing bhi | Day 54 Mini Vlog #shorts",
+          "channel": "Vlogs with DD",
+          "channel_id": "UCiWPpRzDtNdD9HPOCe62nWQ",
+          "subscribers": 53,
+          "thumbnail": "https://i.ytimg.com/vi/Ik5MNrs8IWg/mqdefault.jpg",
+          "published_at": "2027-01-02T12:25:51Z",
+          "url": "https://www.youtube.com/watch?v=Ik5MNrs8IWg"
         }
       ],
-      "first_detected_at": "2027-01-01T14:11:18.462294+00:00",
-      "last_seen_at": "2027-01-02T04:04:29.913372+00:00"
+      "first_detected_at": "2027-01-02T12:48:10.723354+00:00",
+      "last_seen_at": "2027-01-02T12:48:10.723354+00:00"
     }
   ],
   "topics": [
     {
+      "phrase": "year",
+      "video_count": 10,
+      "momentum": 53.81,
+      "regions": [
+        "IN"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "lq0ZNiwGmd4",
+          "title": "New year gift for sister 🥹❤️ | #shorts #minivlog",
+          "channel": "The Roamer Amit",
+          "thumbnail": "https://i.ytimg.com/vi/lq0ZNiwGmd4/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=lq0ZNiwGmd4",
+          "views": 20806319,
+          "age_hours": 22.9
+        },
+        {
+          "id": "5_sWP62Ww6I",
+          "title": "Kiska New Year gift jyada achcha tha🥰? #apachho #siblings #relatable #trendingshorts #newyear",
+          "channel": "Apachho Singh",
+          "thumbnail": "https://i.ytimg.com/vi/5_sWP62Ww6I/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=5_sWP62Ww6I",
+          "views": 16667876,
+          "age_hours": 26.7
+        },
+        {
+          "id": "z7o9PyMp4ok",
+          "title": "Happy new year 😂 #anandraja #comedy #funny #happynewyear",
+          "channel": "Anand raja official",
+          "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
+          "views": 13938791,
+          "age_hours": 33.2
+        }
+      ]
+    },
+    {
       "phrase": "novo",
       "video_count": 10,
-      "momentum": 45.53,
+      "momentum": 44.87,
       "regions": [
         "BR"
       ],
@@ -281,8 +319,8 @@
           "channel": "oCastrin",
           "thumbnail": "https://i.ytimg.com/vi/Opu2GDrlfM8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Opu2GDrlfM8",
-          "views": 11468289,
-          "age_hours": 53.0
+          "views": 11594753,
+          "age_hours": 61.7
         },
         {
           "id": "ZCO296kjbq8",
@@ -290,8 +328,8 @@
           "channel": "Bia Amaral",
           "thumbnail": "https://i.ytimg.com/vi/ZCO296kjbq8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=ZCO296kjbq8",
-          "views": 5219810,
-          "age_hours": 61.1
+          "views": 5253359,
+          "age_hours": 69.8
         },
         {
           "id": "xqUMgLGBn7s",
@@ -299,53 +337,15 @@
           "channel": "Jaque Lemos",
           "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-          "views": 3459845,
-          "age_hours": 30.9
-        }
-      ]
-    },
-    {
-      "phrase": "year",
-      "video_count": 7,
-      "momentum": 38.04,
-      "regions": [
-        "IN"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "q0YITRxq5_A",
-          "title": "New year special❤️🎂|SimranMakhija| #shorts #school #schoollife #comedy #funny #viral #trending #yt",
-          "channel": "Simran Makhija",
-          "thumbnail": "https://i.ytimg.com/vi/q0YITRxq5_A/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=q0YITRxq5_A",
-          "views": 24739861,
-          "age_hours": 28.3
-        },
-        {
-          "id": "z7o9PyMp4ok",
-          "title": "Happy new year 😂 #anandraja #comedy #funny #happynewyear",
-          "channel": "Anand raja official",
-          "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
-          "views": 12265111,
-          "age_hours": 24.5
-        },
-        {
-          "id": "d_w-1gfhlV0",
-          "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
-          "channel": "Curious Of Explain",
-          "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
-          "views": 22891631,
-          "age_hours": 47.0
+          "views": 3706853,
+          "age_hours": 39.7
         }
       ]
     },
     {
       "phrase": "silvester",
-      "video_count": 8,
-      "momentum": 35.0,
+      "video_count": 7,
+      "momentum": 29.88,
       "regions": [
         "DE"
       ],
@@ -357,8 +357,8 @@
           "channel": "Mamiversum",
           "thumbnail": "https://i.ytimg.com/vi/mZ0B5hXiB3g/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=mZ0B5hXiB3g",
-          "views": 2459393,
-          "age_hours": 35.1
+          "views": 2491064,
+          "age_hours": 43.8
         },
         {
           "id": "XzE0GJNU6k0",
@@ -366,100 +366,24 @@
           "channel": "TypischCalvin",
           "thumbnail": "https://i.ytimg.com/vi/XzE0GJNU6k0/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=XzE0GJNU6k0",
-          "views": 1740158,
-          "age_hours": 35.9
+          "views": 1770948,
+          "age_hours": 44.7
         },
         {
-          "id": "sm1c6uvi-uk",
-          "title": "Seid mal ehrlich! Wie verbringt ihr euer Silvester? 🤍 #silvester",
-          "channel": "yvonnedilauro",
-          "thumbnail": "https://i.ytimg.com/vi/sm1c6uvi-uk/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=sm1c6uvi-uk",
-          "views": 1318176,
-          "age_hours": 61.1
-        }
-      ]
-    },
-    {
-      "phrase": "never",
-      "video_count": 5,
-      "momentum": 26.3,
-      "regions": [
-        "US"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "AiECieW4AhQ",
-          "title": "iShowSpeed Never Grew Too Old For Grandma❤️‍🩹💯",
-          "channel": "ViralSprint",
-          "thumbnail": "https://i.ytimg.com/vi/AiECieW4AhQ/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=AiECieW4AhQ",
-          "views": 18112151,
-          "age_hours": 59.7
-        },
-        {
-          "id": "BeeXe7l_puM",
-          "title": "Never Leave Your Shark's Pool Light On 🦈",
-          "channel": "Zuevo",
-          "thumbnail": "https://i.ytimg.com/vi/BeeXe7l_puM/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=BeeXe7l_puM",
-          "views": 9816139,
-          "age_hours": 27.8
-        },
-        {
-          "id": "8F6nPDHteLc",
-          "title": "Do this to never get your bag stolen 👀",
-          "channel": "Lockopia",
-          "thumbnail": "https://i.ytimg.com/vi/8F6nPDHteLc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=8F6nPDHteLc",
-          "views": 7886442,
-          "age_hours": 36.9
-        }
-      ]
-    },
-    {
-      "phrase": "christmas",
-      "video_count": 5,
-      "momentum": 23.6,
-      "regions": [
-        "US"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "a6WUqQvzP1A",
-          "title": "If You Missed the SUS Word in This Christmas Song, Check the Comments! 🎄💀",
-          "channel": "Babygoat",
-          "thumbnail": "https://i.ytimg.com/vi/a6WUqQvzP1A/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=a6WUqQvzP1A",
-          "views": 14666876,
-          "age_hours": 54.3
-        },
-        {
-          "id": "NqeaJ9lYqaI",
-          "title": "This Family Pranked The Younger Generation At Christmas Dinner",
-          "channel": "Short Comment",
-          "thumbnail": "https://i.ytimg.com/vi/NqeaJ9lYqaI/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=NqeaJ9lYqaI",
-          "views": 8827555,
-          "age_hours": 78.4
-        },
-        {
-          "id": "gMQ5CxmeATc",
-          "title": "Our CHRiSTMAS HAUL w/ 16 KiDS! 2026 🎁😱",
-          "channel": "Not Enough Nelsons",
-          "thumbnail": "https://i.ytimg.com/vi/gMQ5CxmeATc/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=gMQ5CxmeATc",
-          "views": 607118,
-          "age_hours": 37.4
+          "id": "UsICZUpEAbM",
+          "title": "Wer hat damit gerechnet? 💀😂😂#silvester #chef #vitali #foryou #viral #silvester #comedy #meme",
+          "channel": "Chef",
+          "thumbnail": "https://i.ytimg.com/vi/UsICZUpEAbM/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=UsICZUpEAbM",
+          "views": 1080654,
+          "age_hours": 60.9
         }
       ]
     },
     {
       "phrase": "happy year",
-      "video_count": 3,
-      "momentum": 21.01,
+      "video_count": 4,
+      "momentum": 26.99,
       "regions": [
         "IN"
       ],
@@ -471,8 +395,8 @@
           "channel": "Anand raja official",
           "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
-          "views": 12265111,
-          "age_hours": 24.5
+          "views": 13938791,
+          "age_hours": 33.2
         },
         {
           "id": "d_w-1gfhlV0",
@@ -480,62 +404,176 @@
           "channel": "Curious Of Explain",
           "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
-          "views": 22891631,
-          "age_hours": 47.0
+          "views": 23585200,
+          "age_hours": 55.7
         },
         {
-          "id": "h7mQ1zFxo6M",
-          "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
-          "channel": "Ananta Music World",
-          "thumbnail": "https://i.ytimg.com/vi/h7mQ1zFxo6M/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=h7mQ1zFxo6M",
-          "views": 1971392,
-          "age_hours": 26.4
+          "id": "ZAjWGVtHx6Q",
+          "title": "SR= 2525 ASLAM SINGER ZAMIDAR {मत लगा कर ग़म की story} HAPPY NEW YEAR LETEST 4K AUDIO VIDEO SONG ",
+          "channel": "Aslam Singer Zamidar",
+          "thumbnail": "https://i.ytimg.com/vi/ZAjWGVtHx6Q/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=ZAjWGVtHx6Q",
+          "views": 697760,
+          "age_hours": 33.3
         }
       ]
     },
     {
-      "phrase": "humor",
+      "phrase": "baby",
       "video_count": 4,
-      "momentum": 20.44,
+      "momentum": 24.12,
       "regions": [
-        "BR"
+        "IN"
       ],
-      "lang": "pt",
+      "lang": "en",
       "example_videos": [
         {
-          "id": "xqUMgLGBn7s",
-          "title": "FELIZ ANO NOVO! #humor #jaquelemos #comedia #memes",
-          "channel": "Jaque Lemos",
-          "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-          "views": 3459845,
-          "age_hours": 30.9
+          "id": "HpenUBlhnys",
+          "title": "Baby Says I Got This, Mommy!❤️👶🏼#baby #funny",
+          "channel": "Lemya Family",
+          "thumbnail": "https://i.ytimg.com/vi/HpenUBlhnys/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=HpenUBlhnys",
+          "views": 47308473,
+          "age_hours": 23.8
         },
         {
-          "id": "pt1REa9yqfM",
-          "title": "ONDE VÃO PASSAR O ANO NOVO?😹kkk        #shorts #humor",
-          "channel": "Biel Yoshi",
-          "thumbnail": "https://i.ytimg.com/vi/pt1REa9yqfM/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=pt1REa9yqfM",
-          "views": 2967055,
-          "age_hours": 30.1
+          "id": "nHggrW184aM",
+          "title": "The pup had to swim back twice — baby elephant dunked him, and mama elephant did it again😂#funny",
+          "channel": "Laughter YMH",
+          "thumbnail": "https://i.ytimg.com/vi/nHggrW184aM/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=nHggrW184aM",
+          "views": 142978217,
+          "age_hours": 178.6
         },
         {
-          "id": "w7A8TckEJCk",
-          "title": "Pode entrar o cachorro não morde 😂😂😂😂#humor #memes #engraçados",
-          "channel": "SGD TV",
-          "thumbnail": "https://i.ytimg.com/vi/w7A8TckEJCk/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=w7A8TckEJCk",
-          "views": 2996780,
-          "age_hours": 36.1
+          "id": "31p5JYEndRY",
+          "title": "Wait 😍 #comedy #trolllife #funny #troll #fun #cutebaby #baby #newcomedy #love #jokes",
+          "channel": "Comedian Rubel ",
+          "thumbnail": "https://i.ytimg.com/vi/31p5JYEndRY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=31p5JYEndRY",
+          "views": 26177328,
+          "age_hours": 28.2
+        }
+      ]
+    },
+    {
+      "phrase": "year gift",
+      "video_count": 3,
+      "momentum": 22.55,
+      "regions": [
+        "IN"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "lq0ZNiwGmd4",
+          "title": "New year gift for sister 🥹❤️ | #shorts #minivlog",
+          "channel": "The Roamer Amit",
+          "thumbnail": "https://i.ytimg.com/vi/lq0ZNiwGmd4/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=lq0ZNiwGmd4",
+          "views": 20806319,
+          "age_hours": 22.9
+        },
+        {
+          "id": "5_sWP62Ww6I",
+          "title": "Kiska New Year gift jyada achcha tha🥰? #apachho #siblings #relatable #trendingshorts #newyear",
+          "channel": "Apachho Singh",
+          "thumbnail": "https://i.ytimg.com/vi/5_sWP62Ww6I/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=5_sWP62Ww6I",
+          "views": 16667876,
+          "age_hours": 26.7
+        },
+        {
+          "id": "d_w-1gfhlV0",
+          "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
+          "channel": "Curious Of Explain",
+          "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
+          "views": 23585200,
+          "age_hours": 55.7
+        }
+      ]
+    },
+    {
+      "phrase": "christmas",
+      "video_count": 5,
+      "momentum": 22.13,
+      "regions": [
+        "US"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "a6WUqQvzP1A",
+          "title": "If You Missed the SUS Word in This Christmas Song, Check the Comments! 🎄💀",
+          "channel": "Babygoat",
+          "thumbnail": "https://i.ytimg.com/vi/a6WUqQvzP1A/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=a6WUqQvzP1A",
+          "views": 14766359,
+          "age_hours": 63.1
+        },
+        {
+          "id": "3Uti9MQkzwY",
+          "title": "Just got an Xbox for Christmas? Do these 2 things 🎄 #xbox #xboxseriess #xboxseriesx #xboxtrick",
+          "channel": "VXY Tech",
+          "thumbnail": "https://i.ytimg.com/vi/3Uti9MQkzwY/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=3Uti9MQkzwY",
+          "views": 1616739,
+          "age_hours": 131.2
+        },
+        {
+          "id": "gMQ5CxmeATc",
+          "title": "Our CHRiSTMAS HAUL w/ 16 KiDS! 2026 🎁😱",
+          "channel": "Not Enough Nelsons",
+          "thumbnail": "https://i.ytimg.com/vi/gMQ5CxmeATc/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=gMQ5CxmeATc",
+          "views": 661554,
+          "age_hours": 46.2
+        }
+      ]
+    },
+    {
+      "phrase": "never",
+      "video_count": 4,
+      "momentum": 20.73,
+      "regions": [
+        "US"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "AiECieW4AhQ",
+          "title": "iShowSpeed Never Grew Too Old For Grandma❤️‍🩹💯",
+          "channel": "ViralSprint",
+          "thumbnail": "https://i.ytimg.com/vi/AiECieW4AhQ/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=AiECieW4AhQ",
+          "views": 18772023,
+          "age_hours": 68.4
+        },
+        {
+          "id": "BeeXe7l_puM",
+          "title": "Never Leave Your Shark's Pool Light On 🦈",
+          "channel": "Zuevo",
+          "thumbnail": "https://i.ytimg.com/vi/BeeXe7l_puM/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=BeeXe7l_puM",
+          "views": 10493678,
+          "age_hours": 36.5
+        },
+        {
+          "id": "OZu20Avw0so",
+          "title": "setup so clean you’d never notice I have two gaming consoles behind the tv 🫣",
+          "channel": "Andrew Maddock",
+          "thumbnail": "https://i.ytimg.com/vi/OZu20Avw0so/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=OZu20Avw0so",
+          "views": 2361173,
+          "age_hours": 93.4
         }
       ]
     },
     {
       "phrase": "memes",
       "video_count": 4,
-      "momentum": 20.24,
+      "momentum": 19.96,
       "regions": [
         "BR"
       ],
@@ -547,8 +585,8 @@
           "channel": "Jaque Lemos",
           "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-          "views": 3459845,
-          "age_hours": 30.9
+          "views": 3706853,
+          "age_hours": 39.7
         },
         {
           "id": "w7A8TckEJCk",
@@ -556,8 +594,8 @@
           "channel": "SGD TV",
           "thumbnail": "https://i.ytimg.com/vi/w7A8TckEJCk/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=w7A8TckEJCk",
-          "views": 2996780,
-          "age_hours": 36.1
+          "views": 3043046,
+          "age_hours": 44.8
         },
         {
           "id": "SYpe_5VuKFU",
@@ -565,91 +603,15 @@
           "channel": "Tio Q Rir",
           "thumbnail": "https://i.ytimg.com/vi/SYpe_5VuKFU/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=SYpe_5VuKFU",
-          "views": 7638891,
-          "age_hours": 103.3
-        }
-      ]
-    },
-    {
-      "phrase": "family",
-      "video_count": 4,
-      "momentum": 19.16,
-      "regions": [
-        "US"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "NqeaJ9lYqaI",
-          "title": "This Family Pranked The Younger Generation At Christmas Dinner",
-          "channel": "Short Comment",
-          "thumbnail": "https://i.ytimg.com/vi/NqeaJ9lYqaI/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=NqeaJ9lYqaI",
-          "views": 8827555,
-          "age_hours": 78.4
-        },
-        {
-          "id": "E1RqBFwgfnA",
-          "title": "The gift that got the whole family going",
-          "channel": "Jacqshorts",
-          "thumbnail": "https://i.ytimg.com/vi/E1RqBFwgfnA/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=E1RqBFwgfnA",
-          "views": 13269469,
-          "age_hours": 60.2
-        },
-        {
-          "id": "Ow7GAtmU11U",
-          "title": "WE'RE HAVING TWINS?! + telling family and friends we're pregnant",
-          "channel": "Montana & Ryan",
-          "thumbnail": "https://i.ytimg.com/vi/Ow7GAtmU11U/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Ow7GAtmU11U",
-          "views": 701674,
-          "age_hours": 104.8
-        }
-      ]
-    },
-    {
-      "phrase": "minecraft",
-      "video_count": 4,
-      "momentum": 18.88,
-      "regions": [
-        "IN"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "b50Al4kKBAo",
-          "title": "Himlands - We Became an UNSTOPPABLE DUO! Minecraft SMP",
-          "channel": "YesSmartyPie",
-          "thumbnail": "https://i.ytimg.com/vi/b50Al4kKBAo/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=b50Al4kKBAo",
-          "views": 1372433,
-          "age_hours": 46.5
-        },
-        {
-          "id": "DiDV0H8aZDo",
-          "title": "5 RAREST Scary Minecraft Mobs in Real Life!",
-          "channel": "Carry Depie",
-          "thumbnail": "https://i.ytimg.com/vi/DiDV0H8aZDo/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=DiDV0H8aZDo",
-          "views": 1298763,
-          "age_hours": 39.1
-        },
-        {
-          "id": "jBgY6qfU8bo",
-          "title": "Carry and Doorbin Become Fat and Got Kicked in Minecraft..",
-          "channel": "Karry Kraft",
-          "thumbnail": "https://i.ytimg.com/vi/jBgY6qfU8bo/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=jBgY6qfU8bo",
-          "views": 454082,
-          "age_hours": 16.4
+          "views": 7698250,
+          "age_hours": 112.0
         }
       ]
     },
     {
       "phrase": "ahsoka",
       "video_count": 4,
-      "momentum": 18.78,
+      "momentum": 17.97,
       "regions": [
         "US"
       ],
@@ -661,8 +623,8 @@
           "channel": "Star Wars",
           "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-          "views": 2954812,
-          "age_hours": 26.3
+          "views": 3212563,
+          "age_hours": 35.1
         },
         {
           "id": "7efluElb2sY",
@@ -670,8 +632,8 @@
           "channel": "Star Wars Theory",
           "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-          "views": 97723,
-          "age_hours": 8.2
+          "views": 140141,
+          "age_hours": 16.9
         },
         {
           "id": "6B40FrfQKXs",
@@ -679,15 +641,15 @@
           "channel": "Emergency Awesome",
           "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-          "views": 39335,
-          "age_hours": 3.1
+          "views": 151410,
+          "age_hours": 11.8
         }
       ]
     },
     {
-      "phrase": "roblox",
-      "video_count": 4,
-      "momentum": 18.6,
+      "phrase": "ao vivo",
+      "video_count": 3,
+      "momentum": 17.22,
       "regions": [
         "BR"
       ],
@@ -697,35 +659,35 @@
           "id": "gJzUgMLFk9g",
           "title": "FS Ao vivo no Roblox!",
           "channel": "Fabricando Sorrisos",
-          "thumbnail": "https://i.ytimg.com/vi/gJzUgMLFk9g/mqdefault.jpg?v=6b38407c",
+          "thumbnail": "https://i.ytimg.com/vi/gJzUgMLFk9g/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=gJzUgMLFk9g",
-          "views": 761112,
-          "age_hours": 3.9
+          "views": 850135,
+          "age_hours": 8.4
         },
         {
-          "id": "tXZKSHf-ixs",
-          "title": "SOBREVIVA NESSA ESCADA DE MONSTROS NO ROBLOX",
-          "channel": "Amy Scarletona",
-          "thumbnail": "https://i.ytimg.com/vi/tXZKSHf-ixs/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=tXZKSHf-ixs",
-          "views": 81918,
-          "age_hours": 5.1
+          "id": "hJHfw0PIKBk",
+          "title": "PRIMEIRA LIVE DO ANO! FINALIZANDO MEUS JOGOS! CRIANDO ALGO NOVO! GROK 5 CHEGOU ? ELGATO AO VIVO",
+          "channel": "EL GATO",
+          "thumbnail": "https://i.ytimg.com/vi/hJHfw0PIKBk/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=hJHfw0PIKBk",
+          "views": 240656,
+          "age_hours": 10.3
         },
         {
-          "id": "VS6MFpXxy64",
-          "title": "Nesta Cidade, Todo Mundo é de MASSINHA… Menos Eu | Animação Roblox",
-          "channel": "Breu Quadrado",
-          "thumbnail": "https://i.ytimg.com/vi/VS6MFpXxy64/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=VS6MFpXxy64",
-          "views": 211667,
-          "age_hours": 8.1
+          "id": "NSHA1AD3xn8",
+          "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+          "channel": "REI DOS HITS",
+          "thumbnail": "https://i.ytimg.com/vi/NSHA1AD3xn8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=NSHA1AD3xn8",
+          "views": 188251,
+          "age_hours": 22.8
         }
       ]
     },
     {
       "phrase": "ahsoka season",
       "video_count": 3,
-      "momentum": 17.94,
+      "momentum": 17.21,
       "regions": [
         "US"
       ],
@@ -737,8 +699,8 @@
           "channel": "Star Wars",
           "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-          "views": 2954812,
-          "age_hours": 26.3
+          "views": 3212563,
+          "age_hours": 35.1
         },
         {
           "id": "7efluElb2sY",
@@ -746,8 +708,8 @@
           "channel": "Star Wars Theory",
           "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-          "views": 97723,
-          "age_hours": 8.2
+          "views": 140141,
+          "age_hours": 16.9
         },
         {
           "id": "6B40FrfQKXs",
@@ -755,91 +717,15 @@
           "channel": "Emergency Awesome",
           "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-          "views": 39335,
-          "age_hours": 3.1
-        }
-      ]
-    },
-    {
-      "phrase": "season",
-      "video_count": 4,
-      "momentum": 17.8,
-      "regions": [
-        "US"
-      ],
-      "lang": "en",
-      "example_videos": [
-        {
-          "id": "fxsU7IsaJm0",
-          "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
-          "channel": "Star Wars",
-          "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-          "views": 2954812,
-          "age_hours": 26.3
-        },
-        {
-          "id": "7efluElb2sY",
-          "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-          "channel": "Star Wars Theory",
-          "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-          "views": 97723,
-          "age_hours": 8.2
-        },
-        {
-          "id": "6B40FrfQKXs",
-          "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
-          "channel": "Emergency Awesome",
-          "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-          "views": 39335,
-          "age_hours": 3.1
-        }
-      ]
-    },
-    {
-      "phrase": "alle",
-      "video_count": 4,
-      "momentum": 17.63,
-      "regions": [
-        "DE"
-      ],
-      "lang": "de",
-      "example_videos": [
-        {
-          "id": "WKdS2sq2dgY",
-          "title": "Pov: Alle Cousins und Cousinen sind an Weihnachten beisammen🧑‍🎄😂#weihnachten #familie #lustig #fy",
-          "channel": "KevinWhoYT",
-          "thumbnail": "https://i.ytimg.com/vi/WKdS2sq2dgY/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=WKdS2sq2dgY",
-          "views": 5281134,
-          "age_hours": 203.1
-        },
-        {
-          "id": "TobyYzKJ2dI",
-          "title": "Frei.Wild feat. Pflegekraft Manuel, Manuel Ostermann & Niklas o.f. - Nicht alle Engel tragen Flügel",
-          "channel": "Frei.Wild",
-          "thumbnail": "https://i.ytimg.com/vi/TobyYzKJ2dI/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=TobyYzKJ2dI",
-          "views": 91592,
-          "age_hours": 14.1
-        },
-        {
-          "id": "-Y8J7GUFy-0",
-          "title": "Warum HASSEN mich ALLE BÄUME? 😭 | Mohi Plays",
-          "channel": "Mohi Plays",
-          "thumbnail": "https://i.ytimg.com/vi/-Y8J7GUFy-0/mqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=-Y8J7GUFy-0",
-          "views": 216493,
-          "age_hours": 15.1
+          "views": 151410,
+          "age_hours": 11.8
         }
       ]
     },
     {
       "phrase": "iphone pro max",
       "video_count": 2,
-      "momentum": 16.97,
+      "momentum": 16.78,
       "regions": [
         "BR"
       ],
@@ -851,8 +737,8 @@
           "channel": "Larissa Sousa ",
           "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-          "views": 1479443,
-          "age_hours": 108.1
+          "views": 1482843,
+          "age_hours": 116.8
         },
         {
           "id": "E2NbrU1VDo4",
@@ -860,15 +746,15 @@
           "channel": "Josè fernando",
           "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-          "views": 710794,
-          "age_hours": 62.1
+          "views": 713736,
+          "age_hours": 70.9
         }
       ]
     },
     {
       "phrase": "pro max chekthis",
       "video_count": 2,
-      "momentum": 16.97,
+      "momentum": 16.78,
       "regions": [
         "BR"
       ],
@@ -880,8 +766,8 @@
           "channel": "Larissa Sousa ",
           "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-          "views": 1479443,
-          "age_hours": 108.1
+          "views": 1482843,
+          "age_hours": 116.8
         },
         {
           "id": "E2NbrU1VDo4",
@@ -889,15 +775,15 @@
           "channel": "Josè fernando",
           "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-          "views": 710794,
-          "age_hours": 62.1
+          "views": 713736,
+          "age_hours": 70.9
         }
       ]
     },
     {
       "phrase": "max chekthis brazilian",
       "video_count": 2,
-      "momentum": 16.97,
+      "momentum": 16.78,
       "regions": [
         "BR"
       ],
@@ -909,8 +795,8 @@
           "channel": "Larissa Sousa ",
           "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-          "views": 1479443,
-          "age_hours": 108.1
+          "views": 1482843,
+          "age_hours": 116.8
         },
         {
           "id": "E2NbrU1VDo4",
@@ -918,18 +804,106 @@
           "channel": "Josè fernando",
           "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-          "views": 710794,
-          "age_hours": 62.1
+          "views": 713736,
+          "age_hours": 70.9
+        }
+      ]
+    },
+    {
+      "phrase": "chekthis brazilian brasileirão",
+      "video_count": 2,
+      "momentum": 16.78,
+      "regions": [
+        "BR"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "Ec9W9zb4Ru8",
+          "title": "New Iphone 17 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+          "channel": "Larissa Sousa ",
+          "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
+          "views": 1482843,
+          "age_hours": 116.8
+        },
+        {
+          "id": "E2NbrU1VDo4",
+          "title": "New Iphone 18 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+          "channel": "Josè fernando",
+          "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
+          "views": 713736,
+          "age_hours": 70.9
+        }
+      ]
+    },
+    {
+      "phrase": "brazilian brasileirão smartphone",
+      "video_count": 2,
+      "momentum": 16.78,
+      "regions": [
+        "BR"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "Ec9W9zb4Ru8",
+          "title": "New Iphone 17 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+          "channel": "Larissa Sousa ",
+          "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
+          "views": 1482843,
+          "age_hours": 116.8
+        },
+        {
+          "id": "E2NbrU1VDo4",
+          "title": "New Iphone 18 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+          "channel": "Josè fernando",
+          "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
+          "views": 713736,
+          "age_hours": 70.9
+        }
+      ]
+    },
+    {
+      "phrase": "brasileirão smartphone shorts",
+      "video_count": 2,
+      "momentum": 16.78,
+      "regions": [
+        "BR"
+      ],
+      "lang": "en",
+      "example_videos": [
+        {
+          "id": "Ec9W9zb4Ru8",
+          "title": "New Iphone 17 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+          "channel": "Larissa Sousa ",
+          "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
+          "views": 1482843,
+          "age_hours": 116.8
+        },
+        {
+          "id": "E2NbrU1VDo4",
+          "title": "New Iphone 18 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+          "channel": "Josè fernando",
+          "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
+          "views": 713736,
+          "age_hours": 70.9
         }
       ]
     }
   ],
   "topics_by_region": {
+    "AU": [],
     "BR": [
       {
         "phrase": "novo",
         "video_count": 10,
-        "momentum": 45.53,
+        "momentum": 44.87,
         "regions": [
           "BR"
         ],
@@ -941,8 +915,8 @@
             "channel": "oCastrin",
             "thumbnail": "https://i.ytimg.com/vi/Opu2GDrlfM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Opu2GDrlfM8",
-            "views": 11468289,
-            "age_hours": 53.0
+            "views": 11594753,
+            "age_hours": 61.7
           },
           {
             "id": "ZCO296kjbq8",
@@ -950,8 +924,8 @@
             "channel": "Bia Amaral",
             "thumbnail": "https://i.ytimg.com/vi/ZCO296kjbq8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=ZCO296kjbq8",
-            "views": 5219810,
-            "age_hours": 61.1
+            "views": 5253359,
+            "age_hours": 69.8
           },
           {
             "id": "xqUMgLGBn7s",
@@ -959,53 +933,15 @@
             "channel": "Jaque Lemos",
             "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-            "views": 3459845,
-            "age_hours": 30.9
-          }
-        ]
-      },
-      {
-        "phrase": "humor",
-        "video_count": 4,
-        "momentum": 20.44,
-        "regions": [
-          "BR"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "xqUMgLGBn7s",
-            "title": "FELIZ ANO NOVO! #humor #jaquelemos #comedia #memes",
-            "channel": "Jaque Lemos",
-            "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-            "views": 3459845,
-            "age_hours": 30.9
-          },
-          {
-            "id": "pt1REa9yqfM",
-            "title": "ONDE VÃO PASSAR O ANO NOVO?😹kkk        #shorts #humor",
-            "channel": "Biel Yoshi",
-            "thumbnail": "https://i.ytimg.com/vi/pt1REa9yqfM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=pt1REa9yqfM",
-            "views": 2967055,
-            "age_hours": 30.1
-          },
-          {
-            "id": "w7A8TckEJCk",
-            "title": "Pode entrar o cachorro não morde 😂😂😂😂#humor #memes #engraçados",
-            "channel": "SGD TV",
-            "thumbnail": "https://i.ytimg.com/vi/w7A8TckEJCk/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=w7A8TckEJCk",
-            "views": 2996780,
-            "age_hours": 36.1
+            "views": 3706853,
+            "age_hours": 39.7
           }
         ]
       },
       {
         "phrase": "memes",
         "video_count": 4,
-        "momentum": 20.24,
+        "momentum": 19.96,
         "regions": [
           "BR"
         ],
@@ -1017,8 +953,8 @@
             "channel": "Jaque Lemos",
             "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-            "views": 3459845,
-            "age_hours": 30.9
+            "views": 3706853,
+            "age_hours": 39.7
           },
           {
             "id": "w7A8TckEJCk",
@@ -1026,8 +962,8 @@
             "channel": "SGD TV",
             "thumbnail": "https://i.ytimg.com/vi/w7A8TckEJCk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=w7A8TckEJCk",
-            "views": 2996780,
-            "age_hours": 36.1
+            "views": 3043046,
+            "age_hours": 44.8
           },
           {
             "id": "SYpe_5VuKFU",
@@ -1035,15 +971,15 @@
             "channel": "Tio Q Rir",
             "thumbnail": "https://i.ytimg.com/vi/SYpe_5VuKFU/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=SYpe_5VuKFU",
-            "views": 7638891,
-            "age_hours": 103.3
+            "views": 7698250,
+            "age_hours": 112.0
           }
         ]
       },
       {
-        "phrase": "roblox",
-        "video_count": 4,
-        "momentum": 18.6,
+        "phrase": "ao vivo",
+        "video_count": 3,
+        "momentum": 17.22,
         "regions": [
           "BR"
         ],
@@ -1053,35 +989,35 @@
             "id": "gJzUgMLFk9g",
             "title": "FS Ao vivo no Roblox!",
             "channel": "Fabricando Sorrisos",
-            "thumbnail": "https://i.ytimg.com/vi/gJzUgMLFk9g/mqdefault.jpg?v=6b38407c",
+            "thumbnail": "https://i.ytimg.com/vi/gJzUgMLFk9g/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=gJzUgMLFk9g",
-            "views": 761112,
-            "age_hours": 3.9
+            "views": 850135,
+            "age_hours": 8.4
           },
           {
-            "id": "tXZKSHf-ixs",
-            "title": "SOBREVIVA NESSA ESCADA DE MONSTROS NO ROBLOX",
-            "channel": "Amy Scarletona",
-            "thumbnail": "https://i.ytimg.com/vi/tXZKSHf-ixs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=tXZKSHf-ixs",
-            "views": 81918,
-            "age_hours": 5.1
+            "id": "hJHfw0PIKBk",
+            "title": "PRIMEIRA LIVE DO ANO! FINALIZANDO MEUS JOGOS! CRIANDO ALGO NOVO! GROK 5 CHEGOU ? ELGATO AO VIVO",
+            "channel": "EL GATO",
+            "thumbnail": "https://i.ytimg.com/vi/hJHfw0PIKBk/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=hJHfw0PIKBk",
+            "views": 240656,
+            "age_hours": 10.3
           },
           {
-            "id": "VS6MFpXxy64",
-            "title": "Nesta Cidade, Todo Mundo é de MASSINHA… Menos Eu | Animação Roblox",
-            "channel": "Breu Quadrado",
-            "thumbnail": "https://i.ytimg.com/vi/VS6MFpXxy64/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=VS6MFpXxy64",
-            "views": 211667,
-            "age_hours": 8.1
+            "id": "NSHA1AD3xn8",
+            "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+            "channel": "REI DOS HITS",
+            "thumbnail": "https://i.ytimg.com/vi/NSHA1AD3xn8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=NSHA1AD3xn8",
+            "views": 188251,
+            "age_hours": 22.8
           }
         ]
       },
       {
         "phrase": "iphone pro max",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -1093,8 +1029,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -1102,15 +1038,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "pro max chekthis",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -1122,8 +1058,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -1131,15 +1067,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "max chekthis brazilian",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -1151,8 +1087,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -1160,15 +1096,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "chekthis brazilian brasileirão",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -1180,8 +1116,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -1189,15 +1125,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "brazilian brasileirão smartphone",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -1209,8 +1145,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -1218,15 +1154,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "brasileirão smartphone shorts",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -1238,8 +1174,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -1247,15 +1183,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "smartphone shorts shortsfeed",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -1267,8 +1203,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -1276,15 +1212,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "jonvlogs",
         "video_count": 4,
-        "momentum": 15.93,
+        "momentum": 15.82,
         "regions": [
           "BR"
         ],
@@ -1296,8 +1232,8 @@
             "channel": "faladocorte",
             "thumbnail": "https://i.ytimg.com/vi/OOMW2PCCnqk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=OOMW2PCCnqk",
-            "views": 623184,
-            "age_hours": 40.8
+            "views": 683537,
+            "age_hours": 49.5
           },
           {
             "id": "Ghd8JKps-FM",
@@ -1305,8 +1241,8 @@
             "channel": "jonbdjclips",
             "thumbnail": "https://i.ytimg.com/vi/Ghd8JKps-FM/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ghd8JKps-FM",
-            "views": 6780711,
-            "age_hours": 599.1
+            "views": 6830612,
+            "age_hours": 607.8
           },
           {
             "id": "-XNWJ5kV4VM",
@@ -1314,44 +1250,15 @@
             "channel": "Cortes da Kings ",
             "thumbnail": "https://i.ytimg.com/vi/-XNWJ5kV4VM/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=-XNWJ5kV4VM",
-            "views": 498880,
-            "age_hours": 80.0
-          }
-        ]
-      },
-      {
-        "phrase": "passar novo",
-        "video_count": 2,
-        "momentum": 12.8,
-        "regions": [
-          "BR"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "pt1REa9yqfM",
-            "title": "ONDE VÃO PASSAR O ANO NOVO?😹kkk        #shorts #humor",
-            "channel": "Biel Yoshi",
-            "thumbnail": "https://i.ytimg.com/vi/pt1REa9yqfM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=pt1REa9yqfM",
-            "views": 2967055,
-            "age_hours": 30.1
-          },
-          {
-            "id": "knzfCyDLtEY",
-            "title": "Quem vai passar o Ano novo em casa??😂☝️",
-            "channel": "Igor Menniti",
-            "thumbnail": "https://i.ytimg.com/vi/knzfCyDLtEY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=knzfCyDLtEY",
-            "views": 4443699,
-            "age_hours": 52.0
+            "views": 504928,
+            "age_hours": 88.7
           }
         ]
       },
       {
         "phrase": "pro novo",
         "video_count": 2,
-        "momentum": 12.23,
+        "momentum": 12.08,
         "regions": [
           "BR"
         ],
@@ -1363,8 +1270,8 @@
             "channel": "oCastrin",
             "thumbnail": "https://i.ytimg.com/vi/Opu2GDrlfM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Opu2GDrlfM8",
-            "views": 11468289,
-            "age_hours": 53.0
+            "views": 11594753,
+            "age_hours": 61.7
           },
           {
             "id": "OOMW2PCCnqk",
@@ -1372,501 +1279,8 @@
             "channel": "faladocorte",
             "thumbnail": "https://i.ytimg.com/vi/OOMW2PCCnqk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=OOMW2PCCnqk",
-            "views": 623184,
-            "age_hours": 40.8
-          }
-        ]
-      },
-      {
-        "phrase": "ao vivo",
-        "video_count": 2,
-        "momentum": 12.0,
-        "regions": [
-          "BR"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "gJzUgMLFk9g",
-            "title": "FS Ao vivo no Roblox!",
-            "channel": "Fabricando Sorrisos",
-            "thumbnail": "https://i.ytimg.com/vi/gJzUgMLFk9g/mqdefault.jpg?v=6b38407c",
-            "url": "https://www.youtube.com/watch?v=gJzUgMLFk9g",
-            "views": 761112,
-            "age_hours": 3.9
-          },
-          {
-            "id": "NSHA1AD3xn8",
-            "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
-            "channel": "REI DOS HITS",
-            "thumbnail": "https://i.ytimg.com/vi/NSHA1AD3xn8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NSHA1AD3xn8",
-            "views": 165008,
-            "age_hours": 14.1
-          }
-        ]
-      },
-      {
-        "phrase": "feliz novo",
-        "video_count": 2,
-        "momentum": 11.87,
-        "regions": [
-          "BR"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "xqUMgLGBn7s",
-            "title": "FELIZ ANO NOVO! #humor #jaquelemos #comedia #memes",
-            "channel": "Jaque Lemos",
-            "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-            "views": 3459845,
-            "age_hours": 30.9
-          },
-          {
-            "id": "zxpfI7dOJ6I",
-            "title": "ANO NOVO NO ROUBE UM OVO! NOVA MUTAÇÃO E MINI EVENTO! FELIZ ANO NOVO! 🥳🎉",
-            "channel": "PIZÃO",
-            "thumbnail": "https://i.ytimg.com/vi/zxpfI7dOJ6I/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=zxpfI7dOJ6I",
-            "views": 129441,
-            "age_hours": 12.4
-          }
-        ]
-      },
-      {
-        "phrase": "roube ovo",
-        "video_count": 2,
-        "momentum": 11.63,
-        "regions": [
-          "BR"
-        ],
-        "lang": "pt",
-        "example_videos": [
-          {
-            "id": "V1hDJb4KpqE",
-            "title": "GASTEI UMA FORTUNA PRA COMPRAR O OVO MAIS RARO DO ROUBE UM OVO! 🤯",
-            "channel": "Canal Clash War",
-            "thumbnail": "https://i.ytimg.com/vi/V1hDJb4KpqE/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=V1hDJb4KpqE",
-            "views": 177679,
-            "age_hours": 11.6
-          },
-          {
-            "id": "zxpfI7dOJ6I",
-            "title": "ANO NOVO NO ROUBE UM OVO! NOVA MUTAÇÃO E MINI EVENTO! FELIZ ANO NOVO! 🥳🎉",
-            "channel": "PIZÃO",
-            "thumbnail": "https://i.ytimg.com/vi/zxpfI7dOJ6I/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=zxpfI7dOJ6I",
-            "views": 129441,
-            "age_hours": 12.4
-          }
-        ]
-      }
-    ],
-    "IN": [
-      {
-        "phrase": "year",
-        "video_count": 7,
-        "momentum": 38.04,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "q0YITRxq5_A",
-            "title": "New year special❤️🎂|SimranMakhija| #shorts #school #schoollife #comedy #funny #viral #trending #yt",
-            "channel": "Simran Makhija",
-            "thumbnail": "https://i.ytimg.com/vi/q0YITRxq5_A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=q0YITRxq5_A",
-            "views": 24739861,
-            "age_hours": 28.3
-          },
-          {
-            "id": "z7o9PyMp4ok",
-            "title": "Happy new year 😂 #anandraja #comedy #funny #happynewyear",
-            "channel": "Anand raja official",
-            "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
-            "views": 12265111,
-            "age_hours": 24.5
-          },
-          {
-            "id": "d_w-1gfhlV0",
-            "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
-            "channel": "Curious Of Explain",
-            "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
-            "views": 22891631,
-            "age_hours": 47.0
-          }
-        ]
-      },
-      {
-        "phrase": "happy year",
-        "video_count": 3,
-        "momentum": 21.01,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "z7o9PyMp4ok",
-            "title": "Happy new year 😂 #anandraja #comedy #funny #happynewyear",
-            "channel": "Anand raja official",
-            "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
-            "views": 12265111,
-            "age_hours": 24.5
-          },
-          {
-            "id": "d_w-1gfhlV0",
-            "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
-            "channel": "Curious Of Explain",
-            "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
-            "views": 22891631,
-            "age_hours": 47.0
-          },
-          {
-            "id": "h7mQ1zFxo6M",
-            "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
-            "channel": "Ananta Music World",
-            "thumbnail": "https://i.ytimg.com/vi/h7mQ1zFxo6M/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=h7mQ1zFxo6M",
-            "views": 1971392,
-            "age_hours": 26.4
-          }
-        ]
-      },
-      {
-        "phrase": "minecraft",
-        "video_count": 4,
-        "momentum": 18.88,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "b50Al4kKBAo",
-            "title": "Himlands - We Became an UNSTOPPABLE DUO! Minecraft SMP",
-            "channel": "YesSmartyPie",
-            "thumbnail": "https://i.ytimg.com/vi/b50Al4kKBAo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=b50Al4kKBAo",
-            "views": 1372433,
-            "age_hours": 46.5
-          },
-          {
-            "id": "DiDV0H8aZDo",
-            "title": "5 RAREST Scary Minecraft Mobs in Real Life!",
-            "channel": "Carry Depie",
-            "thumbnail": "https://i.ytimg.com/vi/DiDV0H8aZDo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=DiDV0H8aZDo",
-            "views": 1298763,
-            "age_hours": 39.1
-          },
-          {
-            "id": "jBgY6qfU8bo",
-            "title": "Carry and Doorbin Become Fat and Got Kicked in Minecraft..",
-            "channel": "Karry Kraft",
-            "thumbnail": "https://i.ytimg.com/vi/jBgY6qfU8bo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=jBgY6qfU8bo",
-            "views": 454082,
-            "age_hours": 16.4
-          }
-        ]
-      },
-      {
-        "phrase": "last elevator",
-        "video_count": 2,
-        "momentum": 15.27,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "HzruH7byCBM",
-            "title": "THE LAST ELEVATOR 😱 | SCARY GHOST GAME 🔴 | HORROR GAMEPLAY LIVE #TheLastElevator #Gaming #Stream",
-            "channel": "Pubg Ghost Live ",
-            "thumbnail": "https://i.ytimg.com/vi/HzruH7byCBM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=HzruH7byCBM",
-            "views": 41252884,
-            "age_hours": 10.1
-          },
-          {
-            "id": "p-3IiKCjqj4",
-            "title": "CAN I ESCAPE FROM THIS HAUNTED LIFT | THE LAST ELEVATOR",
-            "channel": "kG Empire",
-            "thumbnail": "https://i.ytimg.com/vi/p-3IiKCjqj4/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=p-3IiKCjqj4",
-            "views": 6113956,
-            "age_hours": 16.1
-          }
-        ]
-      },
-      {
-        "phrase": "video khesari lal",
-        "video_count": 2,
-        "momentum": 15.18,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "3O8krIm-qNg",
-            "title": "#Video | फिर से नहाए के परी | #Khesari Lal Yadav | #Shilpi Raj | Akanksha Puri | New Bhojpuri Song",
-            "channel": "Yashi Films",
-            "thumbnail": "https://i.ytimg.com/vi/3O8krIm-qNg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=3O8krIm-qNg",
-            "views": 5227199,
-            "age_hours": 74.8
-          },
-          {
-            "id": "h7mQ1zFxo6M",
-            "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
-            "channel": "Ananta Music World",
-            "thumbnail": "https://i.ytimg.com/vi/h7mQ1zFxo6M/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=h7mQ1zFxo6M",
-            "views": 1971392,
-            "age_hours": 26.4
-          }
-        ]
-      },
-      {
-        "phrase": "khesari lal yadav",
-        "video_count": 2,
-        "momentum": 15.18,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "3O8krIm-qNg",
-            "title": "#Video | फिर से नहाए के परी | #Khesari Lal Yadav | #Shilpi Raj | Akanksha Puri | New Bhojpuri Song",
-            "channel": "Yashi Films",
-            "thumbnail": "https://i.ytimg.com/vi/3O8krIm-qNg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=3O8krIm-qNg",
-            "views": 5227199,
-            "age_hours": 74.8
-          },
-          {
-            "id": "h7mQ1zFxo6M",
-            "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
-            "channel": "Ananta Music World",
-            "thumbnail": "https://i.ytimg.com/vi/h7mQ1zFxo6M/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=h7mQ1zFxo6M",
-            "views": 1971392,
-            "age_hours": 26.4
-          }
-        ]
-      },
-      {
-        "phrase": "wait comedy",
-        "video_count": 2,
-        "momentum": 14.85,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "31p5JYEndRY",
-            "title": "Wait 😍 #comedy #trolllife #funny #troll #fun #cutebaby #baby #newcomedy #love #jokes",
-            "channel": "Comedian Rubel ",
-            "thumbnail": "https://i.ytimg.com/vi/31p5JYEndRY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=31p5JYEndRY",
-            "views": 22728536,
-            "age_hours": 19.5
-          },
-          {
-            "id": "rrwG31rWzwA",
-            "title": "Wait 😍 #comedy #comedyforever #cutebaby #comedymove #funny #love #viralvideo #baby #prank #fun",
-            "channel": "Susmita Das",
-            "thumbnail": "https://i.ytimg.com/vi/rrwG31rWzwA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=rrwG31rWzwA",
-            "views": 76743423,
-            "age_hours": 139.5
-          }
-        ]
-      },
-      {
-        "phrase": "sandeep reddy vanga",
-        "video_count": 2,
-        "momentum": 14.1,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "O127DlnGIlo",
-            "title": "Spirit Trailer | Prabhas | Vivek Oberoi | Prakash Raj | Sandeep Reddy Vanga | Prabhas Spirit Trailer",
-            "channel": "Cinema Matters",
-            "thumbnail": "https://i.ytimg.com/vi/O127DlnGIlo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=O127DlnGIlo",
-            "views": 1983895,
-            "age_hours": 39.1
-          },
-          {
-            "id": "nOvObyg03QY",
-            "title": "Spirit Pre Teaser (Telugu) 2027 | Prabhas & Triptii Dimri | Sandeep Reddy Vanga | 4K",
-            "channel": "S-Series Studio ",
-            "thumbnail": "https://i.ytimg.com/vi/nOvObyg03QY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=nOvObyg03QY",
-            "views": 626696,
-            "age_hours": 19.2
-          }
-        ]
-      },
-      {
-        "phrase": "year special",
-        "video_count": 2,
-        "momentum": 13.82,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "q0YITRxq5_A",
-            "title": "New year special❤️🎂|SimranMakhija| #shorts #school #schoollife #comedy #funny #viral #trending #yt",
-            "channel": "Simran Makhija",
-            "thumbnail": "https://i.ytimg.com/vi/q0YITRxq5_A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=q0YITRxq5_A",
-            "views": 24739861,
-            "age_hours": 28.3
-          },
-          {
-            "id": "h7mQ1zFxo6M",
-            "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
-            "channel": "Ananta Music World",
-            "thumbnail": "https://i.ytimg.com/vi/h7mQ1zFxo6M/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=h7mQ1zFxo6M",
-            "views": 1971392,
-            "age_hours": 26.4
-          }
-        ]
-      },
-      {
-        "phrase": "gta live",
-        "video_count": 2,
-        "momentum": 13.19,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "-ooXNGrheSg",
-            "title": "GTA 5 LIVE #gta5 #shortsfeed #viral ‪#AvijayGaming #gta6",
-            "channel": "Avijay Gaming",
-            "thumbnail": "https://i.ytimg.com/vi/-ooXNGrheSg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=-ooXNGrheSg",
-            "views": 2371770,
-            "age_hours": 8.9
-          },
-          {
-            "id": "NCF43fHGMok",
-            "title": "GTA 5 LIVE 🔴 #live  #shorts #shortsfeed",
-            "channel": "Hear Is Live",
-            "thumbnail": "https://i.ytimg.com/vi/NCF43fHGMok/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NCF43fHGMok",
-            "views": 2349712,
-            "age_hours": 18.5
-          }
-        ]
-      },
-      {
-        "phrase": "spirit pre teaser",
-        "video_count": 2,
-        "momentum": 13.08,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "nOvObyg03QY",
-            "title": "Spirit Pre Teaser (Telugu) 2027 | Prabhas & Triptii Dimri | Sandeep Reddy Vanga | 4K",
-            "channel": "S-Series Studio ",
-            "thumbnail": "https://i.ytimg.com/vi/nOvObyg03QY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=nOvObyg03QY",
-            "views": 626696,
-            "age_hours": 19.2
-          },
-          {
-            "id": "e19Wo-M59gM",
-            "title": "SPIRIT Pre-Teaser Reaction with @BnfTV || sanki reacts",
-            "channel": "sanki reacts",
-            "thumbnail": "https://i.ytimg.com/vi/e19Wo-M59gM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=e19Wo-M59gM",
-            "views": 250164,
-            "age_hours": 33.1
-          }
-        ]
-      },
-      {
-        "phrase": "jbl go4",
-        "video_count": 2,
-        "momentum": 12.67,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "pq6v3dUE0Ig",
-            "title": "JBL GO4 Open wireless speaker through sky with soil water pipe",
-            "channel": "JBL Wave",
-            "thumbnail": "https://i.ytimg.com/vi/pq6v3dUE0Ig/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=pq6v3dUE0Ig",
-            "views": 27153917,
-            "age_hours": 258.6
-          },
-          {
-            "id": "4h-kxZ8faJk",
-            "title": "Jbl go4 water jump test and throw speaker",
-            "channel": "Crazy  bass boosted ",
-            "thumbnail": "https://i.ytimg.com/vi/4h-kxZ8faJk/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=4h-kxZ8faJk",
-            "views": 9429338,
-            "age_hours": 89.6
-          }
-        ]
-      },
-      {
-        "phrase": "bhojpuri song",
-        "video_count": 2,
-        "momentum": 12.65,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "3O8krIm-qNg",
-            "title": "#Video | फिर से नहाए के परी | #Khesari Lal Yadav | #Shilpi Raj | Akanksha Puri | New Bhojpuri Song",
-            "channel": "Yashi Films",
-            "thumbnail": "https://i.ytimg.com/vi/3O8krIm-qNg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=3O8krIm-qNg",
-            "views": 5227199,
-            "age_hours": 74.8
-          },
-          {
-            "id": "h7mQ1zFxo6M",
-            "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
-            "channel": "Ananta Music World",
-            "thumbnail": "https://i.ytimg.com/vi/h7mQ1zFxo6M/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=h7mQ1zFxo6M",
-            "views": 1971392,
-            "age_hours": 26.4
+            "views": 683537,
+            "age_hours": 49.5
           }
         ]
       }
@@ -1874,30 +1288,30 @@
     "US": [
       {
         "phrase": "year",
-        "video_count": 5,
-        "momentum": 27.28,
+        "video_count": 6,
+        "momentum": 33.31,
         "regions": [
           "US"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "1pfJJ2zwwmg",
-            "title": "New Year’s countdown 2027: LIVE ball drop and fireworks in New York",
-            "channel": "Associated Press",
-            "thumbnail": "https://i.ytimg.com/vi/1pfJJ2zwwmg/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=1pfJJ2zwwmg",
-            "views": 16559199,
-            "age_hours": 22.3
-          },
-          {
             "id": "nm3uMEYW3sk",
             "title": "Bro’s FIRST Words Of The New Year 😂🎆",
             "channel": "Wild Cam",
             "thumbnail": "https://i.ytimg.com/vi/nm3uMEYW3sk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=nm3uMEYW3sk",
-            "views": 18711926,
-            "age_hours": 31.3
+            "views": 19909769,
+            "age_hours": 40.0
+          },
+          {
+            "id": "1pfJJ2zwwmg",
+            "title": "New Year’s countdown 2027: LIVE ball drop and fireworks in New York",
+            "channel": "Associated Press",
+            "thumbnail": "https://i.ytimg.com/vi/1pfJJ2zwwmg/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=1pfJJ2zwwmg",
+            "views": 16618447,
+            "age_hours": 31.0
           },
           {
             "id": "K1rCPj6ha18",
@@ -1905,53 +1319,15 @@
             "channel": "Tyler Vitelli",
             "thumbnail": "https://i.ytimg.com/vi/K1rCPj6ha18/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=K1rCPj6ha18",
-            "views": 11517656,
-            "age_hours": 25.7
-          }
-        ]
-      },
-      {
-        "phrase": "never",
-        "video_count": 5,
-        "momentum": 26.3,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "AiECieW4AhQ",
-            "title": "iShowSpeed Never Grew Too Old For Grandma❤️‍🩹💯",
-            "channel": "ViralSprint",
-            "thumbnail": "https://i.ytimg.com/vi/AiECieW4AhQ/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=AiECieW4AhQ",
-            "views": 18112151,
-            "age_hours": 59.7
-          },
-          {
-            "id": "BeeXe7l_puM",
-            "title": "Never Leave Your Shark's Pool Light On 🦈",
-            "channel": "Zuevo",
-            "thumbnail": "https://i.ytimg.com/vi/BeeXe7l_puM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=BeeXe7l_puM",
-            "views": 9816139,
-            "age_hours": 27.8
-          },
-          {
-            "id": "8F6nPDHteLc",
-            "title": "Do this to never get your bag stolen 👀",
-            "channel": "Lockopia",
-            "thumbnail": "https://i.ytimg.com/vi/8F6nPDHteLc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=8F6nPDHteLc",
-            "views": 7886442,
-            "age_hours": 36.9
+            "views": 12020916,
+            "age_hours": 34.4
           }
         ]
       },
       {
         "phrase": "christmas",
         "video_count": 5,
-        "momentum": 23.6,
+        "momentum": 22.13,
         "regions": [
           "US"
         ],
@@ -1963,17 +1339,17 @@
             "channel": "Babygoat",
             "thumbnail": "https://i.ytimg.com/vi/a6WUqQvzP1A/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=a6WUqQvzP1A",
-            "views": 14666876,
-            "age_hours": 54.3
+            "views": 14766359,
+            "age_hours": 63.1
           },
           {
-            "id": "NqeaJ9lYqaI",
-            "title": "This Family Pranked The Younger Generation At Christmas Dinner",
-            "channel": "Short Comment",
-            "thumbnail": "https://i.ytimg.com/vi/NqeaJ9lYqaI/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NqeaJ9lYqaI",
-            "views": 8827555,
-            "age_hours": 78.4
+            "id": "3Uti9MQkzwY",
+            "title": "Just got an Xbox for Christmas? Do these 2 things 🎄 #xbox #xboxseriess #xboxseriesx #xboxtrick",
+            "channel": "VXY Tech",
+            "thumbnail": "https://i.ytimg.com/vi/3Uti9MQkzwY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=3Uti9MQkzwY",
+            "views": 1616739,
+            "age_hours": 131.2
           },
           {
             "id": "gMQ5CxmeATc",
@@ -1981,53 +1357,53 @@
             "channel": "Not Enough Nelsons",
             "thumbnail": "https://i.ytimg.com/vi/gMQ5CxmeATc/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=gMQ5CxmeATc",
-            "views": 607118,
-            "age_hours": 37.4
+            "views": 661554,
+            "age_hours": 46.2
           }
         ]
       },
       {
-        "phrase": "family",
+        "phrase": "never",
         "video_count": 4,
-        "momentum": 19.16,
+        "momentum": 20.73,
         "regions": [
           "US"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "NqeaJ9lYqaI",
-            "title": "This Family Pranked The Younger Generation At Christmas Dinner",
-            "channel": "Short Comment",
-            "thumbnail": "https://i.ytimg.com/vi/NqeaJ9lYqaI/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NqeaJ9lYqaI",
-            "views": 8827555,
-            "age_hours": 78.4
+            "id": "AiECieW4AhQ",
+            "title": "iShowSpeed Never Grew Too Old For Grandma❤️‍🩹💯",
+            "channel": "ViralSprint",
+            "thumbnail": "https://i.ytimg.com/vi/AiECieW4AhQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=AiECieW4AhQ",
+            "views": 18772023,
+            "age_hours": 68.4
           },
           {
-            "id": "E1RqBFwgfnA",
-            "title": "The gift that got the whole family going",
-            "channel": "Jacqshorts",
-            "thumbnail": "https://i.ytimg.com/vi/E1RqBFwgfnA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=E1RqBFwgfnA",
-            "views": 13269469,
-            "age_hours": 60.2
+            "id": "BeeXe7l_puM",
+            "title": "Never Leave Your Shark's Pool Light On 🦈",
+            "channel": "Zuevo",
+            "thumbnail": "https://i.ytimg.com/vi/BeeXe7l_puM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=BeeXe7l_puM",
+            "views": 10493678,
+            "age_hours": 36.5
           },
           {
-            "id": "Ow7GAtmU11U",
-            "title": "WE'RE HAVING TWINS?! + telling family and friends we're pregnant",
-            "channel": "Montana & Ryan",
-            "thumbnail": "https://i.ytimg.com/vi/Ow7GAtmU11U/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ow7GAtmU11U",
-            "views": 701674,
-            "age_hours": 104.8
+            "id": "OZu20Avw0so",
+            "title": "setup so clean you’d never notice I have two gaming consoles behind the tv 🫣",
+            "channel": "Andrew Maddock",
+            "thumbnail": "https://i.ytimg.com/vi/OZu20Avw0so/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=OZu20Avw0so",
+            "views": 2361173,
+            "age_hours": 93.4
           }
         ]
       },
       {
         "phrase": "ahsoka",
         "video_count": 4,
-        "momentum": 18.78,
+        "momentum": 17.97,
         "regions": [
           "US"
         ],
@@ -2039,8 +1415,8 @@
             "channel": "Star Wars",
             "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-            "views": 2954812,
-            "age_hours": 26.3
+            "views": 3212563,
+            "age_hours": 35.1
           },
           {
             "id": "7efluElb2sY",
@@ -2048,8 +1424,8 @@
             "channel": "Star Wars Theory",
             "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "views": 97723,
-            "age_hours": 8.2
+            "views": 140141,
+            "age_hours": 16.9
           },
           {
             "id": "6B40FrfQKXs",
@@ -2057,15 +1433,15 @@
             "channel": "Emergency Awesome",
             "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "views": 39335,
-            "age_hours": 3.1
+            "views": 151410,
+            "age_hours": 11.8
           }
         ]
       },
       {
         "phrase": "ahsoka season",
         "video_count": 3,
-        "momentum": 17.94,
+        "momentum": 17.21,
         "regions": [
           "US"
         ],
@@ -2077,8 +1453,8 @@
             "channel": "Star Wars",
             "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-            "views": 2954812,
-            "age_hours": 26.3
+            "views": 3212563,
+            "age_hours": 35.1
           },
           {
             "id": "7efluElb2sY",
@@ -2086,8 +1462,8 @@
             "channel": "Star Wars Theory",
             "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "views": 97723,
-            "age_hours": 8.2
+            "views": 140141,
+            "age_hours": 16.9
           },
           {
             "id": "6B40FrfQKXs",
@@ -2095,120 +1471,15 @@
             "channel": "Emergency Awesome",
             "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "views": 39335,
-            "age_hours": 3.1
-          }
-        ]
-      },
-      {
-        "phrase": "season",
-        "video_count": 4,
-        "momentum": 17.8,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "fxsU7IsaJm0",
-            "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
-            "channel": "Star Wars",
-            "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-            "views": 2954812,
-            "age_hours": 26.3
-          },
-          {
-            "id": "7efluElb2sY",
-            "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-            "channel": "Star Wars Theory",
-            "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "views": 97723,
-            "age_hours": 8.2
-          },
-          {
-            "id": "6B40FrfQKXs",
-            "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
-            "channel": "Emergency Awesome",
-            "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "views": 39335,
-            "age_hours": 3.1
-          }
-        ]
-      },
-      {
-        "phrase": "season trailer",
-        "video_count": 3,
-        "momentum": 15.6,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "7efluElb2sY",
-            "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-            "channel": "Star Wars Theory",
-            "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "views": 97723,
-            "age_hours": 8.2
-          },
-          {
-            "id": "6B40FrfQKXs",
-            "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
-            "channel": "Emergency Awesome",
-            "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "views": 39335,
-            "age_hours": 3.1
-          },
-          {
-            "id": "GAZ-97xOHIA",
-            "title": "P-VALLEY SEASON 3 EPISODE 7 TRAILER!!!",
-            "channel": "MarcDarkTV",
-            "thumbnail": "https://i.ytimg.com/vi/GAZ-97xOHIA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=GAZ-97xOHIA",
-            "views": 39881,
-            "age_hours": 22.0
-          }
-        ]
-      },
-      {
-        "phrase": "ahsoka season trailer",
-        "video_count": 2,
-        "momentum": 13.54,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "7efluElb2sY",
-            "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-            "channel": "Star Wars Theory",
-            "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "views": 97723,
-            "age_hours": 8.2
-          },
-          {
-            "id": "6B40FrfQKXs",
-            "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
-            "channel": "Emergency Awesome",
-            "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "views": 39335,
-            "age_hours": 3.1
+            "views": 151410,
+            "age_hours": 11.8
           }
         ]
       },
       {
         "phrase": "clint eastwood",
         "video_count": 2,
-        "momentum": 13.02,
+        "momentum": 12.95,
         "regions": [
           "US"
         ],
@@ -2220,8 +1491,8 @@
             "channel": "Baste Records",
             "thumbnail": "https://i.ytimg.com/vi/-yMvNmFETyw/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=-yMvNmFETyw",
-            "views": 11187563,
-            "age_hours": 84.2
+            "views": 11456099,
+            "age_hours": 92.9
           },
           {
             "id": "xq6eV70owBQ",
@@ -2229,44 +1500,44 @@
             "channel": "Baste Records",
             "thumbnail": "https://i.ytimg.com/vi/xq6eV70owBQ/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=xq6eV70owBQ",
-            "views": 13844902,
-            "age_hours": 135.1
+            "views": 13915062,
+            "age_hours": 143.8
           }
         ]
       },
       {
-        "phrase": "year eve",
+        "phrase": "ahsoka season trailer",
         "video_count": 2,
-        "momentum": 12.89,
+        "momentum": 12.83,
         "regions": [
           "US"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "K1rCPj6ha18",
-            "title": "New Year’s Eve be like.. #relatablestories #comedy #funnymemes",
-            "channel": "Tyler Vitelli",
-            "thumbnail": "https://i.ytimg.com/vi/K1rCPj6ha18/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=K1rCPj6ha18",
-            "views": 11517656,
-            "age_hours": 25.7
+            "id": "7efluElb2sY",
+            "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
+            "channel": "Star Wars Theory",
+            "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=7efluElb2sY",
+            "views": 140141,
+            "age_hours": 16.9
           },
           {
-            "id": "w7_NihOaoa8",
-            "title": "Lainey Wilson – New Year’s Eve Medley (Live from Dick Clark’s New Year’s Rockin’ Eve 2027)",
-            "channel": "Lainey Wilson",
-            "thumbnail": "https://i.ytimg.com/vi/w7_NihOaoa8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=w7_NihOaoa8",
-            "views": 457267,
-            "age_hours": 20.1
+            "id": "6B40FrfQKXs",
+            "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
+            "channel": "Emergency Awesome",
+            "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
+            "views": 151410,
+            "age_hours": 11.8
           }
         ]
       },
       {
         "phrase": "we have",
         "video_count": 2,
-        "momentum": 12.51,
+        "momentum": 12.32,
         "regions": [
           "US"
         ],
@@ -2278,8 +1549,8 @@
             "channel": "Digital Doctor ",
             "thumbnail": "https://i.ytimg.com/vi/z1vtcjepLRk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=z1vtcjepLRk",
-            "views": 4075601,
-            "age_hours": 99.9
+            "views": 4218382,
+            "age_hours": 108.6
           },
           {
             "id": "ry97f4VNOKo",
@@ -2287,37 +1558,278 @@
             "channel": "TechyCrew",
             "thumbnail": "https://i.ytimg.com/vi/ry97f4VNOKo/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=ry97f4VNOKo",
-            "views": 508593,
-            "age_hours": 14.1
+            "views": 649011,
+            "age_hours": 22.8
           }
         ]
-      },
+      }
+    ],
+    "IN": [
       {
-        "phrase": "i added",
-        "video_count": 2,
-        "momentum": 12.08,
+        "phrase": "year",
+        "video_count": 10,
+        "momentum": 53.81,
         "regions": [
-          "US"
+          "IN"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "quB87nOnGG8",
-            "title": "I Added Every Nuke Mod Without Testing Them",
-            "channel": "Doni Bobes",
-            "thumbnail": "https://i.ytimg.com/vi/quB87nOnGG8/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=quB87nOnGG8",
-            "views": 200753,
-            "age_hours": 7.1
+            "id": "lq0ZNiwGmd4",
+            "title": "New year gift for sister 🥹❤️ | #shorts #minivlog",
+            "channel": "The Roamer Amit",
+            "thumbnail": "https://i.ytimg.com/vi/lq0ZNiwGmd4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=lq0ZNiwGmd4",
+            "views": 20806319,
+            "age_hours": 22.9
           },
           {
-            "id": "ZO3dVwmZ_ZI",
-            "title": "I Added Legs To Gilla...",
-            "channel": "Erik1515",
-            "thumbnail": "https://i.ytimg.com/vi/ZO3dVwmZ_ZI/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=ZO3dVwmZ_ZI",
-            "views": 262039,
-            "age_hours": 8.8
+            "id": "5_sWP62Ww6I",
+            "title": "Kiska New Year gift jyada achcha tha🥰? #apachho #siblings #relatable #trendingshorts #newyear",
+            "channel": "Apachho Singh",
+            "thumbnail": "https://i.ytimg.com/vi/5_sWP62Ww6I/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5_sWP62Ww6I",
+            "views": 16667876,
+            "age_hours": 26.7
+          },
+          {
+            "id": "z7o9PyMp4ok",
+            "title": "Happy new year 😂 #anandraja #comedy #funny #happynewyear",
+            "channel": "Anand raja official",
+            "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
+            "views": 13938791,
+            "age_hours": 33.2
+          }
+        ]
+      },
+      {
+        "phrase": "happy year",
+        "video_count": 4,
+        "momentum": 26.99,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "z7o9PyMp4ok",
+            "title": "Happy new year 😂 #anandraja #comedy #funny #happynewyear",
+            "channel": "Anand raja official",
+            "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
+            "views": 13938791,
+            "age_hours": 33.2
+          },
+          {
+            "id": "d_w-1gfhlV0",
+            "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
+            "channel": "Curious Of Explain",
+            "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
+            "views": 23585200,
+            "age_hours": 55.7
+          },
+          {
+            "id": "ZAjWGVtHx6Q",
+            "title": "SR= 2525 ASLAM SINGER ZAMIDAR {मत लगा कर ग़म की story} HAPPY NEW YEAR LETEST 4K AUDIO VIDEO SONG ",
+            "channel": "Aslam Singer Zamidar",
+            "thumbnail": "https://i.ytimg.com/vi/ZAjWGVtHx6Q/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=ZAjWGVtHx6Q",
+            "views": 697760,
+            "age_hours": 33.3
+          }
+        ]
+      },
+      {
+        "phrase": "baby",
+        "video_count": 4,
+        "momentum": 24.12,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "HpenUBlhnys",
+            "title": "Baby Says I Got This, Mommy!❤️👶🏼#baby #funny",
+            "channel": "Lemya Family",
+            "thumbnail": "https://i.ytimg.com/vi/HpenUBlhnys/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=HpenUBlhnys",
+            "views": 47308473,
+            "age_hours": 23.8
+          },
+          {
+            "id": "nHggrW184aM",
+            "title": "The pup had to swim back twice — baby elephant dunked him, and mama elephant did it again😂#funny",
+            "channel": "Laughter YMH",
+            "thumbnail": "https://i.ytimg.com/vi/nHggrW184aM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=nHggrW184aM",
+            "views": 142978217,
+            "age_hours": 178.6
+          },
+          {
+            "id": "31p5JYEndRY",
+            "title": "Wait 😍 #comedy #trolllife #funny #troll #fun #cutebaby #baby #newcomedy #love #jokes",
+            "channel": "Comedian Rubel ",
+            "thumbnail": "https://i.ytimg.com/vi/31p5JYEndRY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=31p5JYEndRY",
+            "views": 26177328,
+            "age_hours": 28.2
+          }
+        ]
+      },
+      {
+        "phrase": "year gift",
+        "video_count": 3,
+        "momentum": 22.55,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "lq0ZNiwGmd4",
+            "title": "New year gift for sister 🥹❤️ | #shorts #minivlog",
+            "channel": "The Roamer Amit",
+            "thumbnail": "https://i.ytimg.com/vi/lq0ZNiwGmd4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=lq0ZNiwGmd4",
+            "views": 20806319,
+            "age_hours": 22.9
+          },
+          {
+            "id": "5_sWP62Ww6I",
+            "title": "Kiska New Year gift jyada achcha tha🥰? #apachho #siblings #relatable #trendingshorts #newyear",
+            "channel": "Apachho Singh",
+            "thumbnail": "https://i.ytimg.com/vi/5_sWP62Ww6I/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5_sWP62Ww6I",
+            "views": 16667876,
+            "age_hours": 26.7
+          },
+          {
+            "id": "d_w-1gfhlV0",
+            "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
+            "channel": "Curious Of Explain",
+            "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
+            "views": 23585200,
+            "age_hours": 55.7
+          }
+        ]
+      },
+      {
+        "phrase": "wait comedy",
+        "video_count": 2,
+        "momentum": 14.69,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "31p5JYEndRY",
+            "title": "Wait 😍 #comedy #trolllife #funny #troll #fun #cutebaby #baby #newcomedy #love #jokes",
+            "channel": "Comedian Rubel ",
+            "thumbnail": "https://i.ytimg.com/vi/31p5JYEndRY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=31p5JYEndRY",
+            "views": 26177328,
+            "age_hours": 28.2
+          },
+          {
+            "id": "rrwG31rWzwA",
+            "title": "Wait 😍 #comedy #comedyforever #cutebaby #comedymove #funny #love #viralvideo #baby #prank #fun",
+            "channel": "Susmita Das",
+            "thumbnail": "https://i.ytimg.com/vi/rrwG31rWzwA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=rrwG31rWzwA",
+            "views": 76920454,
+            "age_hours": 148.2
+          }
+        ]
+      },
+      {
+        "phrase": "spirit pre teaser",
+        "video_count": 2,
+        "momentum": 14.2,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "49tsHMDuP7Q",
+            "title": "Spirit Pre-Teaser Was Crazy!! King & Monster Controversy? - Flick the News 111",
+            "channel": "FlickVerse",
+            "thumbnail": "https://i.ytimg.com/vi/49tsHMDuP7Q/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=49tsHMDuP7Q",
+            "views": 1118020,
+            "age_hours": 21.7
+          },
+          {
+            "id": "nOvObyg03QY",
+            "title": "Spirit Pre Teaser (Telugu) 2027 | Prabhas & Triptii Dimri | Sandeep Reddy Vanga | 4K",
+            "channel": "S-Series Studio ",
+            "thumbnail": "https://i.ytimg.com/vi/nOvObyg03QY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=nOvObyg03QY",
+            "views": 785277,
+            "age_hours": 27.9
+          }
+        ]
+      },
+      {
+        "phrase": "sandeep reddy vanga",
+        "video_count": 2,
+        "momentum": 13.89,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "O127DlnGIlo",
+            "title": "Spirit Trailer | Prabhas | Vivek Oberoi | Prakash Raj | Sandeep Reddy Vanga | Prabhas Spirit Trailer",
+            "channel": "Cinema Matters",
+            "thumbnail": "https://i.ytimg.com/vi/O127DlnGIlo/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=O127DlnGIlo",
+            "views": 2057102,
+            "age_hours": 47.8
+          },
+          {
+            "id": "nOvObyg03QY",
+            "title": "Spirit Pre Teaser (Telugu) 2027 | Prabhas & Triptii Dimri | Sandeep Reddy Vanga | 4K",
+            "channel": "S-Series Studio ",
+            "thumbnail": "https://i.ytimg.com/vi/nOvObyg03QY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=nOvObyg03QY",
+            "views": 785277,
+            "age_hours": 27.9
+          }
+        ]
+      },
+      {
+        "phrase": "jbl go4",
+        "video_count": 2,
+        "momentum": 12.63,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "pq6v3dUE0Ig",
+            "title": "JBL GO4 Open wireless speaker through sky with soil water pipe",
+            "channel": "JBL Wave",
+            "thumbnail": "https://i.ytimg.com/vi/pq6v3dUE0Ig/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=pq6v3dUE0Ig",
+            "views": 27645945,
+            "age_hours": 267.3
+          },
+          {
+            "id": "4h-kxZ8faJk",
+            "title": "Jbl go4 water jump test and throw speaker",
+            "channel": "Crazy  bass boosted ",
+            "thumbnail": "https://i.ytimg.com/vi/4h-kxZ8faJk/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=4h-kxZ8faJk",
+            "views": 9692938,
+            "age_hours": 98.3
           }
         ]
       }
@@ -2325,30 +1837,21 @@
     "GB": [
       {
         "phrase": "christmas",
-        "video_count": 6,
-        "momentum": 20.49,
+        "video_count": 5,
+        "momentum": 16.55,
         "regions": [
           "GB"
         ],
         "lang": "en",
         "example_videos": [
           {
-            "id": "UGm_gpGDNgA",
-            "title": "Post-Christmas snack time yayyy 🧚‍♀️✨❤️",
-            "channel": "charlierewilding",
-            "thumbnail": "https://i.ytimg.com/vi/UGm_gpGDNgA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=UGm_gpGDNgA",
-            "views": 155508,
-            "age_hours": 55.5
-          },
-          {
             "id": "k8T4DeYrp0o",
             "title": "Traveling to australia , bowie meets my brothers and Christmas Eve at the buswells",
             "channel": "Dianne Buswell",
             "thumbnail": "https://i.ytimg.com/vi/k8T4DeYrp0o/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=k8T4DeYrp0o",
-            "views": 242181,
-            "age_hours": 83.1
+            "views": 246564,
+            "age_hours": 91.8
           },
           {
             "id": "NkqfhpxOkH8",
@@ -2356,15 +1859,24 @@
             "channel": "Becky Lee",
             "thumbnail": "https://i.ytimg.com/vi/NkqfhpxOkH8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=NkqfhpxOkH8",
-            "views": 194695,
-            "age_hours": 106.7
+            "views": 203061,
+            "age_hours": 115.4
+          },
+          {
+            "id": "geqN917yEWA",
+            "title": "CHRISTMAS EVE & DAY VLOG | LAST VLOG OF 2026 | ZOE RAE",
+            "channel": "Zoe Rae",
+            "thumbnail": "https://i.ytimg.com/vi/geqN917yEWA/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=geqN917yEWA",
+            "views": 199684,
+            "age_hours": 92.3
           }
         ]
       },
       {
         "phrase": "christmas eve",
         "video_count": 3,
-        "momentum": 12.69,
+        "momentum": 12.56,
         "regions": [
           "GB"
         ],
@@ -2376,8 +1888,8 @@
             "channel": "Dianne Buswell",
             "thumbnail": "https://i.ytimg.com/vi/k8T4DeYrp0o/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=k8T4DeYrp0o",
-            "views": 242181,
-            "age_hours": 83.1
+            "views": 246564,
+            "age_hours": 91.8
           },
           {
             "id": "geqN917yEWA",
@@ -2385,8 +1897,8 @@
             "channel": "Zoe Rae",
             "thumbnail": "https://i.ytimg.com/vi/geqN917yEWA/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=geqN917yEWA",
-            "views": 195060,
-            "age_hours": 83.5
+            "views": 199684,
+            "age_hours": 92.3
           },
           {
             "id": "qpY2Fe1XmlA",
@@ -2394,15 +1906,44 @@
             "channel": "Saffron Barker",
             "thumbnail": "https://i.ytimg.com/vi/qpY2Fe1XmlA/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=qpY2Fe1XmlA",
-            "views": 96616,
-            "age_hours": 106.6
+            "views": 98319,
+            "age_hours": 115.4
+          }
+        ]
+      },
+      {
+        "phrase": "happy year",
+        "video_count": 2,
+        "momentum": 11.45,
+        "regions": [
+          "GB"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "M-HzzLqE8O0",
+            "title": "Happy New Year Live! 🎆 London Fireworks 2027 🔴 BBC",
+            "channel": "BBC",
+            "thumbnail": "https://i.ytimg.com/vi/M-HzzLqE8O0/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=M-HzzLqE8O0",
+            "views": 3356606,
+            "age_hours": 36.5
+          },
+          {
+            "id": "9C-Ghb2Mpd4",
+            "title": "Our first Food Bank Friday of 2027! 🧚‍♀️✨ Happy New Year you gorgeous caring lot 🥰❤️",
+            "channel": "charlierewilding",
+            "thumbnail": "https://i.ytimg.com/vi/9C-Ghb2Mpd4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=9C-Ghb2Mpd4",
+            "views": 60848,
+            "age_hours": 18.4
           }
         ]
       },
       {
         "phrase": "first time",
         "video_count": 2,
-        "momentum": 10.56,
+        "momentum": 10.38,
         "regions": [
           "GB"
         ],
@@ -2414,8 +1955,8 @@
             "channel": "Landen Levine",
             "thumbnail": "https://i.ytimg.com/vi/E5-PKP_AiKQ/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E5-PKP_AiKQ",
-            "views": 5558609,
-            "age_hours": 56.8
+            "views": 5698799,
+            "age_hours": 65.6
           },
           {
             "id": "b0k4MQBuNHk",
@@ -2423,48 +1964,18 @@
             "channel": "The Ingham Family",
             "thumbnail": "https://i.ytimg.com/vi/b0k4MQBuNHk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=b0k4MQBuNHk",
-            "views": 32724,
-            "age_hours": 34.7
+            "views": 34016,
+            "age_hours": 43.4
           }
         ]
       }
     ],
-    "CA": [
-      {
-        "phrase": "spirit pre teaser",
-        "video_count": 2,
-        "momentum": 16.57,
-        "regions": [
-          "CA"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "gXinW4g-Tt0",
-            "title": "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti | Sandeep Vanga | Bhushan K|Vishal M,Raj S",
-            "channel": "T-Series",
-            "thumbnail": "https://i.ytimg.com/vi/gXinW4g-Tt0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=gXinW4g-Tt0",
-            "views": 21938381,
-            "age_hours": 33.6
-          },
-          {
-            "id": "49tsHMDuP7Q",
-            "title": "Spirit Pre-Teaser Was Crazy!! King & Monster Controversy? - Flick the News 111",
-            "channel": "FlickVerse",
-            "thumbnail": "https://i.ytimg.com/vi/49tsHMDuP7Q/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=49tsHMDuP7Q",
-            "views": 740393,
-            "age_hours": 12.9
-          }
-        ]
-      }
-    ],
+    "CA": [],
     "DE": [
       {
         "phrase": "silvester",
-        "video_count": 8,
-        "momentum": 35.0,
+        "video_count": 7,
+        "momentum": 29.88,
         "regions": [
           "DE"
         ],
@@ -2476,8 +1987,8 @@
             "channel": "Mamiversum",
             "thumbnail": "https://i.ytimg.com/vi/mZ0B5hXiB3g/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=mZ0B5hXiB3g",
-            "views": 2459393,
-            "age_hours": 35.1
+            "views": 2491064,
+            "age_hours": 43.8
           },
           {
             "id": "XzE0GJNU6k0",
@@ -2485,62 +1996,24 @@
             "channel": "TypischCalvin",
             "thumbnail": "https://i.ytimg.com/vi/XzE0GJNU6k0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=XzE0GJNU6k0",
-            "views": 1740158,
-            "age_hours": 35.9
+            "views": 1770948,
+            "age_hours": 44.7
           },
           {
-            "id": "sm1c6uvi-uk",
-            "title": "Seid mal ehrlich! Wie verbringt ihr euer Silvester? 🤍 #silvester",
-            "channel": "yvonnedilauro",
-            "thumbnail": "https://i.ytimg.com/vi/sm1c6uvi-uk/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=sm1c6uvi-uk",
-            "views": 1318176,
-            "age_hours": 61.1
-          }
-        ]
-      },
-      {
-        "phrase": "alle",
-        "video_count": 4,
-        "momentum": 17.63,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "WKdS2sq2dgY",
-            "title": "Pov: Alle Cousins und Cousinen sind an Weihnachten beisammen🧑‍🎄😂#weihnachten #familie #lustig #fy",
-            "channel": "KevinWhoYT",
-            "thumbnail": "https://i.ytimg.com/vi/WKdS2sq2dgY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=WKdS2sq2dgY",
-            "views": 5281134,
-            "age_hours": 203.1
-          },
-          {
-            "id": "TobyYzKJ2dI",
-            "title": "Frei.Wild feat. Pflegekraft Manuel, Manuel Ostermann & Niklas o.f. - Nicht alle Engel tragen Flügel",
-            "channel": "Frei.Wild",
-            "thumbnail": "https://i.ytimg.com/vi/TobyYzKJ2dI/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TobyYzKJ2dI",
-            "views": 91592,
-            "age_hours": 14.1
-          },
-          {
-            "id": "-Y8J7GUFy-0",
-            "title": "Warum HASSEN mich ALLE BÄUME? 😭 | Mohi Plays",
-            "channel": "Mohi Plays",
-            "thumbnail": "https://i.ytimg.com/vi/-Y8J7GUFy-0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=-Y8J7GUFy-0",
-            "views": 216493,
-            "age_hours": 15.1
+            "id": "UsICZUpEAbM",
+            "title": "Wer hat damit gerechnet? 💀😂😂#silvester #chef #vitali #foryou #viral #silvester #comedy #meme",
+            "channel": "Chef",
+            "thumbnail": "https://i.ytimg.com/vi/UsICZUpEAbM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=UsICZUpEAbM",
+            "views": 1080654,
+            "age_hours": 60.9
           }
         ]
       },
       {
         "phrase": "guten rutsch",
         "video_count": 2,
-        "momentum": 12.25,
+        "momentum": 12.02,
         "regions": [
           "DE"
         ],
@@ -2552,8 +2025,8 @@
             "channel": "Lini",
             "thumbnail": "https://i.ytimg.com/vi/t8QB6F6SwEA/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=t8QB6F6SwEA",
-            "views": 2105109,
-            "age_hours": 36.6
+            "views": 2138317,
+            "age_hours": 45.3
           },
           {
             "id": "AsRq_eul5Ww",
@@ -2561,15 +2034,44 @@
             "channel": "Noel Dederichs Shorts",
             "thumbnail": "https://i.ytimg.com/vi/AsRq_eul5Ww/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=AsRq_eul5Ww",
-            "views": 1806935,
-            "age_hours": 35.3
+            "views": 1827565,
+            "age_hours": 44.0
+          }
+        ]
+      },
+      {
+        "phrase": "frohes neues",
+        "video_count": 2,
+        "momentum": 11.77,
+        "regions": [
+          "DE"
+        ],
+        "lang": "de",
+        "example_videos": [
+          {
+            "id": "mEEhIuofcZE",
+            "title": "Und damit Frohes Neues Jahr 😂 #shorts #sixseven | Lukas712",
+            "channel": "Lukas 712",
+            "thumbnail": "https://i.ytimg.com/vi/mEEhIuofcZE/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=mEEhIuofcZE",
+            "views": 1263988,
+            "age_hours": 37.3
+          },
+          {
+            "id": "k1x0tMFp00c",
+            "title": "frohes neues jahr euch allen! 🎉🍾",
+            "channel": "Noah & Nepo",
+            "thumbnail": "https://i.ytimg.com/vi/k1x0tMFp00c/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=k1x0tMFp00c",
+            "views": 872900,
+            "age_hours": 29.0
           }
         ]
       },
       {
         "phrase": "silvester comedy",
         "video_count": 2,
-        "momentum": 11.78,
+        "momentum": 11.6,
         "regions": [
           "DE"
         ],
@@ -2581,8 +2083,8 @@
             "channel": "TypischCalvin",
             "thumbnail": "https://i.ytimg.com/vi/XzE0GJNU6k0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=XzE0GJNU6k0",
-            "views": 1740158,
-            "age_hours": 35.9
+            "views": 1770948,
+            "age_hours": 44.7
           },
           {
             "id": "UsICZUpEAbM",
@@ -2590,15 +2092,44 @@
             "channel": "Chef",
             "thumbnail": "https://i.ytimg.com/vi/UsICZUpEAbM/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=UsICZUpEAbM",
-            "views": 1038792,
-            "age_hours": 52.2
+            "views": 1080654,
+            "age_hours": 60.9
+          }
+        ]
+      },
+      {
+        "phrase": "youtuber insel",
+        "video_count": 2,
+        "momentum": 11.5,
+        "regions": [
+          "DE"
+        ],
+        "lang": "de",
+        "example_videos": [
+          {
+            "id": "5kZ4zjmgrtw",
+            "title": "iCrimax TÖTET MICH als RACHE⚔️(YOUTUBER INSEL 4)",
+            "channel": "TriDan",
+            "thumbnail": "https://i.ytimg.com/vi/5kZ4zjmgrtw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5kZ4zjmgrtw",
+            "views": 27891,
+            "age_hours": 3.8
+          },
+          {
+            "id": "wntlMGmzjnw",
+            "title": "Ich KILLE TRIDAN den STÄRKSTEN PVP SPIELER in MINECRAFT! (YouTuber Insel)",
+            "channel": "iCrimax",
+            "thumbnail": "https://i.ytimg.com/vi/wntlMGmzjnw/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=wntlMGmzjnw",
+            "views": 40883,
+            "age_hours": 3.8
           }
         ]
       },
       {
         "phrase": "trailer german deutsch",
         "video_count": 2,
-        "momentum": 11.71,
+        "momentum": 11.28,
         "regions": [
           "DE"
         ],
@@ -2610,8 +2141,8 @@
             "channel": "KinoCheck",
             "thumbnail": "https://i.ytimg.com/vi/EVYzKFeuuRY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=EVYzKFeuuRY",
-            "views": 201102,
-            "age_hours": 13.4
+            "views": 235374,
+            "age_hours": 22.1
           },
           {
             "id": "stpsFv8MABY",
@@ -2619,15 +2150,15 @@
             "channel": "KinoCheck Heimkino",
             "thumbnail": "https://i.ytimg.com/vi/stpsFv8MABY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=stpsFv8MABY",
-            "views": 45345,
-            "age_hours": 16.0
+            "views": 51815,
+            "age_hours": 24.7
           }
         ]
       },
       {
         "phrase": "ahsoka staffel",
         "video_count": 2,
-        "momentum": 10.32,
+        "momentum": 9.95,
         "regions": [
           "DE"
         ],
@@ -2639,8 +2170,8 @@
             "channel": "KinoCheck",
             "thumbnail": "https://i.ytimg.com/vi/EVYzKFeuuRY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=EVYzKFeuuRY",
-            "views": 201102,
-            "age_hours": 13.4
+            "views": 235374,
+            "age_hours": 22.1
           },
           {
             "id": "tZkIl1LdZfw",
@@ -2648,47 +2179,84 @@
             "channel": "Star Wars Deutschland",
             "thumbnail": "https://i.ytimg.com/vi/tZkIl1LdZfw/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=tZkIl1LdZfw",
-            "views": 125435,
-            "age_hours": 18.7
+            "views": 134715,
+            "age_hours": 27.5
           }
         ]
       },
       {
         "phrase": "silvester schlagerbooom",
         "video_count": 2,
-        "momentum": 8.76,
+        "momentum": 8.75,
         "regions": [
           "DE"
         ],
         "lang": "de",
         "example_videos": [
           {
-            "id": "xB0WFx3L8as",
-            "title": "Semino Rossi - Hitmix (Silvester Schlagerbooom 2027)",
-            "channel": "Mein Herz schlägt Schlager",
-            "thumbnail": "https://i.ytimg.com/vi/xB0WFx3L8as/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=xB0WFx3L8as",
-            "views": 48106,
-            "age_hours": 16.0
-          },
-          {
             "id": "W9lYhC-Nc9g",
             "title": "Thomas Anders & Florian Silbereisen - Wenn Raketen steigen | Silvester Schlagerbooom 2027",
             "channel": "Schlager für Alle",
             "thumbnail": "https://i.ytimg.com/vi/W9lYhC-Nc9g/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=W9lYhC-Nc9g",
-            "views": 30276,
-            "age_hours": 11.9
+            "views": 63839,
+            "age_hours": 20.7
+          },
+          {
+            "id": "xB0WFx3L8as",
+            "title": "Semino Rossi - Hitmix (Silvester Schlagerbooom 2027)",
+            "channel": "Mein Herz schlägt Schlager",
+            "thumbnail": "https://i.ytimg.com/vi/xB0WFx3L8as/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=xB0WFx3L8as",
+            "views": 63081,
+            "age_hours": 24.7
           }
         ]
       }
     ],
-    "AU": [],
     "ALL": [
+      {
+        "phrase": "year",
+        "video_count": 10,
+        "momentum": 53.81,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "lq0ZNiwGmd4",
+            "title": "New year gift for sister 🥹❤️ | #shorts #minivlog",
+            "channel": "The Roamer Amit",
+            "thumbnail": "https://i.ytimg.com/vi/lq0ZNiwGmd4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=lq0ZNiwGmd4",
+            "views": 20806319,
+            "age_hours": 22.9
+          },
+          {
+            "id": "5_sWP62Ww6I",
+            "title": "Kiska New Year gift jyada achcha tha🥰? #apachho #siblings #relatable #trendingshorts #newyear",
+            "channel": "Apachho Singh",
+            "thumbnail": "https://i.ytimg.com/vi/5_sWP62Ww6I/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5_sWP62Ww6I",
+            "views": 16667876,
+            "age_hours": 26.7
+          },
+          {
+            "id": "z7o9PyMp4ok",
+            "title": "Happy new year 😂 #anandraja #comedy #funny #happynewyear",
+            "channel": "Anand raja official",
+            "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
+            "views": 13938791,
+            "age_hours": 33.2
+          }
+        ]
+      },
       {
         "phrase": "novo",
         "video_count": 10,
-        "momentum": 45.53,
+        "momentum": 44.87,
         "regions": [
           "BR"
         ],
@@ -2700,8 +2268,8 @@
             "channel": "oCastrin",
             "thumbnail": "https://i.ytimg.com/vi/Opu2GDrlfM8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Opu2GDrlfM8",
-            "views": 11468289,
-            "age_hours": 53.0
+            "views": 11594753,
+            "age_hours": 61.7
           },
           {
             "id": "ZCO296kjbq8",
@@ -2709,8 +2277,8 @@
             "channel": "Bia Amaral",
             "thumbnail": "https://i.ytimg.com/vi/ZCO296kjbq8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=ZCO296kjbq8",
-            "views": 5219810,
-            "age_hours": 61.1
+            "views": 5253359,
+            "age_hours": 69.8
           },
           {
             "id": "xqUMgLGBn7s",
@@ -2718,53 +2286,15 @@
             "channel": "Jaque Lemos",
             "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-            "views": 3459845,
-            "age_hours": 30.9
-          }
-        ]
-      },
-      {
-        "phrase": "year",
-        "video_count": 7,
-        "momentum": 38.04,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "q0YITRxq5_A",
-            "title": "New year special❤️🎂|SimranMakhija| #shorts #school #schoollife #comedy #funny #viral #trending #yt",
-            "channel": "Simran Makhija",
-            "thumbnail": "https://i.ytimg.com/vi/q0YITRxq5_A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=q0YITRxq5_A",
-            "views": 24739861,
-            "age_hours": 28.3
-          },
-          {
-            "id": "z7o9PyMp4ok",
-            "title": "Happy new year 😂 #anandraja #comedy #funny #happynewyear",
-            "channel": "Anand raja official",
-            "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
-            "views": 12265111,
-            "age_hours": 24.5
-          },
-          {
-            "id": "d_w-1gfhlV0",
-            "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
-            "channel": "Curious Of Explain",
-            "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
-            "views": 22891631,
-            "age_hours": 47.0
+            "views": 3706853,
+            "age_hours": 39.7
           }
         ]
       },
       {
         "phrase": "silvester",
-        "video_count": 8,
-        "momentum": 35.0,
+        "video_count": 7,
+        "momentum": 29.88,
         "regions": [
           "DE"
         ],
@@ -2776,8 +2306,8 @@
             "channel": "Mamiversum",
             "thumbnail": "https://i.ytimg.com/vi/mZ0B5hXiB3g/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=mZ0B5hXiB3g",
-            "views": 2459393,
-            "age_hours": 35.1
+            "views": 2491064,
+            "age_hours": 43.8
           },
           {
             "id": "XzE0GJNU6k0",
@@ -2785,100 +2315,24 @@
             "channel": "TypischCalvin",
             "thumbnail": "https://i.ytimg.com/vi/XzE0GJNU6k0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=XzE0GJNU6k0",
-            "views": 1740158,
-            "age_hours": 35.9
+            "views": 1770948,
+            "age_hours": 44.7
           },
           {
-            "id": "sm1c6uvi-uk",
-            "title": "Seid mal ehrlich! Wie verbringt ihr euer Silvester? 🤍 #silvester",
-            "channel": "yvonnedilauro",
-            "thumbnail": "https://i.ytimg.com/vi/sm1c6uvi-uk/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=sm1c6uvi-uk",
-            "views": 1318176,
-            "age_hours": 61.1
-          }
-        ]
-      },
-      {
-        "phrase": "never",
-        "video_count": 5,
-        "momentum": 26.3,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "AiECieW4AhQ",
-            "title": "iShowSpeed Never Grew Too Old For Grandma❤️‍🩹💯",
-            "channel": "ViralSprint",
-            "thumbnail": "https://i.ytimg.com/vi/AiECieW4AhQ/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=AiECieW4AhQ",
-            "views": 18112151,
-            "age_hours": 59.7
-          },
-          {
-            "id": "BeeXe7l_puM",
-            "title": "Never Leave Your Shark's Pool Light On 🦈",
-            "channel": "Zuevo",
-            "thumbnail": "https://i.ytimg.com/vi/BeeXe7l_puM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=BeeXe7l_puM",
-            "views": 9816139,
-            "age_hours": 27.8
-          },
-          {
-            "id": "8F6nPDHteLc",
-            "title": "Do this to never get your bag stolen 👀",
-            "channel": "Lockopia",
-            "thumbnail": "https://i.ytimg.com/vi/8F6nPDHteLc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=8F6nPDHteLc",
-            "views": 7886442,
-            "age_hours": 36.9
-          }
-        ]
-      },
-      {
-        "phrase": "christmas",
-        "video_count": 5,
-        "momentum": 23.6,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "a6WUqQvzP1A",
-            "title": "If You Missed the SUS Word in This Christmas Song, Check the Comments! 🎄💀",
-            "channel": "Babygoat",
-            "thumbnail": "https://i.ytimg.com/vi/a6WUqQvzP1A/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=a6WUqQvzP1A",
-            "views": 14666876,
-            "age_hours": 54.3
-          },
-          {
-            "id": "NqeaJ9lYqaI",
-            "title": "This Family Pranked The Younger Generation At Christmas Dinner",
-            "channel": "Short Comment",
-            "thumbnail": "https://i.ytimg.com/vi/NqeaJ9lYqaI/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NqeaJ9lYqaI",
-            "views": 8827555,
-            "age_hours": 78.4
-          },
-          {
-            "id": "gMQ5CxmeATc",
-            "title": "Our CHRiSTMAS HAUL w/ 16 KiDS! 2026 🎁😱",
-            "channel": "Not Enough Nelsons",
-            "thumbnail": "https://i.ytimg.com/vi/gMQ5CxmeATc/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=gMQ5CxmeATc",
-            "views": 607118,
-            "age_hours": 37.4
+            "id": "UsICZUpEAbM",
+            "title": "Wer hat damit gerechnet? 💀😂😂#silvester #chef #vitali #foryou #viral #silvester #comedy #meme",
+            "channel": "Chef",
+            "thumbnail": "https://i.ytimg.com/vi/UsICZUpEAbM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=UsICZUpEAbM",
+            "views": 1080654,
+            "age_hours": 60.9
           }
         ]
       },
       {
         "phrase": "happy year",
-        "video_count": 3,
-        "momentum": 21.01,
+        "video_count": 4,
+        "momentum": 26.99,
         "regions": [
           "IN"
         ],
@@ -2890,8 +2344,8 @@
             "channel": "Anand raja official",
             "thumbnail": "https://i.ytimg.com/vi/z7o9PyMp4ok/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=z7o9PyMp4ok",
-            "views": 12265111,
-            "age_hours": 24.5
+            "views": 13938791,
+            "age_hours": 33.2
           },
           {
             "id": "d_w-1gfhlV0",
@@ -2899,62 +2353,176 @@
             "channel": "Curious Of Explain",
             "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
-            "views": 22891631,
-            "age_hours": 47.0
+            "views": 23585200,
+            "age_hours": 55.7
           },
           {
-            "id": "h7mQ1zFxo6M",
-            "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
-            "channel": "Ananta Music World",
-            "thumbnail": "https://i.ytimg.com/vi/h7mQ1zFxo6M/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=h7mQ1zFxo6M",
-            "views": 1971392,
-            "age_hours": 26.4
+            "id": "ZAjWGVtHx6Q",
+            "title": "SR= 2525 ASLAM SINGER ZAMIDAR {मत लगा कर ग़म की story} HAPPY NEW YEAR LETEST 4K AUDIO VIDEO SONG ",
+            "channel": "Aslam Singer Zamidar",
+            "thumbnail": "https://i.ytimg.com/vi/ZAjWGVtHx6Q/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=ZAjWGVtHx6Q",
+            "views": 697760,
+            "age_hours": 33.3
           }
         ]
       },
       {
-        "phrase": "humor",
+        "phrase": "baby",
         "video_count": 4,
-        "momentum": 20.44,
+        "momentum": 24.12,
         "regions": [
-          "BR"
+          "IN"
         ],
-        "lang": "pt",
+        "lang": "en",
         "example_videos": [
           {
-            "id": "xqUMgLGBn7s",
-            "title": "FELIZ ANO NOVO! #humor #jaquelemos #comedia #memes",
-            "channel": "Jaque Lemos",
-            "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-            "views": 3459845,
-            "age_hours": 30.9
+            "id": "HpenUBlhnys",
+            "title": "Baby Says I Got This, Mommy!❤️👶🏼#baby #funny",
+            "channel": "Lemya Family",
+            "thumbnail": "https://i.ytimg.com/vi/HpenUBlhnys/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=HpenUBlhnys",
+            "views": 47308473,
+            "age_hours": 23.8
           },
           {
-            "id": "pt1REa9yqfM",
-            "title": "ONDE VÃO PASSAR O ANO NOVO?😹kkk        #shorts #humor",
-            "channel": "Biel Yoshi",
-            "thumbnail": "https://i.ytimg.com/vi/pt1REa9yqfM/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=pt1REa9yqfM",
-            "views": 2967055,
-            "age_hours": 30.1
+            "id": "nHggrW184aM",
+            "title": "The pup had to swim back twice — baby elephant dunked him, and mama elephant did it again😂#funny",
+            "channel": "Laughter YMH",
+            "thumbnail": "https://i.ytimg.com/vi/nHggrW184aM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=nHggrW184aM",
+            "views": 142978217,
+            "age_hours": 178.6
           },
           {
-            "id": "w7A8TckEJCk",
-            "title": "Pode entrar o cachorro não morde 😂😂😂😂#humor #memes #engraçados",
-            "channel": "SGD TV",
-            "thumbnail": "https://i.ytimg.com/vi/w7A8TckEJCk/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=w7A8TckEJCk",
-            "views": 2996780,
-            "age_hours": 36.1
+            "id": "31p5JYEndRY",
+            "title": "Wait 😍 #comedy #trolllife #funny #troll #fun #cutebaby #baby #newcomedy #love #jokes",
+            "channel": "Comedian Rubel ",
+            "thumbnail": "https://i.ytimg.com/vi/31p5JYEndRY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=31p5JYEndRY",
+            "views": 26177328,
+            "age_hours": 28.2
+          }
+        ]
+      },
+      {
+        "phrase": "year gift",
+        "video_count": 3,
+        "momentum": 22.55,
+        "regions": [
+          "IN"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "lq0ZNiwGmd4",
+            "title": "New year gift for sister 🥹❤️ | #shorts #minivlog",
+            "channel": "The Roamer Amit",
+            "thumbnail": "https://i.ytimg.com/vi/lq0ZNiwGmd4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=lq0ZNiwGmd4",
+            "views": 20806319,
+            "age_hours": 22.9
+          },
+          {
+            "id": "5_sWP62Ww6I",
+            "title": "Kiska New Year gift jyada achcha tha🥰? #apachho #siblings #relatable #trendingshorts #newyear",
+            "channel": "Apachho Singh",
+            "thumbnail": "https://i.ytimg.com/vi/5_sWP62Ww6I/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=5_sWP62Ww6I",
+            "views": 16667876,
+            "age_hours": 26.7
+          },
+          {
+            "id": "d_w-1gfhlV0",
+            "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
+            "channel": "Curious Of Explain",
+            "thumbnail": "https://i.ytimg.com/vi/d_w-1gfhlV0/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=d_w-1gfhlV0",
+            "views": 23585200,
+            "age_hours": 55.7
+          }
+        ]
+      },
+      {
+        "phrase": "christmas",
+        "video_count": 5,
+        "momentum": 22.13,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "a6WUqQvzP1A",
+            "title": "If You Missed the SUS Word in This Christmas Song, Check the Comments! 🎄💀",
+            "channel": "Babygoat",
+            "thumbnail": "https://i.ytimg.com/vi/a6WUqQvzP1A/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=a6WUqQvzP1A",
+            "views": 14766359,
+            "age_hours": 63.1
+          },
+          {
+            "id": "3Uti9MQkzwY",
+            "title": "Just got an Xbox for Christmas? Do these 2 things 🎄 #xbox #xboxseriess #xboxseriesx #xboxtrick",
+            "channel": "VXY Tech",
+            "thumbnail": "https://i.ytimg.com/vi/3Uti9MQkzwY/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=3Uti9MQkzwY",
+            "views": 1616739,
+            "age_hours": 131.2
+          },
+          {
+            "id": "gMQ5CxmeATc",
+            "title": "Our CHRiSTMAS HAUL w/ 16 KiDS! 2026 🎁😱",
+            "channel": "Not Enough Nelsons",
+            "thumbnail": "https://i.ytimg.com/vi/gMQ5CxmeATc/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=gMQ5CxmeATc",
+            "views": 661554,
+            "age_hours": 46.2
+          }
+        ]
+      },
+      {
+        "phrase": "never",
+        "video_count": 4,
+        "momentum": 20.73,
+        "regions": [
+          "US"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "AiECieW4AhQ",
+            "title": "iShowSpeed Never Grew Too Old For Grandma❤️‍🩹💯",
+            "channel": "ViralSprint",
+            "thumbnail": "https://i.ytimg.com/vi/AiECieW4AhQ/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=AiECieW4AhQ",
+            "views": 18772023,
+            "age_hours": 68.4
+          },
+          {
+            "id": "BeeXe7l_puM",
+            "title": "Never Leave Your Shark's Pool Light On 🦈",
+            "channel": "Zuevo",
+            "thumbnail": "https://i.ytimg.com/vi/BeeXe7l_puM/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=BeeXe7l_puM",
+            "views": 10493678,
+            "age_hours": 36.5
+          },
+          {
+            "id": "OZu20Avw0so",
+            "title": "setup so clean you’d never notice I have two gaming consoles behind the tv 🫣",
+            "channel": "Andrew Maddock",
+            "thumbnail": "https://i.ytimg.com/vi/OZu20Avw0so/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=OZu20Avw0so",
+            "views": 2361173,
+            "age_hours": 93.4
           }
         ]
       },
       {
         "phrase": "memes",
         "video_count": 4,
-        "momentum": 20.24,
+        "momentum": 19.96,
         "regions": [
           "BR"
         ],
@@ -2966,8 +2534,8 @@
             "channel": "Jaque Lemos",
             "thumbnail": "https://i.ytimg.com/vi/xqUMgLGBn7s/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=xqUMgLGBn7s",
-            "views": 3459845,
-            "age_hours": 30.9
+            "views": 3706853,
+            "age_hours": 39.7
           },
           {
             "id": "w7A8TckEJCk",
@@ -2975,8 +2543,8 @@
             "channel": "SGD TV",
             "thumbnail": "https://i.ytimg.com/vi/w7A8TckEJCk/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=w7A8TckEJCk",
-            "views": 2996780,
-            "age_hours": 36.1
+            "views": 3043046,
+            "age_hours": 44.8
           },
           {
             "id": "SYpe_5VuKFU",
@@ -2984,91 +2552,15 @@
             "channel": "Tio Q Rir",
             "thumbnail": "https://i.ytimg.com/vi/SYpe_5VuKFU/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=SYpe_5VuKFU",
-            "views": 7638891,
-            "age_hours": 103.3
-          }
-        ]
-      },
-      {
-        "phrase": "family",
-        "video_count": 4,
-        "momentum": 19.16,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "NqeaJ9lYqaI",
-            "title": "This Family Pranked The Younger Generation At Christmas Dinner",
-            "channel": "Short Comment",
-            "thumbnail": "https://i.ytimg.com/vi/NqeaJ9lYqaI/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=NqeaJ9lYqaI",
-            "views": 8827555,
-            "age_hours": 78.4
-          },
-          {
-            "id": "E1RqBFwgfnA",
-            "title": "The gift that got the whole family going",
-            "channel": "Jacqshorts",
-            "thumbnail": "https://i.ytimg.com/vi/E1RqBFwgfnA/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=E1RqBFwgfnA",
-            "views": 13269469,
-            "age_hours": 60.2
-          },
-          {
-            "id": "Ow7GAtmU11U",
-            "title": "WE'RE HAVING TWINS?! + telling family and friends we're pregnant",
-            "channel": "Montana & Ryan",
-            "thumbnail": "https://i.ytimg.com/vi/Ow7GAtmU11U/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=Ow7GAtmU11U",
-            "views": 701674,
-            "age_hours": 104.8
-          }
-        ]
-      },
-      {
-        "phrase": "minecraft",
-        "video_count": 4,
-        "momentum": 18.88,
-        "regions": [
-          "IN"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "b50Al4kKBAo",
-            "title": "Himlands - We Became an UNSTOPPABLE DUO! Minecraft SMP",
-            "channel": "YesSmartyPie",
-            "thumbnail": "https://i.ytimg.com/vi/b50Al4kKBAo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=b50Al4kKBAo",
-            "views": 1372433,
-            "age_hours": 46.5
-          },
-          {
-            "id": "DiDV0H8aZDo",
-            "title": "5 RAREST Scary Minecraft Mobs in Real Life!",
-            "channel": "Carry Depie",
-            "thumbnail": "https://i.ytimg.com/vi/DiDV0H8aZDo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=DiDV0H8aZDo",
-            "views": 1298763,
-            "age_hours": 39.1
-          },
-          {
-            "id": "jBgY6qfU8bo",
-            "title": "Carry and Doorbin Become Fat and Got Kicked in Minecraft..",
-            "channel": "Karry Kraft",
-            "thumbnail": "https://i.ytimg.com/vi/jBgY6qfU8bo/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=jBgY6qfU8bo",
-            "views": 454082,
-            "age_hours": 16.4
+            "views": 7698250,
+            "age_hours": 112.0
           }
         ]
       },
       {
         "phrase": "ahsoka",
         "video_count": 4,
-        "momentum": 18.78,
+        "momentum": 17.97,
         "regions": [
           "US"
         ],
@@ -3080,8 +2572,8 @@
             "channel": "Star Wars",
             "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-            "views": 2954812,
-            "age_hours": 26.3
+            "views": 3212563,
+            "age_hours": 35.1
           },
           {
             "id": "7efluElb2sY",
@@ -3089,8 +2581,8 @@
             "channel": "Star Wars Theory",
             "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "views": 97723,
-            "age_hours": 8.2
+            "views": 140141,
+            "age_hours": 16.9
           },
           {
             "id": "6B40FrfQKXs",
@@ -3098,15 +2590,15 @@
             "channel": "Emergency Awesome",
             "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "views": 39335,
-            "age_hours": 3.1
+            "views": 151410,
+            "age_hours": 11.8
           }
         ]
       },
       {
-        "phrase": "roblox",
-        "video_count": 4,
-        "momentum": 18.6,
+        "phrase": "ao vivo",
+        "video_count": 3,
+        "momentum": 17.22,
         "regions": [
           "BR"
         ],
@@ -3116,35 +2608,35 @@
             "id": "gJzUgMLFk9g",
             "title": "FS Ao vivo no Roblox!",
             "channel": "Fabricando Sorrisos",
-            "thumbnail": "https://i.ytimg.com/vi/gJzUgMLFk9g/mqdefault.jpg?v=6b38407c",
+            "thumbnail": "https://i.ytimg.com/vi/gJzUgMLFk9g/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=gJzUgMLFk9g",
-            "views": 761112,
-            "age_hours": 3.9
+            "views": 850135,
+            "age_hours": 8.4
           },
           {
-            "id": "tXZKSHf-ixs",
-            "title": "SOBREVIVA NESSA ESCADA DE MONSTROS NO ROBLOX",
-            "channel": "Amy Scarletona",
-            "thumbnail": "https://i.ytimg.com/vi/tXZKSHf-ixs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=tXZKSHf-ixs",
-            "views": 81918,
-            "age_hours": 5.1
+            "id": "hJHfw0PIKBk",
+            "title": "PRIMEIRA LIVE DO ANO! FINALIZANDO MEUS JOGOS! CRIANDO ALGO NOVO! GROK 5 CHEGOU ? ELGATO AO VIVO",
+            "channel": "EL GATO",
+            "thumbnail": "https://i.ytimg.com/vi/hJHfw0PIKBk/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=hJHfw0PIKBk",
+            "views": 240656,
+            "age_hours": 10.3
           },
           {
-            "id": "VS6MFpXxy64",
-            "title": "Nesta Cidade, Todo Mundo é de MASSINHA… Menos Eu | Animação Roblox",
-            "channel": "Breu Quadrado",
-            "thumbnail": "https://i.ytimg.com/vi/VS6MFpXxy64/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=VS6MFpXxy64",
-            "views": 211667,
-            "age_hours": 8.1
+            "id": "NSHA1AD3xn8",
+            "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+            "channel": "REI DOS HITS",
+            "thumbnail": "https://i.ytimg.com/vi/NSHA1AD3xn8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=NSHA1AD3xn8",
+            "views": 188251,
+            "age_hours": 22.8
           }
         ]
       },
       {
         "phrase": "ahsoka season",
         "video_count": 3,
-        "momentum": 17.94,
+        "momentum": 17.21,
         "regions": [
           "US"
         ],
@@ -3156,8 +2648,8 @@
             "channel": "Star Wars",
             "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-            "views": 2954812,
-            "age_hours": 26.3
+            "views": 3212563,
+            "age_hours": 35.1
           },
           {
             "id": "7efluElb2sY",
@@ -3165,8 +2657,8 @@
             "channel": "Star Wars Theory",
             "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "views": 97723,
-            "age_hours": 8.2
+            "views": 140141,
+            "age_hours": 16.9
           },
           {
             "id": "6B40FrfQKXs",
@@ -3174,91 +2666,15 @@
             "channel": "Emergency Awesome",
             "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "views": 39335,
-            "age_hours": 3.1
-          }
-        ]
-      },
-      {
-        "phrase": "season",
-        "video_count": 4,
-        "momentum": 17.8,
-        "regions": [
-          "US"
-        ],
-        "lang": "en",
-        "example_videos": [
-          {
-            "id": "fxsU7IsaJm0",
-            "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
-            "channel": "Star Wars",
-            "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-            "views": 2954812,
-            "age_hours": 26.3
-          },
-          {
-            "id": "7efluElb2sY",
-            "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-            "channel": "Star Wars Theory",
-            "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-            "views": 97723,
-            "age_hours": 8.2
-          },
-          {
-            "id": "6B40FrfQKXs",
-            "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
-            "channel": "Emergency Awesome",
-            "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-            "views": 39335,
-            "age_hours": 3.1
-          }
-        ]
-      },
-      {
-        "phrase": "alle",
-        "video_count": 4,
-        "momentum": 17.63,
-        "regions": [
-          "DE"
-        ],
-        "lang": "de",
-        "example_videos": [
-          {
-            "id": "WKdS2sq2dgY",
-            "title": "Pov: Alle Cousins und Cousinen sind an Weihnachten beisammen🧑‍🎄😂#weihnachten #familie #lustig #fy",
-            "channel": "KevinWhoYT",
-            "thumbnail": "https://i.ytimg.com/vi/WKdS2sq2dgY/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=WKdS2sq2dgY",
-            "views": 5281134,
-            "age_hours": 203.1
-          },
-          {
-            "id": "TobyYzKJ2dI",
-            "title": "Frei.Wild feat. Pflegekraft Manuel, Manuel Ostermann & Niklas o.f. - Nicht alle Engel tragen Flügel",
-            "channel": "Frei.Wild",
-            "thumbnail": "https://i.ytimg.com/vi/TobyYzKJ2dI/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=TobyYzKJ2dI",
-            "views": 91592,
-            "age_hours": 14.1
-          },
-          {
-            "id": "-Y8J7GUFy-0",
-            "title": "Warum HASSEN mich ALLE BÄUME? 😭 | Mohi Plays",
-            "channel": "Mohi Plays",
-            "thumbnail": "https://i.ytimg.com/vi/-Y8J7GUFy-0/mqdefault.jpg",
-            "url": "https://www.youtube.com/watch?v=-Y8J7GUFy-0",
-            "views": 216493,
-            "age_hours": 15.1
+            "views": 151410,
+            "age_hours": 11.8
           }
         ]
       },
       {
         "phrase": "iphone pro max",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -3270,8 +2686,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -3279,15 +2695,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "pro max chekthis",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -3299,8 +2715,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -3308,15 +2724,15 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       },
       {
         "phrase": "max chekthis brazilian",
         "video_count": 2,
-        "momentum": 16.97,
+        "momentum": 16.78,
         "regions": [
           "BR"
         ],
@@ -3328,8 +2744,8 @@
             "channel": "Larissa Sousa ",
             "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
-            "views": 1479443,
-            "age_hours": 108.1
+            "views": 1482843,
+            "age_hours": 116.8
           },
           {
             "id": "E2NbrU1VDo4",
@@ -3337,8 +2753,95 @@
             "channel": "Josè fernando",
             "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
             "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
-            "views": 710794,
-            "age_hours": 62.1
+            "views": 713736,
+            "age_hours": 70.9
+          }
+        ]
+      },
+      {
+        "phrase": "chekthis brazilian brasileirão",
+        "video_count": 2,
+        "momentum": 16.78,
+        "regions": [
+          "BR"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "Ec9W9zb4Ru8",
+            "title": "New Iphone 17 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+            "channel": "Larissa Sousa ",
+            "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
+            "views": 1482843,
+            "age_hours": 116.8
+          },
+          {
+            "id": "E2NbrU1VDo4",
+            "title": "New Iphone 18 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+            "channel": "Josè fernando",
+            "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
+            "views": 713736,
+            "age_hours": 70.9
+          }
+        ]
+      },
+      {
+        "phrase": "brazilian brasileirão smartphone",
+        "video_count": 2,
+        "momentum": 16.78,
+        "regions": [
+          "BR"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "Ec9W9zb4Ru8",
+            "title": "New Iphone 17 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+            "channel": "Larissa Sousa ",
+            "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
+            "views": 1482843,
+            "age_hours": 116.8
+          },
+          {
+            "id": "E2NbrU1VDo4",
+            "title": "New Iphone 18 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+            "channel": "Josè fernando",
+            "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
+            "views": 713736,
+            "age_hours": 70.9
+          }
+        ]
+      },
+      {
+        "phrase": "brasileirão smartphone shorts",
+        "video_count": 2,
+        "momentum": 16.78,
+        "regions": [
+          "BR"
+        ],
+        "lang": "en",
+        "example_videos": [
+          {
+            "id": "Ec9W9zb4Ru8",
+            "title": "New Iphone 17 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+            "channel": "Larissa Sousa ",
+            "thumbnail": "https://i.ytimg.com/vi/Ec9W9zb4Ru8/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=Ec9W9zb4Ru8",
+            "views": 1482843,
+            "age_hours": 116.8
+          },
+          {
+            "id": "E2NbrU1VDo4",
+            "title": "New Iphone 18 pro max chekthis out ☠️ #brazilian #brasileirão #smartphone #shorts #shortsfeed #short",
+            "channel": "Josè fernando",
+            "thumbnail": "https://i.ytimg.com/vi/E2NbrU1VDo4/mqdefault.jpg",
+            "url": "https://www.youtube.com/watch?v=E2NbrU1VDo4",
+            "views": 713736,
+            "age_hours": 70.9
           }
         ]
       }
@@ -3346,91 +2849,110 @@
   },
   "trending_searches": [
     {
-      "phrase": "why is it spicy",
-      "prefix": "why is",
-      "rank": 1,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "why do you keep remembering",
-      "prefix": "why do",
-      "rank": 1,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "what are you doing new year's eve",
-      "prefix": "what are",
-      "rank": 1,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "what happened to megan katseye",
-      "prefix": "what happened",
-      "rank": 1,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "worst way riley green",
-      "prefix": "worst",
-      "rank": 1,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "topper guild",
-      "prefix": "top",
-      "rank": 1,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "should i stay or should i go",
-      "prefix": "should i",
-      "rank": 1,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "can you feel my heart",
-      "prefix": "can you",
-      "rank": 1,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
-      "is_new": true
-    },
-    {
-      "phrase": "how to draw",
+      "phrase": "how to tie a tie",
       "prefix": "how to",
-      "rank": 2,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
+      "rank": 1,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
       "is_new": true
     },
     {
-      "phrase": "how do i live without you",
+      "phrase": "how do i say goodbye dean lewis",
+      "prefix": "how do",
+      "rank": 1,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "how does it feel d'angelo",
+      "prefix": "how does",
+      "rank": 1,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "why does he call you darling",
+      "prefix": "why does",
+      "rank": 1,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "what is love",
+      "prefix": "what is",
+      "rank": 1,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "besties",
+      "prefix": "best",
+      "rank": 1,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "is it a crime mariah the scientist",
+      "prefix": "is it",
+      "rank": 1,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "how do i say goodbye",
       "prefix": "how do",
       "rank": 2,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
       "is_new": true
     },
     {
-      "phrase": "how does ai work",
-      "prefix": "how does",
+      "phrase": "why is gamora",
+      "prefix": "why is",
       "rank": 2,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
       "is_new": true
     },
     {
-      "phrase": "why do birds suddenly appear",
-      "prefix": "why do",
+      "phrase": "why does the sun go on shining",
+      "prefix": "why does",
       "rank": 2,
-      "first_seen_at": "2027-01-02T04:04:29.916578+00:00",
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "what is love baby dont hurt me no",
+      "prefix": "what is",
+      "rank": 2,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
+      "is_new": true
+    },
+    {
+      "phrase": "what are you listening to chris stapleton",
+      "prefix": "what are",
+      "rank": 2,
+      "first_seen_at": "2027-01-02T12:48:10.726732+00:00",
       "is_new": true
     }
   ],
   "breakout_videos": [
+    {
+      "id": "h1Dl2FBRDuA",
+      "title": "FIRST MEME OF 2027 ‼️ #relatablestories #comedy #funnymemes",
+      "channel": "Tyler Vitelli",
+      "channel_id": "UC1EALOoYjviTgAakJ-phJFg",
+      "thumbnail": "https://i.ytimg.com/vi/h1Dl2FBRDuA/mqdefault.jpg",
+      "published_at": "2027-01-01T13:11:46Z",
+      "category_id": "24",
+      "views": 7153589,
+      "likes": 292164,
+      "comments": 170042,
+      "age_hours": 23.6,
+      "views_per_hour": 303046,
+      "momentum": 7.232,
+      "url": "https://www.youtube.com/watch?v=h1Dl2FBRDuA",
+      "region": "AU",
+      "category": "Entertainment",
+      "_detected_lang": "en"
+    },
     {
       "id": "Ovd0o3JRyEU",
       "title": "O QUE TÁ ACONTECENDO COM OS COMENTÁRIOS?",
@@ -3439,16 +2961,35 @@
       "thumbnail": "https://i.ytimg.com/vi/Ovd0o3JRyEU/mqdefault.jpg",
       "published_at": "2026-12-31T15:00:18Z",
       "category_id": "24",
-      "views": 10807199,
-      "likes": 187597,
-      "comments": 221470,
-      "age_hours": 37.1,
-      "views_per_hour": 291541,
-      "momentum": 6.774,
+      "views": 11011584,
+      "likes": 189696,
+      "comments": 222966,
+      "age_hours": 45.8,
+      "views_per_hour": 240442,
+      "momentum": 6.656,
       "url": "https://www.youtube.com/watch?v=Ovd0o3JRyEU",
       "region": "BR",
       "category": "Entertainment",
       "_detected_lang": "pt"
+    },
+    {
+      "id": "KfXgdw8cJtc",
+      "title": "Will you ride this paw patrol coaster? 🤪",
+      "channel": "angeleat",
+      "channel_id": "UCFZUnh0bzXp65mNMkhvGA3g",
+      "thumbnail": "https://i.ytimg.com/vi/KfXgdw8cJtc/mqdefault.jpg",
+      "published_at": "2027-01-01T13:04:36Z",
+      "category_id": "24",
+      "views": 80869925,
+      "likes": 284263,
+      "comments": 980,
+      "age_hours": 23.7,
+      "views_per_hour": 3408705,
+      "momentum": 6.579,
+      "url": "https://www.youtube.com/watch?v=KfXgdw8cJtc",
+      "region": "US",
+      "category": "Entertainment",
+      "_detected_lang": "en"
     },
     {
       "id": "v_rVU4RytoY",
@@ -3458,34 +2999,34 @@
       "thumbnail": "https://i.ytimg.com/vi/v_rVU4RytoY/mqdefault.jpg",
       "published_at": "2026-12-31T23:33:42Z",
       "category_id": "22",
-      "views": 52039806,
-      "likes": 1526682,
-      "comments": 1888,
-      "age_hours": 28.5,
-      "views_per_hour": 1825183,
-      "momentum": 6.631,
+      "views": 53997333,
+      "likes": 1558249,
+      "comments": 1921,
+      "age_hours": 37.2,
+      "views_per_hour": 1449973,
+      "momentum": 6.519,
       "url": "https://www.youtube.com/watch?v=v_rVU4RytoY",
       "region": "IN",
       "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
-      "id": "HzruH7byCBM",
-      "title": "THE LAST ELEVATOR 😱 | SCARY GHOST GAME 🔴 | HORROR GAMEPLAY LIVE #TheLastElevator #Gaming #Stream",
-      "channel": "Pubg Ghost Live ",
-      "channel_id": "UCe3N4I_mpTzl976HX14vtvw",
-      "thumbnail": "https://i.ytimg.com/vi/HzruH7byCBM/mqdefault.jpg",
-      "published_at": "2027-01-01T17:58:30Z",
-      "category_id": "24",
-      "views": 41252884,
-      "likes": 29034,
-      "comments": 17,
-      "age_hours": 10.1,
-      "views_per_hour": 4084974,
-      "momentum": 6.621,
-      "url": "https://www.youtube.com/watch?v=HzruH7byCBM",
-      "region": "IN",
-      "category": "Entertainment",
+      "id": "hiuJgefYpRA",
+      "title": "Parents hack that will live forever 🥀✌️",
+      "channel": "ᴄᴀᴘ...ʜᴏᴏᴅ",
+      "channel_id": "UCkaMwxgMN2ne8ShfnEMYk6g",
+      "thumbnail": "https://i.ytimg.com/vi/hiuJgefYpRA/mqdefault.jpg",
+      "published_at": "2027-01-01T23:00:24Z",
+      "category_id": "22",
+      "views": 25116575,
+      "likes": 267405,
+      "comments": 5197,
+      "age_hours": 13.8,
+      "views_per_hour": 1820769,
+      "momentum": 6.407,
+      "url": "https://www.youtube.com/watch?v=hiuJgefYpRA",
+      "region": "US",
+      "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
@@ -3496,72 +3037,72 @@
       "thumbnail": "https://i.ytimg.com/vi/ppFcHfrTT4E/mqdefault.jpg",
       "published_at": "2027-01-01T08:46:01Z",
       "category_id": "22",
-      "views": 42636337,
-      "likes": 318739,
-      "comments": 691,
-      "age_hours": 19.3,
-      "views_per_hour": 2208303,
-      "momentum": 6.44,
+      "views": 57338946,
+      "likes": 403011,
+      "comments": 880,
+      "age_hours": 28.0,
+      "views_per_hour": 2045235,
+      "momentum": 6.4,
       "url": "https://www.youtube.com/watch?v=ppFcHfrTT4E",
       "region": "BR",
       "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
-      "id": "KfXgdw8cJtc",
-      "title": "Will you ride this paw patrol coaster? 🤪",
-      "channel": "angeleat",
-      "channel_id": "UCFZUnh0bzXp65mNMkhvGA3g",
-      "thumbnail": "https://i.ytimg.com/vi/KfXgdw8cJtc/mqdefault.jpg",
-      "published_at": "2027-01-01T13:04:36Z",
+      "id": "HpenUBlhnys",
+      "title": "Baby Says I Got This, Mommy!❤️👶🏼#baby #funny",
+      "channel": "Lemya Family",
+      "channel_id": "UCiFAMzaEn8SnTfliLyMk5dA",
+      "thumbnail": "https://i.ytimg.com/vi/HpenUBlhnys/mqdefault.jpg",
+      "published_at": "2027-01-01T13:00:43Z",
       "category_id": "24",
-      "views": 31420380,
-      "likes": 133131,
-      "comments": 358,
-      "age_hours": 15.0,
-      "views_per_hour": 2095218,
-      "momentum": 6.376,
-      "url": "https://www.youtube.com/watch?v=KfXgdw8cJtc",
-      "region": "US",
+      "views": 47308473,
+      "likes": 213722,
+      "comments": 257,
+      "age_hours": 23.8,
+      "views_per_hour": 1988587,
+      "momentum": 6.356,
+      "url": "https://www.youtube.com/watch?v=HpenUBlhnys",
+      "region": "IN",
       "category": "Entertainment",
       "_detected_lang": "en"
     },
     {
-      "id": "dALa69Qg_fA",
-      "title": "I BOUGHT A BUGATTI CHIRON THAT SHOULDN'T EXIST",
-      "channel": "Mat Armstrong",
-      "channel_id": "UCcLYOTz3ct6_lk9iLToxxAw",
-      "thumbnail": "https://i.ytimg.com/vi/dALa69Qg_fA/mqdefault.jpg",
-      "published_at": "2027-01-01T18:00:39Z",
-      "category_id": "2",
-      "views": 5267582,
-      "likes": 244338,
-      "comments": 10445,
-      "age_hours": 10.1,
-      "views_per_hour": 523497,
-      "momentum": 6.363,
-      "url": "https://www.youtube.com/watch?v=dALa69Qg_fA",
-      "region": "GB",
-      "category": "Other",
+      "id": "Nb0zfsq_sfU",
+      "title": "He grew a REAL sapphire from kitchen foil 💎 Ruby or sapphire?",
+      "channel": "RB SURVIVE",
+      "channel_id": "UC4PZMTwlSThGBNPMvfIZ6zA",
+      "thumbnail": "https://i.ytimg.com/vi/Nb0zfsq_sfU/mqdefault.jpg",
+      "published_at": "2027-01-01T12:21:30Z",
+      "category_id": "22",
+      "views": 18310940,
+      "likes": 715838,
+      "comments": 6104,
+      "age_hours": 24.4,
+      "views_per_hour": 749132,
+      "momentum": 6.353,
+      "url": "https://www.youtube.com/watch?v=Nb0zfsq_sfU",
+      "region": "US",
+      "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
-      "id": "0MvVbqHF9k0",
-      "title": "these friends didn't want to let go of 2026 🥹🩷 #usa",
-      "channel": "GJShortz",
-      "channel_id": "UC8OI1ChjSVOcf5EuSHKPLQA",
-      "thumbnail": "https://i.ytimg.com/vi/0MvVbqHF9k0/mqdefault.jpg",
-      "published_at": "2027-01-01T01:00:03Z",
-      "category_id": "24",
-      "views": 43376399,
-      "likes": 261813,
-      "comments": 12075,
-      "age_hours": 27.1,
-      "views_per_hour": 1602258,
-      "momentum": 6.297,
-      "url": "https://www.youtube.com/watch?v=0MvVbqHF9k0",
-      "region": "US",
-      "category": "Entertainment",
+      "id": "lq0ZNiwGmd4",
+      "title": "New year gift for sister 🥹❤️ | #shorts #minivlog",
+      "channel": "The Roamer Amit",
+      "channel_id": "UC_cecSRU92J2m-BrgbEyfSQ",
+      "thumbnail": "https://i.ytimg.com/vi/lq0ZNiwGmd4/mqdefault.jpg",
+      "published_at": "2027-01-01T13:55:12Z",
+      "category_id": "22",
+      "views": 20806319,
+      "likes": 597233,
+      "comments": 4863,
+      "age_hours": 22.9,
+      "views_per_hour": 909290,
+      "momentum": 6.315,
+      "url": "https://www.youtube.com/watch?v=lq0ZNiwGmd4",
+      "region": "IN",
+      "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
@@ -3572,15 +3113,110 @@
       "thumbnail": "https://i.ytimg.com/vi/sJVBFmQuLts/mqdefault.jpg",
       "published_at": "2027-01-01T10:30:28Z",
       "category_id": "24",
-      "views": 29412791,
-      "likes": 118393,
-      "comments": 105,
-      "age_hours": 17.6,
-      "views_per_hour": 1674413,
-      "momentum": 6.274,
+      "views": 43148494,
+      "likes": 153166,
+      "comments": 141,
+      "age_hours": 26.3,
+      "views_per_hour": 1640992,
+      "momentum": 6.259,
       "url": "https://www.youtube.com/watch?v=sJVBFmQuLts",
       "region": "IN",
       "category": "Entertainment",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "7TkPh_pjvwM",
+      "title": "part - 76 😂 #funny #edit #babyshorts",
+      "channel": "TEAMRAD",
+      "channel_id": "UC7JaMj7i7uhJ0PfxFHYJArg",
+      "thumbnail": "https://i.ytimg.com/vi/7TkPh_pjvwM/mqdefault.jpg",
+      "published_at": "2027-01-01T14:30:33Z",
+      "category_id": "24",
+      "views": 28331767,
+      "likes": 297395,
+      "comments": 4602,
+      "age_hours": 22.3,
+      "views_per_hour": 1270939,
+      "momentum": 6.242,
+      "url": "https://www.youtube.com/watch?v=7TkPh_pjvwM",
+      "region": "US",
+      "category": "Entertainment",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "OpFR6_g3ER0",
+      "title": "സ്റ്റീഫൻ നമ്മളുദ്ദേശിച്ച ആളല്ല സാർ 😹 #cat #kitten #comedy #viral",
+      "channel": "mee and meoww",
+      "channel_id": "UCk-ZiC-ejGwiDe2hXhfOstg",
+      "thumbnail": "https://i.ytimg.com/vi/OpFR6_g3ER0/mqdefault.jpg",
+      "published_at": "2027-01-01T14:05:32Z",
+      "category_id": "22",
+      "views": 31855526,
+      "likes": 163288,
+      "comments": 317,
+      "age_hours": 22.7,
+      "views_per_hour": 1402731,
+      "momentum": 6.211,
+      "url": "https://www.youtube.com/watch?v=OpFR6_g3ER0",
+      "region": "IN",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "QP9H4xAa4ro",
+      "title": "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky Kaushal, Sanjay Leela Bhansali, Sunidhi C",
+      "channel": "Saregama Music",
+      "channel_id": "UC_A7K2dXFsTMAciGmnNxy-Q",
+      "thumbnail": "https://i.ytimg.com/vi/QP9H4xAa4ro/mqdefault.jpg",
+      "published_at": "2027-01-02T06:33:11Z",
+      "category_id": "10",
+      "views": 5648724,
+      "likes": 65454,
+      "comments": 10983,
+      "age_hours": 6.2,
+      "views_per_hour": 904083,
+      "momentum": 6.21,
+      "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
+      "region": "US",
+      "category": "Other",
+      "_detected_lang": "pt"
+    },
+    {
+      "id": "0MvVbqHF9k0",
+      "title": "these friends didn't want to let go of 2026 🥹🩷 #usa",
+      "channel": "GJShortz",
+      "channel_id": "UC8OI1ChjSVOcf5EuSHKPLQA",
+      "thumbnail": "https://i.ytimg.com/vi/0MvVbqHF9k0/mqdefault.jpg",
+      "published_at": "2027-01-01T01:00:03Z",
+      "category_id": "24",
+      "views": 46181146,
+      "likes": 270622,
+      "comments": 12587,
+      "age_hours": 35.8,
+      "views_per_hour": 1289964,
+      "momentum": 6.199,
+      "url": "https://www.youtube.com/watch?v=0MvVbqHF9k0",
+      "region": "US",
+      "category": "Entertainment",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "JiJKG5dmJl8",
+      "title": "जय छठी माईया 🌺🔱 #mahadev #omnamahshivaya #trendingshorts #youtubeshorts #shortsfeed #shortsviral",
+      "channel": "Annu official Gkp",
+      "channel_id": "UCNQCUxYqbCH5C40z5eB-BcQ",
+      "thumbnail": "https://i.ytimg.com/vi/JiJKG5dmJl8/mqdefault.jpg",
+      "published_at": "2027-01-01T11:23:33Z",
+      "category_id": "22",
+      "views": 32167087,
+      "likes": 225982,
+      "comments": 99,
+      "age_hours": 25.4,
+      "views_per_hour": 1265952,
+      "momentum": 6.188,
+      "url": "https://www.youtube.com/watch?v=JiJKG5dmJl8",
+      "region": "IN",
+      "category": "People & Blogs",
       "_detected_lang": "en"
     },
     {
@@ -3591,34 +3227,34 @@
       "thumbnail": "https://i.ytimg.com/vi/ZsPUInPaDqg/mqdefault.jpg",
       "published_at": "2026-12-31T21:42:32Z",
       "category_id": "22",
-      "views": 43883260,
-      "likes": 307587,
-      "comments": 3504,
-      "age_hours": 30.4,
-      "views_per_hour": 1445176,
-      "momentum": 6.251,
+      "views": 48917083,
+      "likes": 323203,
+      "comments": 3605,
+      "age_hours": 39.1,
+      "views_per_hour": 1251286,
+      "momentum": 6.182,
       "url": "https://www.youtube.com/watch?v=ZsPUInPaDqg",
       "region": "BR",
       "category": "People & Blogs",
       "_detected_lang": "es"
     },
     {
-      "id": "T4ZhFOLYeRQ",
-      "title": "it’s the hair flip for me. #shorts #icon #queens",
-      "channel": "Gisele",
-      "channel_id": "UC5GoBMWu4TQhHagSipB5Phg",
-      "thumbnail": "https://i.ytimg.com/vi/T4ZhFOLYeRQ/mqdefault.jpg",
-      "published_at": "2026-12-31T17:09:19Z",
-      "category_id": "22",
-      "views": 24889142,
-      "likes": 664390,
-      "comments": 6826,
-      "age_hours": 34.9,
-      "views_per_hour": 712791,
-      "momentum": 6.181,
-      "url": "https://www.youtube.com/watch?v=T4ZhFOLYeRQ",
+      "id": "dALa69Qg_fA",
+      "title": "I BOUGHT A BUGATTI CHIRON THAT SHOULDN'T EXIST",
+      "channel": "Mat Armstrong",
+      "channel_id": "UCcLYOTz3ct6_lk9iLToxxAw",
+      "thumbnail": "https://i.ytimg.com/vi/dALa69Qg_fA/mqdefault.jpg",
+      "published_at": "2027-01-01T18:00:39Z",
+      "category_id": "2",
+      "views": 7661672,
+      "likes": 310533,
+      "comments": 11822,
+      "age_hours": 18.8,
+      "views_per_hour": 407741,
+      "momentum": 6.152,
+      "url": "https://www.youtube.com/watch?v=dALa69Qg_fA",
       "region": "GB",
-      "category": "People & Blogs",
+      "category": "Other",
       "_detected_lang": "en"
     },
     {
@@ -3629,14 +3265,33 @@
       "thumbnail": "https://i.ytimg.com/vi/AOW50k6qhkc/mqdefault.jpg",
       "published_at": "2026-12-25T20:30:05Z",
       "category_id": "22",
-      "views": 199211794,
-      "likes": 1738810,
+      "views": 199414488,
+      "likes": 1740238,
       "comments": 2668,
-      "age_hours": 175.6,
-      "views_per_hour": 1134642,
-      "momentum": 6.161,
+      "age_hours": 184.3,
+      "views_per_hour": 1082007,
+      "momentum": 6.14,
       "url": "https://www.youtube.com/watch?v=AOW50k6qhkc",
       "region": "IN",
+      "category": "People & Blogs",
+      "_detected_lang": "en"
+    },
+    {
+      "id": "8g8IFDbKO6Y",
+      "title": "Paying a YNs Rent For New Years 🥳 @khalidattaf",
+      "channel": "PinkLighter",
+      "channel_id": "UCE2J5XfAGR5svsvgfsABJqA",
+      "thumbnail": "https://i.ytimg.com/vi/8g8IFDbKO6Y/mqdefault.jpg",
+      "published_at": "2027-01-01T16:00:07Z",
+      "category_id": "22",
+      "views": 4492240,
+      "likes": 322924,
+      "comments": 2654,
+      "age_hours": 20.8,
+      "views_per_hour": 215981,
+      "momentum": 6.133,
+      "url": "https://www.youtube.com/watch?v=8g8IFDbKO6Y",
+      "region": "US",
       "category": "People & Blogs",
       "_detected_lang": "en"
     },
@@ -3648,12 +3303,12 @@
       "thumbnail": "https://i.ytimg.com/vi/mH571k9C9rw/mqdefault.jpg",
       "published_at": "2026-12-31T14:55:05Z",
       "category_id": "23",
-      "views": 33160021,
-      "likes": 579033,
-      "comments": 686,
-      "age_hours": 37.2,
-      "views_per_hour": 892462,
-      "momentum": 6.16,
+      "views": 37223025,
+      "likes": 645415,
+      "comments": 800,
+      "age_hours": 45.9,
+      "views_per_hour": 811245,
+      "momentum": 6.115,
       "url": "https://www.youtube.com/watch?v=mH571k9C9rw",
       "region": "IN",
       "category": "Comedy",
@@ -3667,70 +3322,13 @@
       "thumbnail": "https://i.ytimg.com/vi/hhdF5C8CLQ8/mqdefault.jpg",
       "published_at": "2027-01-01T02:26:02Z",
       "category_id": "22",
-      "views": 30167659,
-      "likes": 207311,
-      "comments": 117,
-      "age_hours": 25.6,
-      "views_per_hour": 1176590,
-      "momentum": 6.154,
+      "views": 33901658,
+      "likes": 231654,
+      "comments": 139,
+      "age_hours": 34.4,
+      "views_per_hour": 986430,
+      "momentum": 6.076,
       "url": "https://www.youtube.com/watch?v=hhdF5C8CLQ8",
-      "region": "IN",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "QYJLSE31xXY",
-      "title": "Sadak Pe Koi Pada Hai, Sab Video Bana Rahe Hain: Rukoge? #shorts",
-      "channel": "Kaagaz Lab",
-      "channel_id": "UC3VswsznUdS4NUnDaG24bCw",
-      "thumbnail": "https://i.ytimg.com/vi/QYJLSE31xXY/mqdefault.jpg",
-      "published_at": "2027-01-01T04:16:46Z",
-      "category_id": "27",
-      "views": 23507375,
-      "likes": 300176,
-      "comments": 1564,
-      "age_hours": 23.8,
-      "views_per_hour": 987941,
-      "momentum": 6.152,
-      "url": "https://www.youtube.com/watch?v=QYJLSE31xXY",
-      "region": "IN",
-      "category": "Education",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "oNDlHQ0JIcQ",
-      "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
-      "channel": "T-Series Telugu",
-      "channel_id": "UCnJjcn5FrgrOEp5_N45ZLEQ",
-      "thumbnail": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/mqdefault.jpg",
-      "published_at": "2026-12-31T18:30:05Z",
-      "category_id": "10",
-      "views": 21479938,
-      "likes": 502154,
-      "comments": 13327,
-      "age_hours": 33.6,
-      "views_per_hour": 639829,
-      "momentum": 6.114,
-      "url": "https://www.youtube.com/watch?v=oNDlHQ0JIcQ",
-      "region": "US",
-      "category": "Other",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "31p5JYEndRY",
-      "title": "Wait 😍 #comedy #trolllife #funny #troll #fun #cutebaby #baby #newcomedy #love #jokes",
-      "channel": "Comedian Rubel ",
-      "channel_id": "UCbrIddCXdrRGq4vASpSW_0g",
-      "thumbnail": "https://i.ytimg.com/vi/31p5JYEndRY/mqdefault.jpg",
-      "published_at": "2027-01-01T08:34:14Z",
-      "category_id": "22",
-      "views": 22728536,
-      "likes": 64331,
-      "comments": 271,
-      "age_hours": 19.5,
-      "views_per_hour": 1165375,
-      "momentum": 6.102,
-      "url": "https://www.youtube.com/watch?v=31p5JYEndRY",
       "region": "IN",
       "category": "People & Blogs",
       "_detected_lang": "en"
@@ -3743,149 +3341,54 @@
       "thumbnail": "https://i.ytimg.com/vi/-QJ6RERhAKY/mqdefault.jpg",
       "published_at": "2026-12-28T13:12:00Z",
       "category_id": "28",
-      "views": 100241761,
-      "likes": 943948,
-      "comments": 546,
-      "age_hours": 110.9,
-      "views_per_hour": 904107,
-      "momentum": 6.069,
+      "views": 103172648,
+      "likes": 965284,
+      "comments": 563,
+      "age_hours": 119.6,
+      "views_per_hour": 862634,
+      "momentum": 6.047,
       "url": "https://www.youtube.com/watch?v=-QJ6RERhAKY",
       "region": "IN",
       "category": "Science & Tech",
       "_detected_lang": "en"
     },
     {
-      "id": "Nb0zfsq_sfU",
-      "title": "He grew a REAL sapphire from kitchen foil 💎 Ruby or sapphire?",
-      "channel": "RB SURVIVE",
-      "channel_id": "UC4PZMTwlSThGBNPMvfIZ6zA",
-      "thumbnail": "https://i.ytimg.com/vi/Nb0zfsq_sfU/mqdefault.jpg",
-      "published_at": "2027-01-01T12:21:30Z",
-      "category_id": "22",
-      "views": 5560305,
-      "likes": 233965,
-      "comments": 2850,
-      "age_hours": 15.7,
-      "views_per_hour": 353821,
-      "momentum": 6.044,
-      "url": "https://www.youtube.com/watch?v=Nb0zfsq_sfU",
-      "region": "CA",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "q0YITRxq5_A",
-      "title": "New year special❤️🎂|SimranMakhija| #shorts #school #schoollife #comedy #funny #viral #trending #yt",
-      "channel": "Simran Makhija",
-      "channel_id": "UC-e10tRE8eoiAwLlm8BQbIQ",
-      "thumbnail": "https://i.ytimg.com/vi/q0YITRxq5_A/mqdefault.jpg",
-      "published_at": "2026-12-31T23:46:20Z",
-      "category_id": "22",
-      "views": 24739861,
-      "likes": 208334,
-      "comments": 551,
-      "age_hours": 28.3,
-      "views_per_hour": 874153,
-      "momentum": 6.043,
-      "url": "https://www.youtube.com/watch?v=q0YITRxq5_A",
-      "region": "IN",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "-4IaNfNunrw",
-      "title": "Why Was Antilia Built Tilted?",
-      "channel": "Curious Ho?",
-      "channel_id": "UCn6VOtmWHZhDES82vu6JX2w",
-      "thumbnail": "https://i.ytimg.com/vi/-4IaNfNunrw/mqdefault.jpg",
-      "published_at": "2026-12-31T08:30:26Z",
-      "category_id": "27",
-      "views": 33578733,
-      "likes": 430591,
-      "comments": 789,
-      "age_hours": 43.6,
-      "views_per_hour": 770745,
-      "momentum": 6.039,
-      "url": "https://www.youtube.com/watch?v=-4IaNfNunrw",
-      "region": "IN",
-      "category": "Education",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "PlgCUgGKKb0",
-      "title": "\"Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp",
-      "channel": "Doxwine EditZ",
-      "channel_id": "UCm35AHb2iCtveMj7DRA4LKQ",
-      "thumbnail": "https://i.ytimg.com/vi/PlgCUgGKKb0/mqdefault.jpg",
-      "published_at": "2026-12-24T13:14:33Z",
-      "category_id": "24",
-      "views": 162570609,
-      "likes": 1781416,
-      "comments": 5089,
-      "age_hours": 206.8,
-      "views_per_hour": 786006,
-      "momentum": 6.026,
-      "url": "https://www.youtube.com/watch?v=PlgCUgGKKb0",
-      "region": "IN",
-      "category": "Entertainment",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "nHggrW184aM",
-      "title": "The pup had to swim back twice — baby elephant dunked him, and mama elephant did it again😂#funny",
-      "channel": "Laughter YMH",
-      "channel_id": "UCwEAR05IkSxap0O7kft1Kog",
-      "thumbnail": "https://i.ytimg.com/vi/nHggrW184aM/mqdefault.jpg",
-      "published_at": "2026-12-26T02:10:21Z",
-      "category_id": "22",
-      "views": 140746388,
-      "likes": 1234117,
-      "comments": 5816,
-      "age_hours": 169.9,
-      "views_per_hour": 828401,
-      "momentum": 6.024,
-      "url": "https://www.youtube.com/watch?v=nHggrW184aM",
-      "region": "IN",
-      "category": "People & Blogs",
-      "_detected_lang": "en"
-    },
-    {
-      "id": "gXinW4g-Tt0",
-      "title": "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti | Sandeep Vanga | Bhushan K|Vishal M,Raj S",
-      "channel": "T-Series",
-      "channel_id": "UCq-Fj5jknLsUf-MWSy4_brA",
-      "thumbnail": "https://i.ytimg.com/vi/gXinW4g-Tt0/mqdefault.jpg",
-      "published_at": "2026-12-31T18:30:01Z",
+      "id": "oNDlHQ0JIcQ",
+      "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+      "channel": "T-Series Telugu",
+      "channel_id": "UCnJjcn5FrgrOEp5_N45ZLEQ",
+      "thumbnail": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/mqdefault.jpg",
+      "published_at": "2026-12-31T18:30:05Z",
       "category_id": "10",
-      "views": 21938381,
-      "likes": 300314,
-      "comments": 12789,
-      "age_hours": 33.6,
-      "views_per_hour": 653455,
-      "momentum": 6.008,
-      "url": "https://www.youtube.com/watch?v=gXinW4g-Tt0",
-      "region": "CA",
+      "views": 24542471,
+      "likes": 522809,
+      "comments": 13698,
+      "age_hours": 42.3,
+      "views_per_hour": 580205,
+      "momentum": 6.041,
+      "url": "https://www.youtube.com/watch?v=oNDlHQ0JIcQ",
+      "region": "US",
       "category": "Other",
       "_detected_lang": "en"
     },
     {
-      "id": "LV3CVQOg9Co",
-      "title": "Por favor comparte con tus amigos  #comedy #pov #herramientas #sketch #gracioso #actuation #historia",
-      "channel": "Max Iyeq",
-      "channel_id": "UCmM6wawWrc8tfqsKadvq1Tg",
-      "thumbnail": "https://i.ytimg.com/vi/LV3CVQOg9Co/mqdefault.jpg",
-      "published_at": "2026-12-31T09:12:15Z",
+      "id": "hhBJxwGQPCE",
+      "title": "1 Ocak 2027",
+      "channel": "Dlkdlk",
+      "channel_id": "UCminN814AIPpTdmpj-77jfw",
+      "thumbnail": "https://i.ytimg.com/vi/hhBJxwGQPCE/mqdefault.jpg",
+      "published_at": "2027-01-01T10:45:57Z",
       "category_id": "22",
-      "views": 38893876,
-      "likes": 154083,
-      "comments": 256,
-      "age_hours": 42.9,
-      "views_per_hour": 907251,
-      "momentum": 6.005,
-      "url": "https://www.youtube.com/watch?v=LV3CVQOg9Co",
-      "region": "BR",
+      "views": 23059015,
+      "likes": 156884,
+      "comments": 1315,
+      "age_hours": 26.0,
+      "views_per_hour": 885657,
+      "momentum": 6.032,
+      "url": "https://www.youtube.com/watch?v=hhBJxwGQPCE",
+      "region": "IN",
       "category": "People & Blogs",
-      "_detected_lang": "es"
+      "_detected_lang": "en"
     }
   ]
 }
